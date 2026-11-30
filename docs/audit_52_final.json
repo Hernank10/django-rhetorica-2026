@@ -1,0 +1,31 @@
+﻿{
+  "texto_id": 52,
+  "titulo": "En la cafetería",
+  "nivel": "A1",
+  "nota": "Cierre texto 52: cuerpo 4 parrafos (179 palabras), 2 meta reformuladas (1409, 1401), 4 nuevos (2103-2106, tecnicas 96, 4, 5, 20), orden 1..20.",
+  "estado_inicial": {
+    "cuerpo_palabras": 73,
+    "cuerpo_parrafos": 1,
+    "total_ejercicios": 16,
+    "contaminados": 1,
+    "meta_falsos": 2
+  },
+  "cambios": [
+    {"accion": "update_body", "n_parrafos": 4, "n_palabras": 179},
+    {"accion": "reformular", "ej_ids": [1409, 1401]},
+    {"accion": "crear", "ej_ids": [2103, 2104, 2105, 2106], "tecnicas": [96, 4, 5, 20], "n_nuevos": 4},
+    {"accion": "renumerar", "orden": "1..20"}
+  ],
+  "verificacion": {
+    "pct_laxa": 100.0,
+    "pct_estricta": 100.0,
+    "sin_ops": 0,
+    "tipo_mal": 0,
+    "orden_none": 0,
+    "corr_mal": 0,
+    "dups": 0,
+    "pref": 0,
+    "contaminados": 1,
+    "pilot_test": "13/13 OK"
+  }
+}
