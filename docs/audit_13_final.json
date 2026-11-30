@@ -1,0 +1,30 @@
+{
+  "texto_id": 13,
+  "titulo": "El perro perdido",
+  "nivel": "A1",
+  "nota": "Cierre texto 13: cuerpo 4 parrafos (178 palabras), 2 huerfanos borrados (871 gallina, 275 refran), orden 1..39.",
+  "estado_inicial": {
+    "cuerpo_palabras": 76,
+    "cuerpo_parrafos": 1,
+    "total_ejercicios": 41,
+    "contaminados": 15,
+    "meta_falsos": 3
+  },
+  "cambios": [
+    {"accion": "update_body", "n_parrafos": 4, "n_palabras": 178},
+    {"accion": "borrar", "ej_ids": [871, 275], "motivo": "Huerfanos: gallina/huevo y refran generico no anclan al perro perdido"},
+    {"accion": "renumerar", "orden": "1..39"}
+  ],
+  "verificacion": {
+    "pct_laxa": 92.3,
+    "pct_estricta": 100.0,
+    "sin_ops": 0,
+    "tipo_mal": 0,
+    "orden_none": 0,
+    "corr_mal": 0,
+    "dups": 0,
+    "pref": 0,
+    "contaminados": 13,
+    "pilot_test": "13/13 OK"
+  }
+}
