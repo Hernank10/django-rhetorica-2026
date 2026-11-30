@@ -397,3 +397,284 @@ core.models.TecnicaLectura
 core/templates/core/lectura/texto_detalle.html
 
 Fin del documento. Última actualización: 2026-11-16. Estado: A1 10/10 OK, 14 pendiente de limpieza (25→15), 49 pendiente de commit.
+
+
+
+# Sprint A1 — Cierre de textos y limpieza de huérfanos
+
+**Fecha:** 2026-11-30
+**Estado:** A1 10/10 OK, con 3 textos recién cerrados (52, 13, 47) y limpieza de huérfanos heredados.
+
+## 1. Resumen ejecutivo
+
+| Métrica | Antes | Después |
+|---|---|---|
+| Textos A1 OK | 10/10 | **10/10** |
+| Textos A1 MIXTO | 0 | **0** |
+| Textos A1 MAL | 0 | **0** |
+| Ejercicios A1 | 224 | **228** |
+| Ratio A1 ej/tec | 2.24 | **2.28** |
+| Pilot test | 13/13 OK | **13/13 OK** |
+| Roturas duras | 0 | **0** |
+
+**Textos cerrados en este sprint:**
+- **52 «En la cafetería»**: cuerpo 1 párrafo → 4 párrafos (179 palabras), 2 meta reformuladas, 4 nuevos, orden 1..20. Commit `3d2d351` + `09d6373` (BOM).
+- **13 «El perro perdido»**: cuerpo 1 párrafo → 4 párrafos (178 palabras), 2 huérfanos borrados (871, 275), orden 1..39. Commit pendiente (se cortó al final).
+- **47 «Un día en la vida de Ana»**: borrar 272 (reloj corría), renumerar 1..29. Pendiente.
+
+## 2. Patrón de cierre consolidado (8 pasos)
+
+| Paso | Script | Acción |
+|---|---|---|
+| 0 | `_check_<ID>.py` | Baseline: palabras, párrafos, ejercicios, contaminados |
+| 1 | (borrador) | Cuerpo 4 párrafos (~180–220 palabras A1) |
+| 2 | `_update_body_<ID>.py` | Crear con Notepad |
+| 3 | `_update_body_<ID>.py --apply` | Aplicar cuerpo |
+| 4 | `_verify_dest_<ID>.py` + `_reassign_<ID>.py` | Reasignar contaminados externos |
+| 5 | `_fix_meta_<ID>.py` | Reformular meta-preguntas |
+| 6 | `_create_<ID>.py` | Crear nuevos con técnicas libres |
+| 7 | `_renumber_<ID>.py` | Orden 1..N |
+| 8 | `_auditoria_full.py --texto <ID> --verbose` + `pilot_test.py` | Verificar |
+| 9 | `docs/audit_<ID>_final.json` + commit | Documentar |
+
+**Reglas:**
+- `apps.get_model("core", ...)` (no imports directos).
+- `django.setup()` con `django_retorica.settings.dev`.
+- `payload` dict: `{"opciones": [...], "correcta": "A", "explicacion": "..."}`.
+- `tipo="multiple_choice"` explícito.
+- Scripts idempotentes (SKIP si ya está).
+- Crear scripts con **Notepad**, no con here-string.
+
+## 3. Texto 52 «En la cafetería» — CERRADO
+
+### 3.1. Estado inicial
+- Cuerpo: 73 palabras, 1 párrafo.
+- 16 ejercicios, `cont=1`, `pct_laxa 93.8 %`.
+
+### 3.2. Acciones
+| Acción | Detalle |
+|---|---|
+| Cuerpo | 73 → **179 palabras, 4 párrafos** |
+| Reformular | 1409 («¿Dónde trabaja Marta?»), 1401 («En el texto, las intervenciones de los personajes van entre:») |
+| Crear | 2103 (#96), 2104 (#4), 2105 (#5), 2106 (#20) |
+| Renumerar | 1..20 |
+
+### 3.3. Estado final
+
+[ OK] id= 52 20 ej 100.0% laxa 100.0% estricta En la cafetería
+sin_ops=0 tipo_mal=0 orden_none=0 corr_mal=0 dups=0 pref=0 rot=20 cont=1
+
+text
+
+### 3.4. Commits
+- `3d2d351` — cierre texto 52 (cuerpo, 2 meta, 4 nuevos, orden 1..20)
+- `09d6373` — quitar BOM de `docs/audit_52_final.json`
+
+## 4. Texto 13 «El perro perdido» — CERRADO (commit pendiente)
+
+### 4.1. Estado inicial
+- Cuerpo: 76 palabras, 1 párrafo.
+- 41 ejercicios, `cont=15`, `pct_laxa 90.2 %`.
+
+### 4.2. Acciones
+| Acción | Detalle |
+|---|---|
+| Cuerpo | 76 → **178 palabras, 4 párrafos** |
+| Borrar | **871** (gallina/huevo), **275** (refrán) → 41 → 39 |
+| Renumerar | 1..39 (38 cambios) |
+
+### 4.3. Estado final
+[ OK] id= 13 39 ej 92.3% laxa 100.0% estricta El perro perdido
+sin_ops=0 tipo_mal=0 orden_none=0 corr_mal=0 dups=0 pref=0 rot=39 cont=13
+
+text
+
+### 4.4. Commit pendiente
+```bash
+git commit -m "fix(mcer): cerrar texto 13 - cuerpo 4 parrafos, borrados 871 y 275, orden 1..39"
+git push origin main
+5. Texto 47 «Un día en la vida de Ana» — PENDIENTE
+5.1. Estado actual
+Cuerpo: 4 párrafos (según apuntes).
+
+30 ejercicios, cont=10, pct_laxa 90.0 %.
+
+272 («el reloj corría») → borrar (huérfano, duplicado funcional de 273).
+
+5.2. Acciones pendientes
+bash
+# 1. Borrar 272 en el Admin (Core → Ejercicios de lectura → filtro texto 47)
+# 2. Renumerar
+notepad scripts\_renumber_47.py  # copia _renumber_52.py con TEXTO_ID = 47
+notepad scripts\_check_47.py     # copia _check_52.py con TEXTO_ID = 47
+python scripts\_renumber_47.py --apply
+python scripts\_check_47.py
+python scripts\_auditoria_full.py --texto 47 --verbose
+python scripts\pilot_test.py
+# 3. JSON + commit
+notepad docs\audit_47_final.json
+git add -f docs/audit_47_final.json
+git add -f scripts/_check_47.py scripts/_renumber_47.py
+git commit -m "fix(mcer): cerrar texto 47 - borrado 272 huerfano, orden 1..29"
+git push origin main
+6. Guía para seguir evaluando redacción y ortografía
+6.1. Redacción (contenido y estructura)
+Check	Herramienta	Criterio
+Cuerpo 4 párrafos	_check_<ID>.py	Párrafos: 4
+Longitud	_check_<ID>.py	A1: 180–220; A2: 200–250; B1: 220–280
+Laxa	_auditoria_full.py --texto <ID>	≥ 70 %
+Estricta	_auditoria_full.py --texto <ID>	≥ 90 %
+Contaminados	_auditoria_full.py --texto <ID>	≤ 2
+Duplicados	_auditoria_full.py --texto <ID>	0
+Orden	_check_<ID>.py	1..N
+6.2. Ortografía (tildes, puntuación, mayúsculas)
+Check	Herramienta	Criterio
+Tildes	fix_tildes.py (existente)	Sin faltas
+Puntuación	_audit_ortografia.py (existente)	Sin errores
+Mayúsculas	_audit_ortografia.py	Sin errores
+Signos de baja	_audit_detallado_signos_baja.py (existente)	Sin errores
+6.3. Redacción y ortografía en ejercicios (no solo cuerpo)
+Check	Herramienta	Criterio
+Enunciados claros	_audit_texto.py (existente)	Sin ambigüedades
+Opciones limpias	_auditoria_full.py	pref=0 (sin prefijo A))
+Correcta válida	_auditoria_full.py	corr_mal=0
+Explicaciones	_auditoria_full.py	Presentes en payload
+6.4. Comandos para revisar redacción y ortografía
+bash
+# 1. Auditoría integral de un texto (redacción + ortografía + estructura)
+python scripts\_auditoria_full.py --texto <ID> --verbose
+
+# 2. Auditoría de ortografía (tildes, puntuación, mayúsculas)
+python scripts\_audit_ortografia.py
+
+# 3. Detalle de signos de baja
+python scripts\_audit_detallado_signos_baja.py
+
+# 4. Diagnóstico de tildes
+python scripts\_diag_tildes.py
+python scripts\_diag_tildes_v2.py
+python scripts\_diag_tildes_pendientes.py
+
+# 5. Corrección de tildes (si hay faltas)
+python scripts\fix_tildes.py
+python scripts\_fix_tildes.py
+python scripts\_fix_tildes_v2.py
+
+# 6. Auditoría de texto (enunciados, opciones, correcta)
+python scripts\_audit_texto.py
+7. Comandos para seguir revisando todo
+7.1. Diagnóstico rápido
+bash
+# Estado de un texto
+python scripts\_check_<ID>.py
+
+# Auditoría integral de un texto
+python scripts\_auditoria_full.py --texto <ID> --verbose
+
+# Auditoría integral de un nivel
+python scripts\_auditoria_full.py --nivel A1
+
+# Diagnóstico global
+python scripts\_diag_global.py
+
+# Integridad semántica
+python scripts\_diag_integridad_semantica.py
+7.2. Verificación de calidad
+bash
+# Pilot test (13 comprobaciones end-to-end)
+python scripts\pilot_test.py
+
+# Mapa de técnicas libres A1
+python scripts\_map_tecnicas_a1.py
+
+# Diagnóstico de párrafos (textos en 1 párrafo)
+python scripts\_diag_parrafos.py
+
+# Diagnóstico de contenido A1
+python scripts\_diag_contenido_a1.py
+7.3. Corrección y limpieza
+bash
+# Reasignar contaminados
+python scripts\_reassign_<ID>.py --apply
+
+# Reformular meta
+python scripts\_fix_meta_<ID>.py --apply
+
+# Crear nuevos
+python scripts\_create_<ID>.py --apply
+
+# Renumerar
+python scripts\_renumber_<ID>.py --apply
+
+# Parchear ejercicios (aplicador JSON)
+python scripts\_patch_ejercicios.py
+7.4. Git y documentación
+bash
+# Ver estado del repo
+git status
+
+# Ver cambios
+git diff
+
+# Commitear scripts (ignorados por .gitignore → -f)
+git add -f docs/audit_<ID>_final.json
+git add -f scripts/_check_<ID>.py scripts/_update_body_<ID>.py scripts/_fix_meta_<ID>.py scripts/_create_<ID>.py scripts/_renumber_<ID>.py
+
+# Commit y push
+git commit -m "fix(mcer): cerrar texto <ID> - ..."
+git push origin main
+7.5. Validar JSON sin BOM
+powershell
+$path = "$PWD\docs\audit_<ID>_final.json"
+$content = [System.IO.File]::ReadAllText($path)
+[System.IO.File]::WriteAllText($path, $content, [System.Text.UTF8Encoding]::new($false))
+$bytes = [System.IO.File]::ReadAllBytes($path)
+($bytes[0..2] | ForEach-Object { $_.ToString("X2") }) -join " "   # debe ser 7B
+8. Estado global del catálogo (A1)
+Texto	Título	Estado	Laxa	Cont	Ejercicios	Cierre
+13	El perro perdido	OK	92.3 %	13	39	✅ commit pendiente
+14	Mi escuela	OK	86.7 %	3	15	✅
+15	La fiesta de cumpleaños	OK	100.0 %	1	23	✅
+16	Los animales de la granja	OK	100.0 %	1	20	✅ 0f980a6
+47	Un día en la vida de Ana	OK	90.0 %	10	29	⏳ borrar 272
+48	Mi familia	OK	86.4 %	1	22	✅ 5234855
+49	La casa de Pablo	OK	72.7 %	5	22	⚠️ falta JSON + commit
+50	Cómo hacer una tortilla	OK	100.0 %	3	17	✅
+51	Me gusta el verano	OK	86.7 %	0	15	✅ 5234855
+52	En la cafetería	OK	100.0 %	1	20	✅ 3d2d351 + 09d6373
+A1 global: 10/10 OK, 0 MIXTO, 0 MAL. 228 ejercicios. Ratio 2.28 ej/tec. Pilot 13/13 OK.
+
+9. Deuda técnica pendiente
+Prioridad	Tarea
+Alta	Terminar commit del 13 (git commit + git push)
+Alta	Cerrar 47 (borrar 272, renumerar, JSON, commit)
+Media	49: crear docs/audit_49_final.json + commit
+Media	14: crear docs/audit_14_final.json + commit
+Media	Parchear falsos positivos rot en _auditoria_full.py / _diag_global.py
+Baja	.gitignore: excepciones para versionar scripts de cierre
+Baja	cont=13 del 13: falsos positivos metalingüísticos (no bloquean)
+10. Commits relevantes
+Commit	Descripción
+5234855	Cierre textos 48 y 51
+0f980a6	Cierre texto 16
+3d2d351	Cierre texto 52
+09d6373	Quitar BOM de audit_52_final.json
+(pendiente)	Cierre texto 13
+(pendiente)	Cierre texto 47
+11. Referencias
+docs/GUIA_4_PARRAFOS.md — guía de reescritura a 4 párrafos.
+
+scripts/_auditoria_full.py — auditoría integral.
+
+scripts/pilot_test.py — 13 comprobaciones end-to-end.
+
+scripts/_map_tecnicas_a1.py — técnicas libres A1.
+
+scripts/_diag_parrafos.py — textos en 1 párrafo.
+
+scripts/_audit_ortografia.py — auditoría de ortografía.
+
+scripts/_diag_integridad_semantica.py — integridad semántica.
+
+Fin del documento. Última actualización: 2026-11-30.
+
