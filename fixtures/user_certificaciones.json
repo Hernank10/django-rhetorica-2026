@@ -1,0 +1,101 @@
+[
+{
+  "model": "core.certificacion",
+  "pk": 5,
+  "fields": {
+    "nombre": "Iniciación a la Retórica",
+    "descripcion": "Certificación básico: Iniciación a la Retórica",
+    "nivel": "basico",
+    "requisitos": {
+      "lecciones": 5
+    },
+    "imagen": null,
+    "fecha_creacion": "2026-10-11T21:16:29.141Z",
+    "activa": true
+  }
+},
+{
+  "model": "core.certificacion",
+  "pk": 6,
+  "fields": {
+    "nombre": "Comprensión Lectora",
+    "descripcion": "Certificación intermedio: Comprensión Lectora",
+    "nivel": "intermedio",
+    "requisitos": {
+      "lecciones": 20,
+      "tasa": 70
+    },
+    "imagen": null,
+    "fecha_creacion": "2026-10-11T21:16:29.188Z",
+    "activa": true
+  }
+},
+{
+  "model": "core.certificacion",
+  "pk": 7,
+  "fields": {
+    "nombre": "Redacción Profesional",
+    "descripcion": "Certificación intermedio: Redacción Profesional",
+    "nivel": "intermedio",
+    "requisitos": {
+      "lecciones": 30,
+      "tasa": 75
+    },
+    "imagen": null,
+    "fecha_creacion": "2026-10-11T21:16:29.219Z",
+    "activa": true
+  }
+},
+{
+  "model": "core.certificacion",
+  "pk": 8,
+  "fields": {
+    "nombre": "Maestría Retórica",
+    "descripcion": "Certificación avanzado: Maestría Retórica",
+    "nivel": "avanzado",
+    "requisitos": {
+      "lecciones": 50,
+      "tasa": 85
+    },
+    "imagen": null,
+    "fecha_creacion": "2026-10-11T21:16:29.266Z",
+    "activa": true
+  }
+},
+{
+  "model": "core.certificacion",
+  "pk": 54,
+  "fields": {
+    "nombre": "Recorrido MCER A1-C2",
+    "descripcion": "Completó el recorrido completo del Marco Común Europeo (A1-C2) con 610 técnicas dominadas.",
+    "nivel": "avanzado",
+    "requisitos": {
+      "tecnicas_mcer": 610,
+      "niveles": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ]
+    },
+    "imagen": null,
+    "fecha_creacion": "2026-10-31T19:29:38.086Z",
+    "activa": true
+  }
+},
+{
+  "model": "core.certificacion",
+  "pk": 55,
+  "fields": {
+    "nombre": "Lectura + Flashcards",
+    "descripcion": "Módulo de lectura y flashcards completado",
+    "nivel": "basico",
+    "requisitos": {},
+    "imagen": null,
+    "fecha_creacion": "2026-11-05T18:53:05.152Z",
+    "activa": true
+  }
+}
+]

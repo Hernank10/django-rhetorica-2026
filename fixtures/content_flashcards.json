@@ -1,0 +1,3842 @@
+[
+{
+  "model": "core.flashcard",
+  "pk": 36,
+  "fields": {
+    "estudiante": [
+      "testest001"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est001",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:54:50.529Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 37,
+  "fields": {
+    "estudiante": [
+      "testest001"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est001",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:54:50.716Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 38,
+  "fields": {
+    "estudiante": [
+      "testest002"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est002",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:54:52.216Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 39,
+  "fields": {
+    "estudiante": [
+      "testest002"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est002",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:54:52.326Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 40,
+  "fields": {
+    "estudiante": [
+      "testest003"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est003",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:54:53.326Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 41,
+  "fields": {
+    "estudiante": [
+      "testest003"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est003",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:54:53.529Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 42,
+  "fields": {
+    "estudiante": [
+      "testest004"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est004",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:54:55.076Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 43,
+  "fields": {
+    "estudiante": [
+      "testest004"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est004",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:54:55.264Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 44,
+  "fields": {
+    "estudiante": [
+      "testest005"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est005",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:54:56.576Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 45,
+  "fields": {
+    "estudiante": [
+      "testest005"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est005",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:54:56.654Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 46,
+  "fields": {
+    "estudiante": [
+      "testest006"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est006",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:54:57.718Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 47,
+  "fields": {
+    "estudiante": [
+      "testest006"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est006",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:54:57.780Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 48,
+  "fields": {
+    "estudiante": [
+      "testest007"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est007",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:54:59.505Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 49,
+  "fields": {
+    "estudiante": [
+      "testest007"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est007",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:54:59.661Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 50,
+  "fields": {
+    "estudiante": [
+      "testest008"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est008",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:01.311Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 51,
+  "fields": {
+    "estudiante": [
+      "testest008"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est008",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:01.436Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 52,
+  "fields": {
+    "estudiante": [
+      "testest009"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est009",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:02.702Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 53,
+  "fields": {
+    "estudiante": [
+      "testest009"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est009",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:02.858Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 54,
+  "fields": {
+    "estudiante": [
+      "testest010"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est010",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:04.436Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 55,
+  "fields": {
+    "estudiante": [
+      "testest010"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est010",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:04.655Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 56,
+  "fields": {
+    "estudiante": [
+      "testest011"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est011",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:05.686Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 57,
+  "fields": {
+    "estudiante": [
+      "testest011"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est011",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:05.780Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 58,
+  "fields": {
+    "estudiante": [
+      "testest012"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est012",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:07.171Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 59,
+  "fields": {
+    "estudiante": [
+      "testest012"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est012",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:07.249Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 60,
+  "fields": {
+    "estudiante": [
+      "testest013"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est013",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:08.968Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 61,
+  "fields": {
+    "estudiante": [
+      "testest013"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est013",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:09.062Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 62,
+  "fields": {
+    "estudiante": [
+      "testest014"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est014",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:10.268Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 63,
+  "fields": {
+    "estudiante": [
+      "testest014"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est014",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:10.359Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 64,
+  "fields": {
+    "estudiante": [
+      "testest015"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est015",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:11.837Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 65,
+  "fields": {
+    "estudiante": [
+      "testest015"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est015",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:11.931Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 66,
+  "fields": {
+    "estudiante": [
+      "testest016"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est016",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:13.576Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 67,
+  "fields": {
+    "estudiante": [
+      "testest016"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est016",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:13.716Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 68,
+  "fields": {
+    "estudiante": [
+      "testest017"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est017",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:14.683Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 69,
+  "fields": {
+    "estudiante": [
+      "testest017"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est017",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:14.761Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 70,
+  "fields": {
+    "estudiante": [
+      "testest018"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est018",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:16.180Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 71,
+  "fields": {
+    "estudiante": [
+      "testest018"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est018",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:16.242Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 72,
+  "fields": {
+    "estudiante": [
+      "testest019"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est019",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:17.727Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 73,
+  "fields": {
+    "estudiante": [
+      "testest019"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est019",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:17.821Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 74,
+  "fields": {
+    "estudiante": [
+      "testest020"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est020",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:18.758Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 75,
+  "fields": {
+    "estudiante": [
+      "testest020"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est020",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:18.934Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 76,
+  "fields": {
+    "estudiante": [
+      "testest021"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est021",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:20.264Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 77,
+  "fields": {
+    "estudiante": [
+      "testest021"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est021",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:20.420Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 78,
+  "fields": {
+    "estudiante": [
+      "testest022"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est022",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:21.404Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 79,
+  "fields": {
+    "estudiante": [
+      "testest022"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est022",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:21.483Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 80,
+  "fields": {
+    "estudiante": [
+      "testest023"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est023",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:22.530Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 81,
+  "fields": {
+    "estudiante": [
+      "testest023"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est023",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:22.592Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 82,
+  "fields": {
+    "estudiante": [
+      "testest024"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est024",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:24.295Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 83,
+  "fields": {
+    "estudiante": [
+      "testest024"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est024",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:24.373Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 84,
+  "fields": {
+    "estudiante": [
+      "testest025"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est025",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:25.499Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 85,
+  "fields": {
+    "estudiante": [
+      "testest025"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est025",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:25.592Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 86,
+  "fields": {
+    "estudiante": [
+      "testest026"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est026",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:26.811Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 87,
+  "fields": {
+    "estudiante": [
+      "testest026"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est026",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:26.967Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 88,
+  "fields": {
+    "estudiante": [
+      "testest027"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est027",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:28.686Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 89,
+  "fields": {
+    "estudiante": [
+      "testest027"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est027",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:28.780Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 90,
+  "fields": {
+    "estudiante": [
+      "testest028"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est028",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:29.858Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 91,
+  "fields": {
+    "estudiante": [
+      "testest028"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est028",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:29.945Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 92,
+  "fields": {
+    "estudiante": [
+      "testest029"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est029",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:31.311Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 93,
+  "fields": {
+    "estudiante": [
+      "testest029"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est029",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:31.483Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 94,
+  "fields": {
+    "estudiante": [
+      "testest030"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est030",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:33.170Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 95,
+  "fields": {
+    "estudiante": [
+      "testest030"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est030",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:33.264Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 96,
+  "fields": {
+    "estudiante": [
+      "testest031"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est031",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:34.373Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 97,
+  "fields": {
+    "estudiante": [
+      "testest031"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est031",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:34.452Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 98,
+  "fields": {
+    "estudiante": [
+      "testest032"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est032",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:36.108Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 99,
+  "fields": {
+    "estudiante": [
+      "testest032"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est032",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:36.280Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 100,
+  "fields": {
+    "estudiante": [
+      "testest033"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est033",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:37.825Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 101,
+  "fields": {
+    "estudiante": [
+      "testest033"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est033",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:38.020Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 102,
+  "fields": {
+    "estudiante": [
+      "testest034"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est034",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:40.064Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 103,
+  "fields": {
+    "estudiante": [
+      "testest034"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est034",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:40.189Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 104,
+  "fields": {
+    "estudiante": [
+      "testest035"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est035",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:41.752Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 105,
+  "fields": {
+    "estudiante": [
+      "testest035"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est035",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:42.174Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 106,
+  "fields": {
+    "estudiante": [
+      "testest036"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est036",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:43.783Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 107,
+  "fields": {
+    "estudiante": [
+      "testest036"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est036",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:43.862Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 108,
+  "fields": {
+    "estudiante": [
+      "testest037"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est037",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:44.987Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 109,
+  "fields": {
+    "estudiante": [
+      "testest037"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est037",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:45.143Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 110,
+  "fields": {
+    "estudiante": [
+      "testest038"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est038",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:46.941Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 111,
+  "fields": {
+    "estudiante": [
+      "testest038"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est038",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:47.097Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 112,
+  "fields": {
+    "estudiante": [
+      "testest039"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est039",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:48.128Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 113,
+  "fields": {
+    "estudiante": [
+      "testest039"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est039",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:48.222Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 114,
+  "fields": {
+    "estudiante": [
+      "testest040"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est040",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:49.488Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 115,
+  "fields": {
+    "estudiante": [
+      "testest040"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est040",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:49.660Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 116,
+  "fields": {
+    "estudiante": [
+      "testest041"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est041",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:51.035Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 117,
+  "fields": {
+    "estudiante": [
+      "testest041"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est041",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:51.113Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 118,
+  "fields": {
+    "estudiante": [
+      "testest042"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est042",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:52.097Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 119,
+  "fields": {
+    "estudiante": [
+      "testest042"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est042",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:52.176Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 120,
+  "fields": {
+    "estudiante": [
+      "testest043"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est043",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:53.566Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 121,
+  "fields": {
+    "estudiante": [
+      "testest043"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est043",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:53.660Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 122,
+  "fields": {
+    "estudiante": [
+      "testest044"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est044",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:55.332Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 123,
+  "fields": {
+    "estudiante": [
+      "testest044"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est044",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:55.410Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 124,
+  "fields": {
+    "estudiante": [
+      "testest045"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est045",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:56.395Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 125,
+  "fields": {
+    "estudiante": [
+      "testest045"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est045",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:56.473Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 126,
+  "fields": {
+    "estudiante": [
+      "testest046"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est046",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:57.817Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 127,
+  "fields": {
+    "estudiante": [
+      "testest046"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est046",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:57.973Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 128,
+  "fields": {
+    "estudiante": [
+      "testest047"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est047",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:59.422Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 129,
+  "fields": {
+    "estudiante": [
+      "testest047"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est047",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:55:59.485Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 130,
+  "fields": {
+    "estudiante": [
+      "testest048"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est048",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:00.516Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 131,
+  "fields": {
+    "estudiante": [
+      "testest048"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est048",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:00.703Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 132,
+  "fields": {
+    "estudiante": [
+      "testest049"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est049",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:02.047Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 133,
+  "fields": {
+    "estudiante": [
+      "testest049"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est049",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:02.203Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 134,
+  "fields": {
+    "estudiante": [
+      "testest050"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est050",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:03.547Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 135,
+  "fields": {
+    "estudiante": [
+      "testest050"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est050",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:03.610Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 136,
+  "fields": {
+    "estudiante": [
+      "testest051"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est051",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:04.719Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 137,
+  "fields": {
+    "estudiante": [
+      "testest051"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est051",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:04.875Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 138,
+  "fields": {
+    "estudiante": [
+      "testest052"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est052",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:06.313Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 139,
+  "fields": {
+    "estudiante": [
+      "testest052"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est052",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:06.751Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 140,
+  "fields": {
+    "estudiante": [
+      "testest053"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est053",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:07.860Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 141,
+  "fields": {
+    "estudiante": [
+      "testest053"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est053",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:07.954Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 142,
+  "fields": {
+    "estudiante": [
+      "testest054"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est054",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:09.313Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 143,
+  "fields": {
+    "estudiante": [
+      "testest054"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est054",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:09.391Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 144,
+  "fields": {
+    "estudiante": [
+      "testest055"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est055",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:11.187Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 145,
+  "fields": {
+    "estudiante": [
+      "testest055"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est055",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:11.281Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 146,
+  "fields": {
+    "estudiante": [
+      "testest056"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est056",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:12.499Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 147,
+  "fields": {
+    "estudiante": [
+      "testest056"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est056",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:12.671Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 148,
+  "fields": {
+    "estudiante": [
+      "testest057"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est057",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:14.609Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 149,
+  "fields": {
+    "estudiante": [
+      "testest057"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est057",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:14.781Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 150,
+  "fields": {
+    "estudiante": [
+      "testest058"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est058",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:16.390Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 151,
+  "fields": {
+    "estudiante": [
+      "testest058"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est058",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:16.484Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 152,
+  "fields": {
+    "estudiante": [
+      "testest059"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est059",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:17.765Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 153,
+  "fields": {
+    "estudiante": [
+      "testest059"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est059",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:17.828Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 154,
+  "fields": {
+    "estudiante": [
+      "testest060"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est060",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:19.169Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 155,
+  "fields": {
+    "estudiante": [
+      "testest060"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est060",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:19.325Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 156,
+  "fields": {
+    "estudiante": [
+      "testest061"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est061",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:20.779Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 157,
+  "fields": {
+    "estudiante": [
+      "testest061"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est061",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:20.857Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 158,
+  "fields": {
+    "estudiante": [
+      "testest062"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est062",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:21.763Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 159,
+  "fields": {
+    "estudiante": [
+      "testest062"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est062",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:21.841Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 160,
+  "fields": {
+    "estudiante": [
+      "testest063"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est063",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:23.091Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 161,
+  "fields": {
+    "estudiante": [
+      "testest063"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est063",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:23.248Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 162,
+  "fields": {
+    "estudiante": [
+      "testest064"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est064",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:24.748Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 163,
+  "fields": {
+    "estudiante": [
+      "testest064"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est064",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:24.826Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 164,
+  "fields": {
+    "estudiante": [
+      "testest065"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est065",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:25.732Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 165,
+  "fields": {
+    "estudiante": [
+      "testest065"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est065",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:25.826Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 166,
+  "fields": {
+    "estudiante": [
+      "testest066"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est066",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:27.279Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 167,
+  "fields": {
+    "estudiante": [
+      "testest066"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est066",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:27.451Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 168,
+  "fields": {
+    "estudiante": [
+      "testest067"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est067",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:28.951Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 169,
+  "fields": {
+    "estudiante": [
+      "testest067"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est067",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:29.029Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 170,
+  "fields": {
+    "estudiante": [
+      "testest068"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est068",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:29.998Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 171,
+  "fields": {
+    "estudiante": [
+      "testest068"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est068",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:30.186Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 172,
+  "fields": {
+    "estudiante": [
+      "testest069"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est069",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:31.600Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 173,
+  "fields": {
+    "estudiante": [
+      "testest069"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est069",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:31.772Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 174,
+  "fields": {
+    "estudiante": [
+      "testest070"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est070",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:33.178Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 175,
+  "fields": {
+    "estudiante": [
+      "testest070"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est070",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:33.272Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 176,
+  "fields": {
+    "estudiante": [
+      "testest071"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est071",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:34.461Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 177,
+  "fields": {
+    "estudiante": [
+      "testest071"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est071",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:34.633Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 178,
+  "fields": {
+    "estudiante": [
+      "testest072"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est072",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:36.024Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 179,
+  "fields": {
+    "estudiante": [
+      "testest072"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est072",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:36.446Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 180,
+  "fields": {
+    "estudiante": [
+      "testest073"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est073",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:37.462Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 181,
+  "fields": {
+    "estudiante": [
+      "testest073"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est073",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:37.555Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 182,
+  "fields": {
+    "estudiante": [
+      "testest074"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est074",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:38.727Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 183,
+  "fields": {
+    "estudiante": [
+      "testest074"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est074",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:38.790Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 184,
+  "fields": {
+    "estudiante": [
+      "testest075"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est075",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:40.509Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 185,
+  "fields": {
+    "estudiante": [
+      "testest075"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est075",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:40.587Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 186,
+  "fields": {
+    "estudiante": [
+      "testest076"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est076",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:41.993Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 187,
+  "fields": {
+    "estudiante": [
+      "testest076"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est076",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:42.181Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 188,
+  "fields": {
+    "estudiante": [
+      "testest077"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est077",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:44.087Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 189,
+  "fields": {
+    "estudiante": [
+      "testest077"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est077",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:44.243Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 190,
+  "fields": {
+    "estudiante": [
+      "testest078"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est078",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:46.009Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 191,
+  "fields": {
+    "estudiante": [
+      "testest078"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est078",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:46.102Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 192,
+  "fields": {
+    "estudiante": [
+      "testest079"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est079",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:47.571Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 193,
+  "fields": {
+    "estudiante": [
+      "testest079"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est079",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:47.649Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 194,
+  "fields": {
+    "estudiante": [
+      "testest080"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est080",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:48.993Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 195,
+  "fields": {
+    "estudiante": [
+      "testest080"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est080",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:49.165Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 196,
+  "fields": {
+    "estudiante": [
+      "testest081"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est081",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:50.884Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 197,
+  "fields": {
+    "estudiante": [
+      "testest081"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est081",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:50.962Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 198,
+  "fields": {
+    "estudiante": [
+      "testest082"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est082",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:52.056Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 199,
+  "fields": {
+    "estudiante": [
+      "testest082"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est082",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:52.134Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 200,
+  "fields": {
+    "estudiante": [
+      "testest083"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est083",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:53.556Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 201,
+  "fields": {
+    "estudiante": [
+      "testest083"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est083",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:53.728Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 202,
+  "fields": {
+    "estudiante": [
+      "testest084"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est084",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:55.228Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 203,
+  "fields": {
+    "estudiante": [
+      "testest084"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est084",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:55.322Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 204,
+  "fields": {
+    "estudiante": [
+      "testest085"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est085",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:56.275Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 205,
+  "fields": {
+    "estudiante": [
+      "testest085"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est085",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:56.478Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 206,
+  "fields": {
+    "estudiante": [
+      "testest086"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est086",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:57.916Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 207,
+  "fields": {
+    "estudiante": [
+      "testest086"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est086",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:57.994Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 208,
+  "fields": {
+    "estudiante": [
+      "testest087"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est087",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:59.416Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 209,
+  "fields": {
+    "estudiante": [
+      "testest087"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est087",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:56:59.494Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 210,
+  "fields": {
+    "estudiante": [
+      "testest088"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est088",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:00.416Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 211,
+  "fields": {
+    "estudiante": [
+      "testest088"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est088",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:00.572Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 212,
+  "fields": {
+    "estudiante": [
+      "testest089"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est089",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:01.900Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 213,
+  "fields": {
+    "estudiante": [
+      "testest089"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est089",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:02.322Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 214,
+  "fields": {
+    "estudiante": [
+      "testest090"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est090",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:03.260Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 215,
+  "fields": {
+    "estudiante": [
+      "testest090"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est090",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:03.338Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 216,
+  "fields": {
+    "estudiante": [
+      "testest091"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est091",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:04.354Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 217,
+  "fields": {
+    "estudiante": [
+      "testest091"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est091",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:04.416Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 218,
+  "fields": {
+    "estudiante": [
+      "testest092"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est092",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:06.088Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 219,
+  "fields": {
+    "estudiante": [
+      "testest092"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est092",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:06.182Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 220,
+  "fields": {
+    "estudiante": [
+      "testest093"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est093",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:07.135Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 221,
+  "fields": {
+    "estudiante": [
+      "testest093"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est093",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:07.229Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 222,
+  "fields": {
+    "estudiante": [
+      "testest094"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est094",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:08.416Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 223,
+  "fields": {
+    "estudiante": [
+      "testest094"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est094",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:08.588Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 224,
+  "fields": {
+    "estudiante": [
+      "testest095"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est095",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:10.135Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 225,
+  "fields": {
+    "estudiante": [
+      "testest095"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est095",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:10.229Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 226,
+  "fields": {
+    "estudiante": [
+      "testest096"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 0 de est096",
+    "reverso": "Reverso 0",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:11.213Z"
+  }
+},
+{
+  "model": "core.flashcard",
+  "pk": 227,
+  "fields": {
+    "estudiante": [
+      "testest096"
+    ],
+    "idioma": "ES",
+    "tipo": "vocabulario",
+    "frente": "Frente 1 de est096",
+    "reverso": "Reverso 1",
+    "explicacion": "",
+    "ejemplo": "",
+    "ejercicio": "",
+    "respuesta_ejercicio": "",
+    "fuente_id": null,
+    "categoria_gramatical": "sustantivo",
+    "creado_en": "2026-10-20T22:57:11.307Z"
+  }
+}
+]
