@@ -1,0 +1,6551 @@
+[
+{
+  "model": "core.evaluacioncurso",
+  "pk": 49,
+  "fields": {
+    "curso": 13,
+    "titulo": "Evaluación: Fundamentos de Morfología",
+    "descripcion": "Prueba del módulo Fundamentos.",
+    "tipo": "modulo",
+    "modulo": 49,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:15:56.251Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 50,
+  "fields": {
+    "curso": 13,
+    "titulo": "Evaluación: Profundización de Morfología",
+    "descripcion": "Prueba del módulo Profundización.",
+    "tipo": "modulo",
+    "modulo": 50,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:15:56.688Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 51,
+  "fields": {
+    "curso": 13,
+    "titulo": "Evaluación: Práctica de Morfología",
+    "descripcion": "Prueba del módulo Práctica.",
+    "tipo": "modulo",
+    "modulo": 51,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:15:57.282Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 52,
+  "fields": {
+    "curso": 13,
+    "titulo": "Evaluación: Evaluación de Morfología",
+    "descripcion": "Prueba del módulo Evaluación.",
+    "tipo": "modulo",
+    "modulo": 52,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:15:57.923Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 53,
+  "fields": {
+    "curso": 14,
+    "titulo": "Evaluación: Fundamentos de Sintaxis",
+    "descripcion": "Prueba del módulo Fundamentos.",
+    "tipo": "modulo",
+    "modulo": 53,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:15:58.844Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 54,
+  "fields": {
+    "curso": 14,
+    "titulo": "Evaluación: Profundización de Sintaxis",
+    "descripcion": "Prueba del módulo Profundización.",
+    "tipo": "modulo",
+    "modulo": 54,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:15:59.563Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 55,
+  "fields": {
+    "curso": 14,
+    "titulo": "Evaluación: Práctica de Sintaxis",
+    "descripcion": "Prueba del módulo Práctica.",
+    "tipo": "modulo",
+    "modulo": 55,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:00.551Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 56,
+  "fields": {
+    "curso": 14,
+    "titulo": "Evaluación: Evaluación de Sintaxis",
+    "descripcion": "Prueba del módulo Evaluación.",
+    "tipo": "modulo",
+    "modulo": 56,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:01.287Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 57,
+  "fields": {
+    "curso": 15,
+    "titulo": "Evaluación: Fundamentos de Ortografía",
+    "descripcion": "Prueba del módulo Fundamentos.",
+    "tipo": "modulo",
+    "modulo": 57,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:01.905Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 58,
+  "fields": {
+    "curso": 15,
+    "titulo": "Evaluación: Profundización de Ortografía",
+    "descripcion": "Prueba del módulo Profundización.",
+    "tipo": "modulo",
+    "modulo": 58,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:02.739Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 59,
+  "fields": {
+    "curso": 15,
+    "titulo": "Evaluación: Práctica de Ortografía",
+    "descripcion": "Prueba del módulo Práctica.",
+    "tipo": "modulo",
+    "modulo": 59,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:03.408Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 60,
+  "fields": {
+    "curso": 15,
+    "titulo": "Evaluación: Evaluación de Ortografía",
+    "descripcion": "Prueba del módulo Evaluación.",
+    "tipo": "modulo",
+    "modulo": 60,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:04.252Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 61,
+  "fields": {
+    "curso": 16,
+    "titulo": "Evaluación: Fundamentos de Redacción",
+    "descripcion": "Prueba del módulo Fundamentos.",
+    "tipo": "modulo",
+    "modulo": 61,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:05.265Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 62,
+  "fields": {
+    "curso": 16,
+    "titulo": "Evaluación: Profundización de Redacción",
+    "descripcion": "Prueba del módulo Profundización.",
+    "tipo": "modulo",
+    "modulo": 62,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:05.850Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 63,
+  "fields": {
+    "curso": 16,
+    "titulo": "Evaluación: Práctica de Redacción",
+    "descripcion": "Prueba del módulo Práctica.",
+    "tipo": "modulo",
+    "modulo": 63,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:06.324Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 64,
+  "fields": {
+    "curso": 16,
+    "titulo": "Evaluación: Evaluación de Redacción",
+    "descripcion": "Prueba del módulo Evaluación.",
+    "tipo": "modulo",
+    "modulo": 64,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:06.846Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 65,
+  "fields": {
+    "curso": 17,
+    "titulo": "Evaluación: Fundamentos de Retórica",
+    "descripcion": "Prueba del módulo Fundamentos.",
+    "tipo": "modulo",
+    "modulo": 65,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:07.427Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 66,
+  "fields": {
+    "curso": 17,
+    "titulo": "Evaluación: Profundización de Retórica",
+    "descripcion": "Prueba del módulo Profundización.",
+    "tipo": "modulo",
+    "modulo": 66,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:08.068Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 67,
+  "fields": {
+    "curso": 17,
+    "titulo": "Evaluación: Práctica de Retórica",
+    "descripcion": "Prueba del módulo Práctica.",
+    "tipo": "modulo",
+    "modulo": 67,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:09.034Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 68,
+  "fields": {
+    "curso": 17,
+    "titulo": "Evaluación: Evaluación de Retórica",
+    "descripcion": "Prueba del módulo Evaluación.",
+    "tipo": "modulo",
+    "modulo": 68,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:09.528Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 69,
+  "fields": {
+    "curso": 18,
+    "titulo": "Evaluación: Fundamentos de Etimología",
+    "descripcion": "Prueba del módulo Fundamentos.",
+    "tipo": "modulo",
+    "modulo": 69,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:09.952Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 70,
+  "fields": {
+    "curso": 18,
+    "titulo": "Evaluación: Profundización de Etimología",
+    "descripcion": "Prueba del módulo Profundización.",
+    "tipo": "modulo",
+    "modulo": 70,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:10.420Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 71,
+  "fields": {
+    "curso": 18,
+    "titulo": "Evaluación: Práctica de Etimología",
+    "descripcion": "Prueba del módulo Práctica.",
+    "tipo": "modulo",
+    "modulo": 71,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:11.222Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 72,
+  "fields": {
+    "curso": 18,
+    "titulo": "Evaluación: Evaluación de Etimología",
+    "descripcion": "Prueba del módulo Evaluación.",
+    "tipo": "modulo",
+    "modulo": 72,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:11.847Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 73,
+  "fields": {
+    "curso": 19,
+    "titulo": "Evaluación: Fundamentos de Comprensión Lectora",
+    "descripcion": "Prueba del módulo Fundamentos.",
+    "tipo": "modulo",
+    "modulo": 73,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:12.913Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 74,
+  "fields": {
+    "curso": 19,
+    "titulo": "Evaluación: Profundización de Comprensión Lectora",
+    "descripcion": "Prueba del módulo Profundización.",
+    "tipo": "modulo",
+    "modulo": 74,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:13.656Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 75,
+  "fields": {
+    "curso": 19,
+    "titulo": "Evaluación: Práctica de Comprensión Lectora",
+    "descripcion": "Prueba del módulo Práctica.",
+    "tipo": "modulo",
+    "modulo": 75,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:14.758Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 76,
+  "fields": {
+    "curso": 19,
+    "titulo": "Evaluación: Evaluación de Comprensión Lectora",
+    "descripcion": "Prueba del módulo Evaluación.",
+    "tipo": "modulo",
+    "modulo": 76,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:15.477Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 77,
+  "fields": {
+    "curso": 20,
+    "titulo": "Evaluación: Fundamentos de Literatura",
+    "descripcion": "Prueba del módulo Fundamentos.",
+    "tipo": "modulo",
+    "modulo": 77,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:16.071Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 78,
+  "fields": {
+    "curso": 20,
+    "titulo": "Evaluación: Profundización de Literatura",
+    "descripcion": "Prueba del módulo Profundización.",
+    "tipo": "modulo",
+    "modulo": 78,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:16.743Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 79,
+  "fields": {
+    "curso": 20,
+    "titulo": "Evaluación: Práctica de Literatura",
+    "descripcion": "Prueba del módulo Práctica.",
+    "tipo": "modulo",
+    "modulo": 79,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:17.247Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 80,
+  "fields": {
+    "curso": 20,
+    "titulo": "Evaluación: Evaluación de Literatura",
+    "descripcion": "Prueba del módulo Evaluación.",
+    "tipo": "modulo",
+    "modulo": 80,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:17.950Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 81,
+  "fields": {
+    "curso": 21,
+    "titulo": "Evaluación: Fundamentos de Poesía",
+    "descripcion": "Prueba del módulo Fundamentos.",
+    "tipo": "modulo",
+    "modulo": 81,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:18.653Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 82,
+  "fields": {
+    "curso": 21,
+    "titulo": "Evaluación: Profundización de Poesía",
+    "descripcion": "Prueba del módulo Profundización.",
+    "tipo": "modulo",
+    "modulo": 82,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:19.554Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 83,
+  "fields": {
+    "curso": 21,
+    "titulo": "Evaluación: Práctica de Poesía",
+    "descripcion": "Prueba del módulo Práctica.",
+    "tipo": "modulo",
+    "modulo": 83,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:19.929Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 84,
+  "fields": {
+    "curso": 21,
+    "titulo": "Evaluación: Evaluación de Poesía",
+    "descripcion": "Prueba del módulo Evaluación.",
+    "tipo": "modulo",
+    "modulo": 84,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:20.468Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 85,
+  "fields": {
+    "curso": 22,
+    "titulo": "Evaluación: Fundamentos de Ensayo",
+    "descripcion": "Prueba del módulo Fundamentos.",
+    "tipo": "modulo",
+    "modulo": 85,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:20.874Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 86,
+  "fields": {
+    "curso": 22,
+    "titulo": "Evaluación: Profundización de Ensayo",
+    "descripcion": "Prueba del módulo Profundización.",
+    "tipo": "modulo",
+    "modulo": 86,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:21.217Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 87,
+  "fields": {
+    "curso": 22,
+    "titulo": "Evaluación: Práctica de Ensayo",
+    "descripcion": "Prueba del módulo Práctica.",
+    "tipo": "modulo",
+    "modulo": 87,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:21.733Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 88,
+  "fields": {
+    "curso": 22,
+    "titulo": "Evaluación: Evaluación de Ensayo",
+    "descripcion": "Prueba del módulo Evaluación.",
+    "tipo": "modulo",
+    "modulo": 88,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:22.389Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 89,
+  "fields": {
+    "curso": 23,
+    "titulo": "Evaluación: Fundamentos de Oratoria",
+    "descripcion": "Prueba del módulo Fundamentos.",
+    "tipo": "modulo",
+    "modulo": 89,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:23.449Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 90,
+  "fields": {
+    "curso": 23,
+    "titulo": "Evaluación: Profundización de Oratoria",
+    "descripcion": "Prueba del módulo Profundización.",
+    "tipo": "modulo",
+    "modulo": 90,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:24.105Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 91,
+  "fields": {
+    "curso": 23,
+    "titulo": "Evaluación: Práctica de Oratoria",
+    "descripcion": "Prueba del módulo Práctica.",
+    "tipo": "modulo",
+    "modulo": 91,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:25.030Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 92,
+  "fields": {
+    "curso": 23,
+    "titulo": "Evaluación: Evaluación de Oratoria",
+    "descripcion": "Prueba del módulo Evaluación.",
+    "tipo": "modulo",
+    "modulo": 92,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:25.391Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 93,
+  "fields": {
+    "curso": 24,
+    "titulo": "Evaluación: Fundamentos de Argumentación",
+    "descripcion": "Prueba del módulo Fundamentos.",
+    "tipo": "modulo",
+    "modulo": 93,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:25.906Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 94,
+  "fields": {
+    "curso": 24,
+    "titulo": "Evaluación: Profundización de Argumentación",
+    "descripcion": "Prueba del módulo Profundización.",
+    "tipo": "modulo",
+    "modulo": 94,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:26.563Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 95,
+  "fields": {
+    "curso": 24,
+    "titulo": "Evaluación: Práctica de Argumentación",
+    "descripcion": "Prueba del módulo Práctica.",
+    "tipo": "modulo",
+    "modulo": 95,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:27.297Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 96,
+  "fields": {
+    "curso": 24,
+    "titulo": "Evaluación: Evaluación de Argumentación",
+    "descripcion": "Prueba del módulo Evaluación.",
+    "tipo": "modulo",
+    "modulo": 96,
+    "preguntas_por_evaluacion": 5,
+    "tiempo_limite": 30,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-11T21:16:28.250Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 97,
+  "fields": {
+    "curso": 25,
+    "titulo": "Evaluación diagnostico - curso-01",
+    "descripcion": "Evaluación diagnostico",
+    "tipo": "diagnostica",
+    "modulo": null,
+    "preguntas_por_evaluacion": 3,
+    "tiempo_limite": 60,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-20T22:54:45.671Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 98,
+  "fields": {
+    "curso": 26,
+    "titulo": "Evaluación formativa - curso-02",
+    "descripcion": "Evaluación formativa",
+    "tipo": "formativa",
+    "modulo": null,
+    "preguntas_por_evaluacion": 3,
+    "tiempo_limite": 60,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-20T22:54:45.921Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 99,
+  "fields": {
+    "curso": 27,
+    "titulo": "Evaluación sumativa - curso-03",
+    "descripcion": "Evaluación sumativa",
+    "tipo": "sumativa",
+    "modulo": null,
+    "preguntas_por_evaluacion": 3,
+    "tiempo_limite": 60,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-20T22:54:46.249Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 100,
+  "fields": {
+    "curso": 28,
+    "titulo": "Evaluación final - curso-04",
+    "descripcion": "Evaluación final",
+    "tipo": "final",
+    "modulo": null,
+    "preguntas_por_evaluacion": 3,
+    "tiempo_limite": 60,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-20T22:54:46.499Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 101,
+  "fields": {
+    "curso": 29,
+    "titulo": "Evaluación diagnostico - curso-05",
+    "descripcion": "Evaluación diagnostico",
+    "tipo": "diagnostica",
+    "modulo": null,
+    "preguntas_por_evaluacion": 3,
+    "tiempo_limite": 60,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-20T22:54:46.749Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 102,
+  "fields": {
+    "curso": 30,
+    "titulo": "Evaluación formativa - curso-06",
+    "descripcion": "Evaluación formativa",
+    "tipo": "formativa",
+    "modulo": null,
+    "preguntas_por_evaluacion": 3,
+    "tiempo_limite": 60,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-20T22:54:46.999Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 103,
+  "fields": {
+    "curso": 31,
+    "titulo": "Evaluación sumativa - curso-07",
+    "descripcion": "Evaluación sumativa",
+    "tipo": "sumativa",
+    "modulo": null,
+    "preguntas_por_evaluacion": 3,
+    "tiempo_limite": 60,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-20T22:54:47.593Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 104,
+  "fields": {
+    "curso": 32,
+    "titulo": "Evaluación final - curso-08",
+    "descripcion": "Evaluación final",
+    "tipo": "final",
+    "modulo": null,
+    "preguntas_por_evaluacion": 3,
+    "tiempo_limite": 60,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-20T22:54:47.765Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 105,
+  "fields": {
+    "curso": 33,
+    "titulo": "Evaluación diagnostico - curso-09",
+    "descripcion": "Evaluación diagnostico",
+    "tipo": "diagnostica",
+    "modulo": null,
+    "preguntas_por_evaluacion": 3,
+    "tiempo_limite": 60,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-20T22:54:47.937Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 106,
+  "fields": {
+    "curso": 34,
+    "titulo": "Evaluación formativa - curso-10",
+    "descripcion": "Evaluación formativa",
+    "tipo": "formativa",
+    "modulo": null,
+    "preguntas_por_evaluacion": 3,
+    "tiempo_limite": 60,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-20T22:54:48.109Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 107,
+  "fields": {
+    "curso": 35,
+    "titulo": "Evaluación sumativa - curso-11",
+    "descripcion": "Evaluación sumativa",
+    "tipo": "sumativa",
+    "modulo": null,
+    "preguntas_por_evaluacion": 3,
+    "tiempo_limite": 60,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-20T22:54:48.312Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 108,
+  "fields": {
+    "curso": 36,
+    "titulo": "Evaluación final - curso-12",
+    "descripcion": "Evaluación final",
+    "tipo": "final",
+    "modulo": null,
+    "preguntas_por_evaluacion": 3,
+    "tiempo_limite": 60,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-20T22:54:48.484Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 109,
+  "fields": {
+    "curso": 37,
+    "titulo": "Evaluación diagnostico - curso-13",
+    "descripcion": "Evaluación diagnostico",
+    "tipo": "diagnostica",
+    "modulo": null,
+    "preguntas_por_evaluacion": 3,
+    "tiempo_limite": 60,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-20T22:54:48.671Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 110,
+  "fields": {
+    "curso": 38,
+    "titulo": "Evaluación formativa - curso-14",
+    "descripcion": "Evaluación formativa",
+    "tipo": "formativa",
+    "modulo": null,
+    "preguntas_por_evaluacion": 3,
+    "tiempo_limite": 60,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-20T22:54:48.921Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.evaluacioncurso",
+  "pk": 111,
+  "fields": {
+    "curso": 39,
+    "titulo": "Evaluación sumativa - curso-15",
+    "descripcion": "Evaluación sumativa",
+    "tipo": "sumativa",
+    "modulo": null,
+    "preguntas_por_evaluacion": 3,
+    "tiempo_limite": 60,
+    "puntaje_maximo": 100,
+    "intentos_permitidos": 3,
+    "creado_en": "2026-10-20T22:54:49.078Z",
+    "disponible_desde": null,
+    "disponible_hasta": null
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 241,
+  "fields": {
+    "evaluacion": 49,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Los precios de los productos ha subido'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Vi la película y luego la comenté.",
+      "Más de uno lo sabe.",
+      "Los precios de los productos han subido.",
+      "Ambas son posibles, pero la RAE prefiere singular: 'aprobó'."
+    ],
+    "respuesta_correcta": "Los precios de los productos han subido.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 242,
+  "fields": {
+    "evaluacion": 49,
+    "ejercicio": null,
+    "enunciado": "Corrige: '¡Díselo a ella!' (¿es correcto?)",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Es correcto en imperativo afirmativo. En exclamativa indicativa sería '¡Se lo dices a ella!'",
+      "Voy contigo.",
+      "Se me olvidaron las llaves.",
+      "Los demás vinieron tarde."
+    ],
+    "respuesta_correcta": "Es correcto en imperativo afirmativo. En exclamativa indicativa sería '¡Se lo dices a ella!'",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 243,
+  "fields": {
+    "evaluacion": 49,
+    "ejercicio": null,
+    "enunciado": "Reescribe: 'Olvidé las llaves' en forma accidental.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Se me olvidaron las llaves.",
+      "Voy contigo.",
+      "No me me toques la computadora (redundante). Mejor 'No me la toques' (siendo 'la' la computadora).",
+      "Le escribí una carta."
+    ],
+    "respuesta_correcta": "Se me olvidaron las llaves.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 244,
+  "fields": {
+    "evaluacion": 49,
+    "ejercicio": null,
+    "enunciado": "Responde negativamente: 'A mí me gusta'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Ni siquiera",
+      "En contextos donde pueda confundirse con el adjetivo 'solo' (sin compañía). Actualmente la RAE desaconseja la tilde.",
+      "Detrás de él.",
+      "A mí no me gusta tampoco (o 'A mí tampoco')."
+    ],
+    "respuesta_correcta": "A mí no me gusta tampoco (o 'A mí tampoco').",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 245,
+  "fields": {
+    "evaluacion": 49,
+    "ejercicio": null,
+    "enunciado": "Añade comas si es necesario: 'Mi vecino Juan es simpático' (si tengo un solo vecino).",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "porqué",
+      "El día estuvo soleado; por la noche llovió.",
+      "Mi vecino, Juan, es simpático.",
+      "El presidente (según fuentes oficiales) dimitirá."
+    ],
+    "respuesta_correcta": "Mi vecino, Juan, es simpático.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 246,
+  "fields": {
+    "evaluacion": 50,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'La niña está cansado'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Más de uno lo sabe.",
+      "Vi la película y luego la comenté.",
+      "La niña está cansada.",
+      "Ambas son posibles, pero la RAE prefiere singular: 'aprobó'."
+    ],
+    "respuesta_correcta": "La niña está cansada.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 247,
+  "fields": {
+    "evaluacion": 50,
+    "ejercicio": null,
+    "enunciado": "Completa: 'No vino, (sino/si no) llamó'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Mi vecino, Juan, es simpático.",
+      "Juan, ven aquí.",
+      "El día estuvo soleado; por la noche llovió.",
+      "sino"
+    ],
+    "respuesta_correcta": "sino",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 248,
+  "fields": {
+    "evaluacion": 50,
+    "ejercicio": null,
+    "enunciado": "Completa con 'tener que' o 'haber que': '___ decidir pronto' (impersonal).",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Vengo esperando dos horas.",
+      "Echó a llover de repente.",
+      "debe de",
+      "Hay que decidir pronto."
+    ],
+    "respuesta_correcta": "Hay que decidir pronto.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 249,
+  "fields": {
+    "evaluacion": 50,
+    "ejercicio": null,
+    "enunciado": "Sustituye 'aquí' por 'acá' en la frase 'Ven aquí ahora'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Ven acá ahora.",
+      "Basándome en lo dicho, actuaré.",
+      "Esperaba leyendo un libro.",
+      "No, porque 'lenta' no tiene tilde."
+    ],
+    "respuesta_correcta": "Ven acá ahora.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 250,
+  "fields": {
+    "evaluacion": 50,
+    "ejercicio": null,
+    "enunciado": "Pon coma donde corresponda: 'A los niños hay que cuidarlos'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Mi hermano llegó tarde.",
+      "Juan, ven aquí.",
+      "A los niños, hay que cuidarlos.",
+      "He leído el capítulo 'La verdad sobre el caso'."
+    ],
+    "respuesta_correcta": "A los niños, hay que cuidarlos.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 251,
+  "fields": {
+    "evaluacion": 51,
+    "ejercicio": null,
+    "enunciado": "Elige el tiempo correcto: 'El año pasado (viajé / viajaba) a Colombia'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "viajé (acción terminada en un período cerrado).",
+      "Ya habrían cenado.",
+      "había olvidado",
+      "Juan estará en casa."
+    ],
+    "respuesta_correcta": "viajé (acción terminada en un período cerrado).",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 252,
+  "fields": {
+    "evaluacion": 51,
+    "ejercicio": null,
+    "enunciado": "Completa: 'No sé (el) ______ de su actitud'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El día estuvo soleado; por la noche llovió.",
+      "¡Viva el rey!",
+      "Ya está correcto.",
+      "porqué"
+    ],
+    "respuesta_correcta": "porqué",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 253,
+  "fields": {
+    "evaluacion": 51,
+    "ejercicio": null,
+    "enunciado": "Transforma: 'Ahora leo' con perífrasis.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Vengo esperando dos horas.",
+      "Estoy leyendo ahora.",
+      "He dejado de fumar.",
+      "debe de"
+    ],
+    "respuesta_correcta": "Estoy leyendo ahora.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 254,
+  "fields": {
+    "evaluacion": 51,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Entró en la sala, saludando a todos' (si primero entró y luego saludó, ¿es válido?)",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "llueva",
+      "Es válido si la acción es casi simultánea. Si hay un orden claro, mejor 'entró y saludó'.",
+      "Salgo por el periódico.",
+      "Ambas son posibles, pero la RAE prefiere singular: 'aprobó'."
+    ],
+    "respuesta_correcta": "Es válido si la acción es casi simultánea. Si hay un orden claro, mejor 'entró y saludó'.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 255,
+  "fields": {
+    "evaluacion": 51,
+    "ejercicio": null,
+    "enunciado": "Divide con punto y coma: 'Compré pan, leche y huevos; mi hermana, frutas; mi padre, vino'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "¡Viva el rey!",
+      "sino",
+      "Necesito papel, tijeras, pegamento y cartulina.",
+      "Ya está correcto."
+    ],
+    "respuesta_correcta": "Ya está correcto.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 256,
+  "fields": {
+    "evaluacion": 52,
+    "ejercicio": null,
+    "enunciado": "Completa: 'De niño, (tener) miedo a la oscuridad'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Ya habrían cenado.",
+      "viajé (acción terminada en un período cerrado).",
+      "había olvidado",
+      "tenía"
+    ],
+    "respuesta_correcta": "tenía",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 257,
+  "fields": {
+    "evaluacion": 52,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Realizó el trabajo rápidamente y eficientemente'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Realizó el trabajo rápida y eficientemente.",
+      "sino",
+      "Los precios de los productos han subido.",
+      "—Hola —dijo Juan. —Buenas —respondió Ana."
+    ],
+    "respuesta_correcta": "Realizó el trabajo rápida y eficientemente.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 258,
+  "fields": {
+    "evaluacion": 52,
+    "ejercicio": null,
+    "enunciado": "Sustituye el futuro simple: 'Comeré en un rato'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Echó a llover de repente.",
+      "Vengo esperando dos horas.",
+      "debe de",
+      "Voy a comer en un rato."
+    ],
+    "respuesta_correcta": "Voy a comer en un rato.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 259,
+  "fields": {
+    "evaluacion": 52,
+    "ejercicio": null,
+    "enunciado": "Reescribe: 'Mientras esperaba, leía un libro' con gerundio.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Salgo por el periódico.",
+      "Vi la película y luego la comenté.",
+      "Esperaba leyendo un libro.",
+      "Mi vecino, Juan, es simpático."
+    ],
+    "respuesta_correcta": "Esperaba leyendo un libro.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 260,
+  "fields": {
+    "evaluacion": 52,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Querido amigo, Te cuento...'",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Juan, ven aquí.",
+      "—Hola —dijo Juan. —Buenas —respondió Ana.",
+      "Necesitas lo siguiente: coraje y fe.",
+      "Querido amigo: Te cuento..."
+    ],
+    "respuesta_correcta": "Querido amigo: Te cuento...",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 261,
+  "fields": {
+    "evaluacion": 53,
+    "ejercicio": null,
+    "enunciado": "¿Cuál es el constituyente verbal en 'María estudia todos los días'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "estudia todos los días (sintagma verbal).",
+      "Sujeto.",
+      "limpia.",
+      "ha estado lloviendo (verbo compuesto)."
+    ],
+    "respuesta_correcta": "estudia todos los días (sintagma verbal).",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 262,
+  "fields": {
+    "evaluacion": 53,
+    "ejercicio": null,
+    "enunciado": "¿Cuál es el término del SPrep 'sin prisa'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "alto.",
+      "mal.",
+      "prisa.",
+      "ha estado lloviendo (verbo compuesto)."
+    ],
+    "respuesta_correcta": "prisa.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 263,
+  "fields": {
+    "evaluacion": 53,
+    "ejercicio": null,
+    "enunciado": "¿Es adjunto o complemento argumental 'de matemáticas' en 'el profesor de matemáticas'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Llegando Juan, empezó la fiesta.",
+      "Complemento argumental (modifica al sustantivo, es requerido).",
+      "Subjuntivo.",
+      "llegó (singular)."
+    ],
+    "respuesta_correcta": "Complemento argumental (modifica al sustantivo, es requerido).",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 264,
+  "fields": {
+    "evaluacion": 53,
+    "ejercicio": null,
+    "enunciado": "Extrae el predicado de 'Ayer llovió mucho'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "de la situación.",
+      "llovió mucho.",
+      "CC Tiempo.",
+      "a tu hermana (CD de persona)."
+    ],
+    "respuesta_correcta": "llovió mucho.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 265,
+  "fields": {
+    "evaluacion": 53,
+    "ejercicio": null,
+    "enunciado": "¿Cuál es el CRég en 'Depende de la situación'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "de la situación.",
+      "limpia.",
+      "la cabeza (sujeto paciente).",
+      "CC Tiempo."
+    ],
+    "respuesta_correcta": "de la situación.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 266,
+  "fields": {
+    "evaluacion": 54,
+    "ejercicio": null,
+    "enunciado": "Identifica el núcleo del SN 'Los hermosos paisajes naturales'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "paisajes.",
+      "Bimembre con sujeto tácito (ellos).",
+      "Oración compuesta subordinada adverbial concesiva.",
+      "a los niños."
+    ],
+    "respuesta_correcta": "paisajes.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 267,
+  "fields": {
+    "evaluacion": 54,
+    "ejercicio": null,
+    "enunciado": "Identifica el núcleo de 'bastante mal'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "alto.",
+      "paisajes.",
+      "Preposición 'desde', complemento 'muy lejos' (SAdv).",
+      "mal."
+    ],
+    "respuesta_correcta": "mal.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 268,
+  "fields": {
+    "evaluacion": 54,
+    "ejercicio": null,
+    "enunciado": "Dibuja mentalmente la estructura de 'El perro ladra'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Llegó el libro.",
+      "limpia.",
+      "Oración con SN (El perro) y SV (ladra).",
+      "a tu hermana (CD de persona)."
+    ],
+    "respuesta_correcta": "Oración con SN (El perro) y SV (ladra).",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 269,
+  "fields": {
+    "evaluacion": 54,
+    "ejercicio": null,
+    "enunciado": "Señala el CD en 'Vi a tu hermana'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "llovió mucho.",
+      "limpia.",
+      "a tu hermana (CD de persona).",
+      "CC Tiempo."
+    ],
+    "respuesta_correcta": "a tu hermana (CD de persona).",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 270,
+  "fields": {
+    "evaluacion": 54,
+    "ejercicio": null,
+    "enunciado": "Identifica el atributo en 'La casa está limpia'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "la cabeza (sujeto paciente).",
+      "limpia.",
+      "de la situación.",
+      "usado (predicativo del CD)."
+    ],
+    "respuesta_correcta": "limpia.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 271,
+  "fields": {
+    "evaluacion": 55,
+    "ejercicio": null,
+    "enunciado": "¿Cuál es el núcleo del SV 'ha estado lloviendo mucho'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Preposición 'desde', complemento 'muy lejos' (SAdv).",
+      "mal.",
+      "ha estado lloviendo (verbo compuesto).",
+      "alto."
+    ],
+    "respuesta_correcta": "ha estado lloviendo (verbo compuesto).",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 272,
+  "fields": {
+    "evaluacion": 55,
+    "ejercicio": null,
+    "enunciado": "¿Cuál es el núcleo de 'estudiosamente callado'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "paisajes.",
+      "callado (núcleo del SAdj).",
+      "'que estudian' es cláusula de relativo complemento del determinante 'aquellos'.",
+      "CC Tiempo."
+    ],
+    "respuesta_correcta": "callado (núcleo del SAdj).",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 273,
+  "fields": {
+    "evaluacion": 55,
+    "ejercicio": null,
+    "enunciado": "Escribe una regla de reescritura para SV.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Lo vi (CD) / *Lo di un libro (CI).",
+      "SV → V (SN) (SPrep) (SAdv).",
+      "El segundo 'Juan' es una expresión referencial que no puede ser ligada por el pronombre 'lo'.",
+      "Indicativo (si estudias) o subjuntivo (si vinieras) en contextos hipotéticos."
+    ],
+    "respuesta_correcta": "SV → V (SN) (SPrep) (SAdv).",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 274,
+  "fields": {
+    "evaluacion": 55,
+    "ejercicio": null,
+    "enunciado": "Extrae el CI de 'Les dije la verdad a los niños'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "deber + infinitivo (perífrasis de obligación).",
+      "a los niños.",
+      "paisajes.",
+      "La cabeza (sujeto paciente)."
+    ],
+    "respuesta_correcta": "a los niños.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 275,
+  "fields": {
+    "evaluacion": 55,
+    "ejercicio": null,
+    "enunciado": "Señala el predicativo en 'Compré el coche usado'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "a tu hermana (CD de persona).",
+      "limpia.",
+      "usado (predicativo del CD).",
+      "CC Tiempo."
+    ],
+    "respuesta_correcta": "usado (predicativo del CD).",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 276,
+  "fields": {
+    "evaluacion": 56,
+    "ejercicio": null,
+    "enunciado": "Señala el núcleo de 'bastante alto'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "mal.",
+      "alto.",
+      "prisa.",
+      "paisajes."
+    ],
+    "respuesta_correcta": "alto.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 277,
+  "fields": {
+    "evaluacion": 56,
+    "ejercicio": null,
+    "enunciado": "¿Cuál es el especificador en 'muchos libros'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "t después de llamaste.",
+      "Bebió el vaso de agua (mismo significado, sin énfasis).",
+      "Oración con SN (El perro) y SV (ladra).",
+      "muchos (cuantificador)."
+    ],
+    "respuesta_correcta": "muchos (cuantificador).",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 278,
+  "fields": {
+    "evaluacion": 56,
+    "ejercicio": null,
+    "enunciado": "¿Cuál es el sujeto de 'Me duele la cabeza'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "usado (predicativo del CD).",
+      "limpia.",
+      "de la situación.",
+      "la cabeza (sujeto paciente)."
+    ],
+    "respuesta_correcta": "la cabeza (sujeto paciente).",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 279,
+  "fields": {
+    "evaluacion": 56,
+    "ejercicio": null,
+    "enunciado": "Clasifica 'durante la noche' en 'Llovió durante la noche'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "la cabeza (sujeto paciente).",
+      "llovió mucho.",
+      "CC Tiempo.",
+      "a los niños."
+    ],
+    "respuesta_correcta": "CC Tiempo.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 280,
+  "fields": {
+    "evaluacion": 56,
+    "ejercicio": null,
+    "enunciado": "¿Por qué 'Ven y verás' se considera oración compuesta?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "AYER fui al cine.",
+      "3: alguien regala algo a alguien.",
+      "Tiene dos verbos conjugados (ven y verás).",
+      "alto."
+    ],
+    "respuesta_correcta": "Tiene dos verbos conjugados (ven y verás).",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 281,
+  "fields": {
+    "evaluacion": 57,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'La semana pasada he visto a María' (si la semana pasada ya terminó).",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "viajé (acción terminada en un período cerrado).",
+      "La semana pasada vi a María.",
+      "Ya habrían cenado.",
+      "Juan estará en casa."
+    ],
+    "respuesta_correcta": "La semana pasada vi a María.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 282,
+  "fields": {
+    "evaluacion": 57,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Habrán varias soluciones'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Cada persona tiene su opinión.",
+      "Siento que no puedas venir.",
+      "Habrá varias soluciones.",
+      "Es 1,5 metro de tela (o '1,5 metros de tela son')."
+    ],
+    "respuesta_correcta": "Habrá varias soluciones.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 283,
+  "fields": {
+    "evaluacion": 57,
+    "ejercicio": null,
+    "enunciado": "Reescribe: 'Llevo dos horas esperando' usando 'venir'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Estoy leyendo ahora.",
+      "He dejado de fumar.",
+      "Vengo esperando dos horas.",
+      "Voy a comer en un rato."
+    ],
+    "respuesta_correcta": "Vengo esperando dos horas.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 284,
+  "fields": {
+    "evaluacion": 57,
+    "ejercicio": null,
+    "enunciado": "Identifica el sujeto: 'Estudiar español me apasiona'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Habrá varias soluciones.",
+      "Salgo por el periódico.",
+      "¡Viva el rey!",
+      "Estudiar español"
+    ],
+    "respuesta_correcta": "Estudiar español",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 285,
+  "fields": {
+    "evaluacion": 57,
+    "ejercicio": null,
+    "enunciado": "Pon comillas: 'He leído el capítulo La verdad sobre el caso'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "¿Cómo te llamas?",
+      "He leído el capítulo 'La verdad sobre el caso'.",
+      "Necesitas lo siguiente: coraje y fe.",
+      "Mi hermano llegó tarde."
+    ],
+    "respuesta_correcta": "He leído el capítulo 'La verdad sobre el caso'.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 286,
+  "fields": {
+    "evaluacion": 58,
+    "ejercicio": null,
+    "enunciado": "Completa: 'No pude entrar porque (olvidar) las llaves'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Juan estará en casa.",
+      "Ya habrían cenado.",
+      "tenía",
+      "había olvidado"
+    ],
+    "respuesta_correcta": "había olvidado",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 287,
+  "fields": {
+    "evaluacion": 58,
+    "ejercicio": null,
+    "enunciado": "Convierte al uso hispanoamericano: 'Salgo a por el periódico'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Se destruyeron las casas.",
+      "Salgo por el periódico.",
+      "Es 1,5 metro de tela (o '1,5 metros de tela son').",
+      "Es correcto: 'Respecto al plan...'"
+    ],
+    "respuesta_correcta": "Salgo por el periódico.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 288,
+  "fields": {
+    "evaluacion": 58,
+    "ejercicio": null,
+    "enunciado": "Añade dativo ético: 'No me toques la computadora'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Le escribí una carta.",
+      "No me me toques la computadora (redundante). Mejor 'No me la toques' (siendo 'la' la computadora).",
+      "Dámelo a mí (imperativo) o 'Me lo da' (si es indicativo).",
+      "No me lo digas."
+    ],
+    "respuesta_correcta": "No me me toques la computadora (redundante). Mejor 'No me la toques' (siendo 'la' la computadora).",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 289,
+  "fields": {
+    "evaluacion": 58,
+    "ejercicio": null,
+    "enunciado": "Completa: 'El ladrón ___ ser el vecino' (suposición).",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Hay que decidir pronto.",
+      "Vengo esperando dos horas.",
+      "debe de",
+      "Echó a llover de repente."
+    ],
+    "respuesta_correcta": "debe de",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 290,
+  "fields": {
+    "evaluacion": 58,
+    "ejercicio": null,
+    "enunciado": "¿Debe llevar tilde 'solo' en la frase 'Solo quiero un poco'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El",
+      "personas u organismos.",
+      "Según la normativa actual, no.",
+      "Juan e Ignacio."
+    ],
+    "respuesta_correcta": "Según la normativa actual, no.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 291,
+  "fields": {
+    "evaluacion": 59,
+    "ejercicio": null,
+    "enunciado": "Reescribe usando futuro de conjetura: 'Probablemente Juan está en casa'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Juan estará en casa.",
+      "Ya habrían cenado.",
+      "La semana pasada vi a María.",
+      "tenía"
+    ],
+    "respuesta_correcta": "Juan estará en casa.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 292,
+  "fields": {
+    "evaluacion": 59,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'El software fue instalado' (si se considera extranjerismo adaptado, no requiere comillas; si no, ponerlas).",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "No me gusta...",
+      "Ambas opciones: 'software' es aceptado como hispanizado, por lo que sin comillas está bien.",
+      "sino",
+      "porqué"
+    ],
+    "respuesta_correcta": "Ambas opciones: 'software' es aceptado como hispanizado, por lo que sin comillas está bien.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 293,
+  "fields": {
+    "evaluacion": 59,
+    "ejercicio": null,
+    "enunciado": "Transforma a impersonal: 'La gente come bien aquí'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Se come bien aquí.",
+      "Se destruyeron las casas.",
+      "Basándome en lo dicho, actuaré.",
+      "Salgo por el periódico."
+    ],
+    "respuesta_correcta": "Se come bien aquí.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 294,
+  "fields": {
+    "evaluacion": 59,
+    "ejercicio": null,
+    "enunciado": "Reescribe: 'Ya no fumo' usando la perífrasis.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Echó a llover de repente.",
+      "He dejado de fumar.",
+      "Voy a comer en un rato.",
+      "Estoy leyendo ahora."
+    ],
+    "respuesta_correcta": "He dejado de fumar.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 295,
+  "fields": {
+    "evaluacion": 59,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Éste es mi auto'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "personas u organismos.",
+      "Sí: 'fácil' (grave terminada en l).",
+      "Además",
+      "Este es mi auto."
+    ],
+    "respuesta_correcta": "Este es mi auto.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 296,
+  "fields": {
+    "evaluacion": 60,
+    "ejercicio": null,
+    "enunciado": "Reescribe con condicional de conjetura: 'Seguramente ya habían cenado'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "había olvidado",
+      "Ya habrían cenado.",
+      "La semana pasada vi a María.",
+      "viajé (acción terminada en un período cerrado)."
+    ],
+    "respuesta_correcta": "Ya habrían cenado.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 297,
+  "fields": {
+    "evaluacion": 60,
+    "ejercicio": null,
+    "enunciado": "Pon comas donde falten: 'Necesito papel tijeras pegamento y cartulina'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "No me gusta...",
+      "¿Cómo te llamas?",
+      "Ambas opciones: 'software' es aceptado como hispanizado, por lo que sin comillas está bien.",
+      "Necesito papel, tijeras, pegamento y cartulina."
+    ],
+    "respuesta_correcta": "Necesito papel, tijeras, pegamento y cartulina.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 298,
+  "fields": {
+    "evaluacion": 60,
+    "ejercicio": null,
+    "enunciado": "Convierte a pasiva refleja: 'Fueron destruidas las casas'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Se destruyeron las casas.",
+      "Es 1,5 metro de tela (o '1,5 metros de tela son').",
+      "Se come bien aquí.",
+      "Es correcto: 'Respecto al plan...'"
+    ],
+    "respuesta_correcta": "Se destruyeron las casas.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 299,
+  "fields": {
+    "evaluacion": 60,
+    "ejercicio": null,
+    "enunciado": "Usa 'echar a' en 'De repente empezó a llover'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Vengo esperando dos horas.",
+      "Echó a llover de repente.",
+      "debe de",
+      "He dejado de fumar."
+    ],
+    "respuesta_correcta": "Echó a llover de repente.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 300,
+  "fields": {
+    "evaluacion": 60,
+    "ejercicio": null,
+    "enunciado": "Completa: '___ de ser listo, es simpático'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Además",
+      "Sí: 'corazón' (aguda terminada en n).",
+      "Juan e Ignacio.",
+      "El"
+    ],
+    "respuesta_correcta": "Además",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 301,
+  "fields": {
+    "evaluacion": 61,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Lo dame a mí'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Le dije la verdad.",
+      "Es correcto en imperativo afirmativo. En exclamativa indicativa sería '¡Se lo dices a ella!'",
+      "Los demás vinieron tarde.",
+      "Dámelo a mí (imperativo) o 'Me lo da' (si es indicativo)."
+    ],
+    "respuesta_correcta": "Dámelo a mí (imperativo) o 'Me lo da' (si es indicativo).",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 302,
+  "fields": {
+    "evaluacion": 61,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Llegó tarde pero nadie se enfadó'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Llegó tarde, pero nadie se enfadó.",
+      "A los niños, hay que cuidarlos.",
+      "Mi hermano llegó tarde.",
+      "El día estuvo soleado; por la noche llovió."
+    ],
+    "respuesta_correcta": "Llegó tarde, pero nadie se enfadó.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 303,
+  "fields": {
+    "evaluacion": 61,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Siento de que no puedas venir'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "No, 'alegrarse de que' es correcto porque 'alegrarse' rige la preposición 'de'.",
+      "Cada persona tiene su opinión.",
+      "Había varios errores.",
+      "Siento que no puedas venir."
+    ],
+    "respuesta_correcta": "Siento que no puedas venir.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 304,
+  "fields": {
+    "evaluacion": 61,
+    "ejercicio": null,
+    "enunciado": "Completa: 'No me gusta ____ que dices' (refiriéndose a un concepto general).",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Necesito papel, tijeras, pegamento y cartulina.",
+      "Llegó tarde. No avisó.",
+      "eso",
+      "A los niños, hay que cuidarlos."
+    ],
+    "respuesta_correcta": "eso",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 305,
+  "fields": {
+    "evaluacion": 61,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Respecto al plan, lo aprobamos'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Salgo por el periódico.",
+      "Es correcto: 'Respecto al plan...'",
+      "Siento que no puedas venir.",
+      "Había varios errores."
+    ],
+    "respuesta_correcta": "Es correcto: 'Respecto al plan...'",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 306,
+  "fields": {
+    "evaluacion": 62,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'La dije la verdad'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "No me me toques la computadora (redundante). Mejor 'No me la toques' (siendo 'la' la computadora).",
+      "Voy contigo.",
+      "Le escribí una carta.",
+      "Le dije la verdad."
+    ],
+    "respuesta_correcta": "Le dije la verdad.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 307,
+  "fields": {
+    "evaluacion": 62,
+    "ejercicio": null,
+    "enunciado": "Une con punto y coma: 'El día estuvo soleado. Por la noche llovió'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "—Hola —dijo Juan. —Buenas —respondió Ana.",
+      "El día estuvo soleado; por la noche llovió.",
+      "sino",
+      "No me gusta..."
+    ],
+    "respuesta_correcta": "El día estuvo soleado; por la noche llovió.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 308,
+  "fields": {
+    "evaluacion": 62,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'La mesa, el cual está rota'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "llueva",
+      "La mesa, la cual está rota.",
+      "eso",
+      "Los demás vinieron tarde."
+    ],
+    "respuesta_correcta": "La mesa, la cual está rota.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 309,
+  "fields": {
+    "evaluacion": 62,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Había cientos de problema'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Esperaba leyendo un libro.",
+      "Detrás de él.",
+      "cientos de problemas",
+      "porqué"
+    ],
+    "respuesta_correcta": "cientos de problemas",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 310,
+  "fields": {
+    "evaluacion": 62,
+    "ejercicio": null,
+    "enunciado": "Sustituye por otra expresión: 'En base a lo dicho, actuaré'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Es 1,5 metro de tela (o '1,5 metros de tela son').",
+      "Es correcto: 'Respecto al plan...'",
+      "Se destruyeron las casas.",
+      "Basándome en lo dicho, actuaré."
+    ],
+    "respuesta_correcta": "Basándome en lo dicho, actuaré.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 311,
+  "fields": {
+    "evaluacion": 63,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'El proyecto el que trabajamos es complejo'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Juan e Ignacio.",
+      "El proyecto en el que trabajamos es complejo.",
+      "No, porque es un adjetivo relacional.",
+      "Ustedes vendrán mañana."
+    ],
+    "respuesta_correcta": "El proyecto en el que trabajamos es complejo.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 312,
+  "fields": {
+    "evaluacion": 63,
+    "ejercicio": null,
+    "enunciado": "Añade dos puntos en: 'Necesitas lo siguiente coraje y fe'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "sino",
+      "Querido amigo: Te cuento...",
+      "Llegó tarde. No avisó.",
+      "Necesitas lo siguiente: coraje y fe."
+    ],
+    "respuesta_correcta": "Necesitas lo siguiente: coraje y fe.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 313,
+  "fields": {
+    "evaluacion": 63,
+    "ejercicio": null,
+    "enunciado": "Completa: 'La niña ___ madre trabaja'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "—Hola —dijo Juan. —Buenas —respondió Ana.",
+      "A los niños, hay que cuidarlos.",
+      "Ustedes vendrán mañana.",
+      "cuya"
+    ],
+    "respuesta_correcta": "cuya",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 314,
+  "fields": {
+    "evaluacion": 63,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Les dieron sendos regalos a cada uno' (redundante).",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Debe actuar acorde con las reglas (o 'acorde a las reglas').",
+      "Cualquier",
+      "Yo mismo resolveré el problema.",
+      "Les dieron sendos regalos (sin 'a cada uno')."
+    ],
+    "respuesta_correcta": "Les dieron sendos regalos (sin 'a cada uno').",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 315,
+  "fields": {
+    "evaluacion": 63,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'La escribí una carta'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Los demás vinieron tarde.",
+      "Voy contigo.",
+      "Le escribí una carta.",
+      "Le dije la verdad."
+    ],
+    "respuesta_correcta": "Le escribí una carta.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 316,
+  "fields": {
+    "evaluacion": 64,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Me alegro de que vengas' (¿es dequeísmo?)",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Es correcto: 'Respecto al plan...'",
+      "Es 1,5 metro de tela (o '1,5 metros de tela son').",
+      "No, 'alegrarse de que' es correcto porque 'alegrarse' rige la preposición 'de'.",
+      "Basándome en lo dicho, actuaré."
+    ],
+    "respuesta_correcta": "No, 'alegrarse de que' es correcto porque 'alegrarse' rige la preposición 'de'.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 317,
+  "fields": {
+    "evaluacion": 64,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'No me gusta... .'",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El día estuvo soleado; por la noche llovió.",
+      "Llegó tarde. No avisó.",
+      "¡Viva el rey!",
+      "No me gusta..."
+    ],
+    "respuesta_correcta": "No me gusta...",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 318,
+  "fields": {
+    "evaluacion": 64,
+    "ejercicio": null,
+    "enunciado": "Convierte a negativo: 'Dímelo'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Los demás vinieron tarde.",
+      "No me lo digas.",
+      "Dámelo a mí (imperativo) o 'Me lo da' (si es indicativo).",
+      "Le dije la verdad."
+    ],
+    "respuesta_correcta": "No me lo digas.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 319,
+  "fields": {
+    "evaluacion": 64,
+    "ejercicio": null,
+    "enunciado": "¿Es correcto 'muy presidencial'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Yo mismo resolveré el problema.",
+      "No, porque es un adjetivo relacional.",
+      "Les dieron sendos regalos (sin 'a cada uno').",
+      "Debe actuar acorde con las reglas (o 'acorde a las reglas')."
+    ],
+    "respuesta_correcta": "No, porque es un adjetivo relacional.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 320,
+  "fields": {
+    "evaluacion": 64,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Habían varios errores'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Es correcto: 'Respecto al plan...'",
+      "Cada persona tiene su opinión.",
+      "Había varios errores.",
+      "Es 1,5 metro de tela (o '1,5 metros de tela son')."
+    ],
+    "respuesta_correcta": "Había varios errores.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 321,
+  "fields": {
+    "evaluacion": 65,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Estoy seguro que ganaremos'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Habrá varias soluciones.",
+      "Cada persona tiene su opinión.",
+      "Basándome en lo dicho, actuaré.",
+      "Estoy seguro de que ganaremos."
+    ],
+    "respuesta_correcta": "Estoy seguro de que ganaremos.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 322,
+  "fields": {
+    "evaluacion": 65,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Llegó tarde. no avisó'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "porqué",
+      "Mi hermano llegó tarde.",
+      "Mi vecino, Juan, es simpático.",
+      "Llegó tarde. No avisó."
+    ],
+    "respuesta_correcta": "Llegó tarde. No avisó.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 323,
+  "fields": {
+    "evaluacion": 65,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Voy con ti'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Le escribí una carta.",
+      "Le dije la verdad.",
+      "Dámelo a mí (imperativo) o 'Me lo da' (si es indicativo).",
+      "Voy contigo."
+    ],
+    "respuesta_correcta": "Voy contigo.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 324,
+  "fields": {
+    "evaluacion": 65,
+    "ejercicio": null,
+    "enunciado": "Convierte a titular: 'La policía detuvo al ladrón'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "No, porque es un adjetivo relacional.",
+      "Policía detiene a ladrón (o 'Policía detiene al ladrón' con artículo al ladrón).",
+      "Según la normativa actual, no.",
+      "Los precios de los productos han subido."
+    ],
+    "respuesta_correcta": "Policía detiene a ladrón (o 'Policía detiene al ladrón' con artículo al ladrón).",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 325,
+  "fields": {
+    "evaluacion": 65,
+    "ejercicio": null,
+    "enunciado": "Convierte a expresión normativa: 'Detrás suyo'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "llueve",
+      "Ni siquiera",
+      "A mí no me gusta tampoco (o 'A mí tampoco').",
+      "Detrás de él."
+    ],
+    "respuesta_correcta": "Detrás de él.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 326,
+  "fields": {
+    "evaluacion": 66,
+    "ejercicio": null,
+    "enunciado": "Completa: 'Deseo que (tener) éxito'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Más de uno lo sabe.",
+      "pone",
+      "tenga",
+      "En contextos donde pueda confundirse con el adjetivo 'solo' (sin compañía). Actualmente la RAE desaconseja la tilde."
+    ],
+    "respuesta_correcta": "tenga",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 327,
+  "fields": {
+    "evaluacion": 66,
+    "ejercicio": null,
+    "enunciado": "¿Lleva tilde 'corazon'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Sí: 'corazón' (aguda terminada en n).",
+      "Juan e Ignacio.",
+      "El",
+      "personas u organismos."
+    ],
+    "respuesta_correcta": "Sí: 'corazón' (aguda terminada en n).",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 328,
+  "fields": {
+    "evaluacion": 66,
+    "ejercicio": null,
+    "enunciado": "Elige el verbo adecuado: 'Se ___ triste cuando llueve'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "a",
+      "pone",
+      "Necesito papel, tijeras, pegamento y cartulina.",
+      "No, en textos formales se omite el artículo."
+    ],
+    "respuesta_correcta": "pone",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 329,
+  "fields": {
+    "evaluacion": 66,
+    "ejercicio": null,
+    "enunciado": "¿En qué caso escribirías 'sólo' con tilde?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "A mí no me gusta tampoco (o 'A mí tampoco').",
+      "En contextos donde pueda confundirse con el adjetivo 'solo' (sin compañía). Actualmente la RAE desaconseja la tilde.",
+      "llueve",
+      "Ni siquiera"
+    ],
+    "respuesta_correcta": "En contextos donde pueda confundirse con el adjetivo 'solo' (sin compañía). Actualmente la RAE desaconseja la tilde.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 330,
+  "fields": {
+    "evaluacion": 66,
+    "ejercicio": null,
+    "enunciado": "Reemplaza 'el mismo' por un pronombre: 'Vi la película y luego comenté la misma'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "La niña está cansada.",
+      "Más de uno lo sabe.",
+      "Los precios de los productos han subido.",
+      "Vi la película y luego la comenté."
+    ],
+    "respuesta_correcta": "Vi la película y luego la comenté.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 331,
+  "fields": {
+    "evaluacion": 67,
+    "ejercicio": null,
+    "enunciado": "Completa: 'No pienso que (llover) hoy'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "La niña está cansada.",
+      "Vi la película y luego la comenté.",
+      "llueva",
+      "No, 'alegrarse de que' es correcto porque 'alegrarse' rige la preposición 'de'."
+    ],
+    "respuesta_correcta": "llueva",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 332,
+  "fields": {
+    "evaluacion": 67,
+    "ejercicio": null,
+    "enunciado": "¿Lleva tilde 'fácil'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Sí: 'fácil' (grave terminada en l).",
+      "No, porque 'lenta' no tiene tilde.",
+      "Según la normativa actual, no.",
+      "No, porque es grave y termina en vocal."
+    ],
+    "respuesta_correcta": "Sí: 'fácil' (grave terminada en l).",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 333,
+  "fields": {
+    "evaluacion": 67,
+    "ejercicio": null,
+    "enunciado": "Completa: 'Quizás (llover) esta tarde' (probable).",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "En contextos donde pueda confundirse con el adjetivo 'solo' (sin compañía). Actualmente la RAE desaconseja la tilde.",
+      "llueve",
+      "A mí no me gusta tampoco (o 'A mí tampoco').",
+      "Detrás de él."
+    ],
+    "respuesta_correcta": "llueve",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 334,
+  "fields": {
+    "evaluacion": 67,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Cómo te llamas?'",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Mi hermano llegó tarde.",
+      "No me gusta...",
+      "¿Cómo te llamas?",
+      "¡Viva el rey!"
+    ],
+    "respuesta_correcta": "¿Cómo te llamas?",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 335,
+  "fields": {
+    "evaluacion": 67,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Cada personas tienen su opinión'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Se destruyeron las casas.",
+      "Salgo por el periódico.",
+      "Cada persona tiene su opinión.",
+      "Basándome en lo dicho, actuaré."
+    ],
+    "respuesta_correcta": "Cada persona tiene su opinión.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 336,
+  "fields": {
+    "evaluacion": 68,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Pienso que sea tarde' (cuando se afirma seguridad).",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "He dejado de fumar.",
+      "Voy a comer en un rato.",
+      "Pienso que es tarde.",
+      "Se come bien aquí."
+    ],
+    "respuesta_correcta": "Pienso que es tarde.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 337,
+  "fields": {
+    "evaluacion": 68,
+    "ejercicio": null,
+    "enunciado": "¿Lleva tilde 'amigo'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "No, porque 'lenta' no tiene tilde.",
+      "No, porque es grave y termina en vocal.",
+      "Juan e Ignacio.",
+      "personas u organismos."
+    ],
+    "respuesta_correcta": "No, porque es grave y termina en vocal.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 338,
+  "fields": {
+    "evaluacion": 68,
+    "ejercicio": null,
+    "enunciado": "Completa: 'Aunque (ser) tarde, iremos' (con certeza de que es tarde).",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Es 1,5 metro de tela (o '1,5 metros de tela son').",
+      "es",
+      "a",
+      "He dejado de fumar."
+    ],
+    "respuesta_correcta": "es",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 339,
+  "fields": {
+    "evaluacion": 68,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Viva el rey!'",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Necesitas lo siguiente: coraje y fe.",
+      "¡Viva el rey!",
+      "Necesito papel, tijeras, pegamento y cartulina.",
+      "El día estuvo soleado; por la noche llovió."
+    ],
+    "respuesta_correcta": "¡Viva el rey!",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 340,
+  "fields": {
+    "evaluacion": 68,
+    "ejercicio": null,
+    "enunciado": "Completa: '___ estudiante puede participar'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Cualquier",
+      "No, porque es un adjetivo relacional.",
+      "Debe actuar acorde con las reglas (o 'acorde a las reglas').",
+      "Yo mismo resolveré el problema."
+    ],
+    "respuesta_correcta": "Cualquier",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 341,
+  "fields": {
+    "evaluacion": 69,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'bio'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "bien",
+      "antes",
+      "conducir",
+      "vida"
+    ],
+    "respuesta_correcta": "vida",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 342,
+  "fields": {
+    "evaluacion": 69,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'phone'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "seis",
+      "sonido",
+      "cabeza",
+      "grande"
+    ],
+    "respuesta_correcta": "sonido",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 343,
+  "fields": {
+    "evaluacion": 69,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'path'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "sentimiento o enfermedad",
+      "diez",
+      "crecer",
+      "alrededor"
+    ],
+    "respuesta_correcta": "sentimiento o enfermedad",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 344,
+  "fields": {
+    "evaluacion": 69,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'arch'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "primero o jefe",
+      "leer",
+      "viejo",
+      "sobre"
+    ],
+    "respuesta_correcta": "primero o jefe",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 345,
+  "fields": {
+    "evaluacion": 69,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'spec'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "muerte",
+      "seis",
+      "dentro",
+      "mirar"
+    ],
+    "respuesta_correcta": "mirar",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 346,
+  "fields": {
+    "evaluacion": 70,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'geo'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "más allá",
+      "junto",
+      "tierra",
+      "entre"
+    ],
+    "respuesta_correcta": "tierra",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 347,
+  "fields": {
+    "evaluacion": 70,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'graph'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "viejo",
+      "más allá",
+      "escribir",
+      "ver"
+    ],
+    "respuesta_correcta": "escribir",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 348,
+  "fields": {
+    "evaluacion": 70,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'theos'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "pocos",
+      "después",
+      "dios",
+      "bien"
+    ],
+    "respuesta_correcta": "dios",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 349,
+  "fields": {
+    "evaluacion": 70,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'gen'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "llevar",
+      "oír",
+      "bien",
+      "nacer u origen"
+    ],
+    "respuesta_correcta": "nacer u origen",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 350,
+  "fields": {
+    "evaluacion": 70,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'aud'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "oír",
+      "todo",
+      "junto",
+      "guerra"
+    ],
+    "respuesta_correcta": "oír",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 351,
+  "fields": {
+    "evaluacion": 71,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'aqua'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "agua",
+      "exceso",
+      "a través",
+      "año"
+    ],
+    "respuesta_correcta": "agua",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 352,
+  "fields": {
+    "evaluacion": 71,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'logos'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "contra",
+      "diferente",
+      "estudio o palabra",
+      "cien"
+    ],
+    "respuesta_correcta": "estudio o palabra",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 353,
+  "fields": {
+    "evaluacion": 71,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'demos'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "nuevo",
+      "alrededor",
+      "a favor",
+      "pueblo"
+    ],
+    "respuesta_correcta": "pueblo",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 354,
+  "fields": {
+    "evaluacion": 71,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'dict'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "sentimiento o enfermedad",
+      "hacer",
+      "después",
+      "decir"
+    ],
+    "respuesta_correcta": "decir",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 355,
+  "fields": {
+    "evaluacion": 71,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'vid'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "vida",
+      "igual",
+      "guerra",
+      "ver"
+    ],
+    "respuesta_correcta": "ver",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 356,
+  "fields": {
+    "evaluacion": 72,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'chron'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "tiempo",
+      "tres",
+      "primero",
+      "junto a"
+    ],
+    "respuesta_correcta": "tiempo",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 357,
+  "fields": {
+    "evaluacion": 72,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'anthrop'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "ser humano",
+      "bien",
+      "mirar",
+      "cabeza"
+    ],
+    "respuesta_correcta": "ser humano",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 358,
+  "fields": {
+    "evaluacion": 72,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'cracy'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "mal",
+      "uno",
+      "atrás",
+      "gobierno"
+    ],
+    "respuesta_correcta": "gobierno",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 359,
+  "fields": {
+    "evaluacion": 72,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'scrib'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "verdad",
+      "ser humano",
+      "escribir",
+      "dentro"
+    ],
+    "respuesta_correcta": "escribir",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 360,
+  "fields": {
+    "evaluacion": 72,
+    "ejercicio": null,
+    "enunciado": "Crea una palabra con la raíz 'ped'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "muerte",
+      "pie",
+      "tiempo",
+      "ciudadano"
+    ],
+    "respuesta_correcta": "pie",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 361,
+  "fields": {
+    "evaluacion": 73,
+    "ejercicio": null,
+    "enunciado": "¿Cuál es el fonema que diferencia 'casa' y 'caza' en el español peninsular?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Masculino (el azúcar), aunque en algunos países se usa femenino (la azúcar).",
+      "Los mecanismos que conectan oraciones (anáforas, conectores, elipsis).",
+      "La cabeza (sujeto paciente).",
+      "/s/ y /θ/."
+    ],
+    "respuesta_correcta": "/s/ y /θ/.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 362,
+  "fields": {
+    "evaluacion": 73,
+    "ejercicio": null,
+    "enunciado": "Descompón 'releer' en morfemas.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Oración compuesta subordinada adverbial concesiva.",
+      "Lactem (con evolución fonética).",
+      "re- (prefijo) + le- (raíz) + -er (infinitivo).",
+      "Para que el oyente interprete el sentido opuesto."
+    ],
+    "respuesta_correcta": "re- (prefijo) + le- (raíz) + -er (infinitivo).",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 363,
+  "fields": {
+    "evaluacion": 73,
+    "ejercicio": null,
+    "enunciado": "¿Cuál es el género de 'azúcar'? ¿Es variable?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Del árabe 'sutayha', reinterpretado como 'azotea'.",
+      "El sarcasmo es más hiriente y explícitamente burlón.",
+      "Bimembre con sujeto tácito (ellos).",
+      "Masculino (el azúcar), aunque en algunos países se usa femenino (la azúcar)."
+    ],
+    "respuesta_correcta": "Masculino (el azúcar), aunque en algunos países se usa femenino (la azúcar).",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 364,
+  "fields": {
+    "evaluacion": 73,
+    "ejercicio": null,
+    "enunciado": "¿Cuál es el sujeto de 'Me duele la cabeza'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "flores.",
+      "casa.",
+      "a tu hermana (complemento directo de persona, con 'a').",
+      "La cabeza (sujeto paciente)."
+    ],
+    "respuesta_correcta": "La cabeza (sujeto paciente).",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 365,
+  "fields": {
+    "evaluacion": 73,
+    "ejercicio": null,
+    "enunciado": "Clasifica 'Aunque llueva, saldré'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "casa.",
+      "paisajes.",
+      "Oración compuesta subordinada adverbial concesiva.",
+      "La cabeza (sujeto paciente)."
+    ],
+    "respuesta_correcta": "Oración compuesta subordinada adverbial concesiva.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 366,
+  "fields": {
+    "evaluacion": 74,
+    "ejercicio": null,
+    "enunciado": "Da un alófono de /d/ en posición intervocálica.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "[ð] como en 'dedo'.",
+      "Mesa, silla, armario.",
+      "Desenmascarar la dominación y la desigualdad a través del lenguaje.",
+      "Veloz."
+    ],
+    "respuesta_correcta": "[ð] como en 'dedo'.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 367,
+  "fields": {
+    "evaluacion": 74,
+    "ejercicio": null,
+    "enunciado": "Identifica el lexema en 'floristería'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Pérdida de vocabulario, influencia de la lengua dominante, menor competencia formal.",
+      "flor- (aunque también podría ser 'florist-'; la raíz es 'flor').",
+      "Para que el oyente interprete el sentido opuesto.",
+      "La Asociación de Academias de la Lengua Española (ASALE)."
+    ],
+    "respuesta_correcta": "flor- (aunque también podría ser 'florist-'; la raíz es 'flor').",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 368,
+  "fields": {
+    "evaluacion": 74,
+    "ejercicio": null,
+    "enunciado": "¿Cómo se forma el plural de 'crisis'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Invariable: 'las crisis'.",
+      "La arbitrariedad del signo.",
+      "Frutilla.",
+      "Bug, código, compilar."
+    ],
+    "respuesta_correcta": "Invariable: 'las crisis'.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 369,
+  "fields": {
+    "evaluacion": 74,
+    "ejercicio": null,
+    "enunciado": "Señala el CD en 'Ayer vi a tu hermana'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "a tu hermana (complemento directo de persona, con 'a').",
+      "Unimembre (impersonal con 'hay').",
+      "La cabeza (sujeto paciente).",
+      "casa."
+    ],
+    "respuesta_correcta": "a tu hermana (complemento directo de persona, con 'a').",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 370,
+  "fields": {
+    "evaluacion": 74,
+    "ejercicio": null,
+    "enunciado": "¿Qué función tiene 'que estudies' en 'Es necesario que estudies'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "La cabeza (sujeto paciente).",
+      "flores.",
+      "Circunstancial de modo (tarde).",
+      "Sujeto (oración subordinada sustantiva)."
+    ],
+    "respuesta_correcta": "Sujeto (oración subordinada sustantiva).",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 371,
+  "fields": {
+    "evaluacion": 75,
+    "ejercicio": null,
+    "enunciado": "Divide en sílabas la palabra 'aeropuerto'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Fática (verificar el canal).",
+      "El espanglish o code-switching.",
+      "a-e-ro-puer-to (5 sílabas).",
+      "Del náhuatl 'xocolātl'."
+    ],
+    "respuesta_correcta": "a-e-ro-puer-to (5 sílabas).",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 372,
+  "fields": {
+    "evaluacion": 75,
+    "ejercicio": null,
+    "enunciado": "¿Qué sufijo forma adjetivos a partir de verbos (ej. 'hablador')?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "-ito, -illo, -ico, -ín, según la región.",
+      "-dor (también -or, -ivo).",
+      "Aumenta la cortesía al expresar deseo de manera menos directa.",
+      "deber + infinitivo (perífrasis de obligación)."
+    ],
+    "respuesta_correcta": "-dor (también -or, -ivo).",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 373,
+  "fields": {
+    "evaluacion": 75,
+    "ejercicio": null,
+    "enunciado": "Señala el núcleo del sintagma 'Los hermosos paisajes naturales'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Unimembre (impersonal con 'hay').",
+      "flores.",
+      "a los niños.",
+      "paisajes."
+    ],
+    "respuesta_correcta": "paisajes.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 374,
+  "fields": {
+    "evaluacion": 75,
+    "ejercicio": null,
+    "enunciado": "Extrae el CI de 'Les compré un regalo a los niños'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "paisajes.",
+      "a los niños.",
+      "La cabeza (sujeto paciente).",
+      "Circunstancial de modo (tarde)."
+    ],
+    "respuesta_correcta": "a los niños.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 375,
+  "fields": {
+    "evaluacion": 75,
+    "ejercicio": null,
+    "enunciado": "Señala el antecedente en 'La casa donde vivo es vieja'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "flores.",
+      "paisajes.",
+      "Circunstancial de modo (tarde).",
+      "casa."
+    ],
+    "respuesta_correcta": "casa.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 376,
+  "fields": {
+    "evaluacion": 76,
+    "ejercicio": null,
+    "enunciado": "Señala la sílaba tónica en 'características'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El lugar y momento en que ocurre la comunicación.",
+      "/o/ ~ /ue/ (diptongación).",
+      "Veloz.",
+      "ca-rac-te-RÍS-ti-cas (en 'rís')."
+    ],
+    "respuesta_correcta": "ca-rac-te-RÍS-ti-cas (en 'rís').",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 377,
+  "fields": {
+    "evaluacion": 76,
+    "ejercicio": null,
+    "enunciado": "Identifica el morfema de tiempo en 'hablaron'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "-aro- (pretérito perfecto simple) o '-ron' (desinencia).",
+      "El niño produce sílabas repetitivas (mamama, bababa).",
+      "Máxima de cantidad (da información excesiva).",
+      "El sarcasmo es más hiriente y explícitamente burlón."
+    ],
+    "respuesta_correcta": "-aro- (pretérito perfecto simple) o '-ron' (desinencia).",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 378,
+  "fields": {
+    "evaluacion": 76,
+    "ejercicio": null,
+    "enunciado": "Identifica el complemento directo en 'Juan regaló flores a María'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Oración compuesta subordinada adverbial concesiva.",
+      "flores.",
+      "La cabeza (sujeto paciente).",
+      "casa."
+    ],
+    "respuesta_correcta": "flores.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 379,
+  "fields": {
+    "evaluacion": 76,
+    "ejercicio": null,
+    "enunciado": "Clasifica el complemento en 'Llegamos tarde'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "deber + infinitivo (perífrasis de obligación).",
+      "a tu hermana (complemento directo de persona, con 'a').",
+      "Circunstancial de modo (tarde).",
+      "Final."
+    ],
+    "respuesta_correcta": "Circunstancial de modo (tarde).",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 380,
+  "fields": {
+    "evaluacion": 76,
+    "ejercicio": null,
+    "enunciado": "¿Qué tipo de subordinada es 'Estudia para que apruebes'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "a tu hermana (complemento directo de persona, con 'a').",
+      "La cabeza (sujeto paciente).",
+      "Bimembre con sujeto tácito (ellos).",
+      "Final."
+    ],
+    "respuesta_correcta": "Final.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 381,
+  "fields": {
+    "evaluacion": 77,
+    "ejercicio": null,
+    "enunciado": "Crea una breve escena realista con un elemento mágico que los personajes acepten con normalidad.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Señores, no me vengan con metáforas / si apenas sé contar hasta tres.",
+      "Mientras Juan cocinaba, los frijoles comenzaron a bailar en la olla; él solo sonrió y añadió más comino.",
+      "Poética que sostiene que el poeta debe crear una realidad nueva, no imitar la naturaleza. El poema es un objeto autónomo.",
+      "La poesía conversacional rechaza el esteticismo y la retórica elevada, usa el lenguaje de la calle."
+    ],
+    "respuesta_correcta": "Mientras Juan cocinaba, los frijoles comenzaron a bailar en la olla; él solo sonrió y añadió más comino.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 382,
+  "fields": {
+    "evaluacion": 77,
+    "ejercicio": null,
+    "enunciado": "¿Qué diferencia la poesía conversacional del modernismo?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Que idealiza la realidad latinoamericana y no representa la modernidad violenta, el consumismo y la globalización.",
+      "Mientras Juan cocinaba, los frijoles comenzaron a bailar en la olla; él solo sonrió y añadió más comino.",
+      "Experimentación narrativa (saltos temporales, multiperspectivismo) y compromiso político.",
+      "La poesía conversacional rechaza el esteticismo y la retórica elevada, usa el lenguaje de la calle."
+    ],
+    "respuesta_correcta": "La poesía conversacional rechaza el esteticismo y la retórica elevada, usa el lenguaje de la calle.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 383,
+  "fields": {
+    "evaluacion": 77,
+    "ejercicio": null,
+    "enunciado": "Señala un rasgo del neobarroco.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Ya era tarde. Las sombras se alargaban en el patio.",
+      "Sonó el teléfono. Nadie contestó. Silencio.",
+      "Che, loco, ¿viste lo que pasó? Se armó un lío bárbaro.",
+      "Uso de neologismos, hipérbaton, sincretismo cultural y sensorial."
+    ],
+    "respuesta_correcta": "Uso de neologismos, hipérbaton, sincretismo cultural y sensorial.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 384,
+  "fields": {
+    "evaluacion": 77,
+    "ejercicio": null,
+    "enunciado": "¿Qué obra de Cortázar trata el exilio?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Libro de Manuel (novela) o sus cuentos.",
+      "Defensa del árbol caído de Gonzalo Rojas.",
+      "La fundación de Macondo por José Arcadio Buendía y la llegada de los gitanos.",
+      "Lenguaje coloquial violento, narrador testigo e ironía."
+    ],
+    "respuesta_correcta": "Libro de Manuel (novela) o sus cuentos.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 385,
+  "fields": {
+    "evaluacion": 77,
+    "ejercicio": null,
+    "enunciado": "¿Cómo se debe leer 'Rayuela' según el autor?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Rayuela, con capítulos prescindibles y collages.",
+      "De manera no lineal, saltando de capítulo según un orden propuesto.",
+      "El obsceno pájaro de la noche (Donoso) o Pedro Páramo (Rulfo).",
+      "El detective guardó el revólver, miró el expediente y pensó que quizás nunca se sabría la verdad."
+    ],
+    "respuesta_correcta": "De manera no lineal, saltando de capítulo según un orden propuesto.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 386,
+  "fields": {
+    "evaluacion": 78,
+    "ejercicio": null,
+    "enunciado": "Menciona dos características comunes en las novelas del Boom.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Poética que sostiene que el poeta debe crear una realidad nueva, no imitar la naturaleza. El poema es un objeto autónomo.",
+      "La casa de los espíritus (1982).",
+      "Experimentación narrativa (saltos temporales, multiperspectivismo) y compromiso político.",
+      "Que idealiza la realidad latinoamericana y no representa la modernidad violenta, el consumismo y la globalización."
+    ],
+    "respuesta_correcta": "Experimentación narrativa (saltos temporales, multiperspectivismo) y compromiso político.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 387,
+  "fields": {
+    "evaluacion": 78,
+    "ejercicio": null,
+    "enunciado": "Escribe un verso al estilo antipoético.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Que idealiza la realidad latinoamericana y no representa la modernidad violenta, el consumismo y la globalización.",
+      "Señores, no me vengan con metáforas / si apenas sé contar hasta tres.",
+      "Culto a la belleza, uso de mitología y temas exóticos, perfección formal.",
+      "La casa de los espíritus (1982)."
+    ],
+    "respuesta_correcta": "Señores, no me vengan con metáforas / si apenas sé contar hasta tres.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 388,
+  "fields": {
+    "evaluacion": 78,
+    "ejercicio": null,
+    "enunciado": "Crea un microrelato de una línea.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "La realidad estadounidense, el racismo, la guerra de Cuba.",
+      "Cuando despertó, el dinosaurio todavía estaba allí (Monterroso).",
+      "La nueva novela histórica cuestiona la verdad oficial, incluye anacronismos, parodia y personajes marginales.",
+      "El rol del escritor y la posible manipulación de la voz del testigo."
+    ],
+    "respuesta_correcta": "Cuando despertó, el dinosaurio todavía estaba allí (Monterroso).",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 389,
+  "fields": {
+    "evaluacion": 78,
+    "ejercicio": null,
+    "enunciado": "¿Qué elementos folkóricos incluye Lydia Cabrera?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Representa la libertad, la valentía y la identidad nacional frente al progreso urbano.",
+      "Nicaragua (poesía sandinista).",
+      "Cuentos de origen africano, leyendas de orishas, lenguaje cubano popular.",
+      "La separación del mundo conocido, las pruebas y el regreso con un conocimiento nuevo."
+    ],
+    "respuesta_correcta": "Cuentos de origen africano, leyendas de orishas, lenguaje cubano popular.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 390,
+  "fields": {
+    "evaluacion": 78,
+    "ejercicio": null,
+    "enunciado": "¿Cuál es la diferencia entre real maravilloso y realismo mágico?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El real maravilloso considera que lo fantástico es inherente a la realidad americana; el realismo mágico es una técnica literaria.",
+      "Entras al café y ves a la mujer del abrigo rojo. Sabes que es ella por la forma en que sostiene la taza.",
+      "Podría contarte la verdad, pero prefiero adornar un poco, como ella habría querido.",
+      "Me despertó el café con leche / y la noticia de otro asalto en el subte."
+    ],
+    "respuesta_correcta": "El real maravilloso considera que lo fantástico es inherente a la realidad americana; el realismo mágico es una técnica literaria.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 391,
+  "fields": {
+    "evaluacion": 79,
+    "ejercicio": null,
+    "enunciado": "¿Qué obra de Isabel Allende pertenece al Postboom?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Que idealiza la realidad latinoamericana y no representa la modernidad violenta, el consumismo y la globalización.",
+      "Poética que sostiene que el poeta debe crear una realidad nueva, no imitar la naturaleza. El poema es un objeto autónomo.",
+      "Señores, no me vengan con metáforas / si apenas sé contar hasta tres.",
+      "La casa de los espíritus (1982)."
+    ],
+    "respuesta_correcta": "La casa de los espíritus (1982).",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 392,
+  "fields": {
+    "evaluacion": 79,
+    "ejercicio": null,
+    "enunciado": "¿Cómo se diferencia de la novela histórica tradicional?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Cuando despertó, el dinosaurio todavía estaba allí (Monterroso).",
+      "El rol del escritor y la posible manipulación de la voz del testigo.",
+      "La nueva novela histórica cuestiona la verdad oficial, incluye anacronismos, parodia y personajes marginales.",
+      "La realidad estadounidense, el racismo, la guerra de Cuba."
+    ],
+    "respuesta_correcta": "La nueva novela histórica cuestiona la verdad oficial, incluye anacronismos, parodia y personajes marginales.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 393,
+  "fields": {
+    "evaluacion": 79,
+    "ejercicio": null,
+    "enunciado": "¿Qué tema trataba Martí en sus crónicas?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El rol del escritor y la posible manipulación de la voz del testigo.",
+      "La nueva novela histórica cuestiona la verdad oficial, incluye anacronismos, parodia y personajes marginales.",
+      "La realidad estadounidense, el racismo, la guerra de Cuba.",
+      "Cuando despertó, el dinosaurio todavía estaba allí (Monterroso)."
+    ],
+    "respuesta_correcta": "La realidad estadounidense, el racismo, la guerra de Cuba.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 394,
+  "fields": {
+    "evaluacion": 79,
+    "ejercicio": null,
+    "enunciado": "¿Qué es un caligrama?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Sobre la rama / el pájaro se calla / cae la lluvia.",
+      "La amada perdida, la musa y también la poesía misma.",
+      "Veinte años más tarde, ella comprendería que aquel gesto era una declaración de amor.",
+      "Un poema cuya disposición tipográfica dibuja la figura aludida en el texto."
+    ],
+    "respuesta_correcta": "Un poema cuya disposición tipográfica dibuja la figura aludida en el texto.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 395,
+  "fields": {
+    "evaluacion": 79,
+    "ejercicio": null,
+    "enunciado": "Contrasta con el narrador omnisciente tradicional.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Entras al café y ves a la mujer del abrigo rojo. Sabes que es ella por la forma en que sostiene la taza.",
+      "Nunca supe qué pasó realmente entre ellos. Solo vi sus manos temblar sobre el mantel.",
+      "El omnisciente sabe todo; el equisciente sabe solo lo que sabe el personaje.",
+      "El abuelo estaba quieto, pero yo pensaba que solo dormía una siesta larga."
+    ],
+    "respuesta_correcta": "El omnisciente sabe todo; el equisciente sabe solo lo que sabe el personaje.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 396,
+  "fields": {
+    "evaluacion": 80,
+    "ejercicio": null,
+    "enunciado": "¿Cuál es la diferencia entre indigenismo e indianismo?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Son, rumba, motivos del lenguaje afrocubano.",
+      "Lumpérica (1983).",
+      "El indigenismo es escrito por autores no indígenas (o mestizos) y con mirada social; el indianismo es idealización romántica del indígena.",
+      "Elicura Chihuailaf (mapudungun-español)."
+    ],
+    "respuesta_correcta": "El indigenismo es escrito por autores no indígenas (o mestizos) y con mirada social; el indianismo es idealización romántica del indígena.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 397,
+  "fields": {
+    "evaluacion": 80,
+    "ejercicio": null,
+    "enunciado": "¿Qué debate ético plantea el testimonio?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El rol del escritor y la posible manipulación de la voz del testigo.",
+      "La nueva novela histórica cuestiona la verdad oficial, incluye anacronismos, parodia y personajes marginales.",
+      "La realidad estadounidense, el racismo, la guerra de Cuba.",
+      "Cuando despertó, el dinosaurio todavía estaba allí (Monterroso)."
+    ],
+    "respuesta_correcta": "El rol del escritor y la posible manipulación de la voz del testigo.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 398,
+  "fields": {
+    "evaluacion": 80,
+    "ejercicio": null,
+    "enunciado": "Cita una novela de Diamela Eltit.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El indigenismo es escrito por autores no indígenas (o mestizos) y con mirada social; el indianismo es idealización romántica del indígena.",
+      "Son, rumba, motivos del lenguaje afrocubano.",
+      "Lumpérica (1983).",
+      "Me despertó el café con leche / y la noticia de otro asalto en el subte."
+    ],
+    "respuesta_correcta": "Lumpérica (1983).",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 399,
+  "fields": {
+    "evaluacion": 80,
+    "ejercicio": null,
+    "enunciado": "¿Qué obra de Cortázar mezcla cuento, poesía y ensayo?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El detective guardó el revólver, miró el expediente y pensó que quizás nunca se sabría la verdad.",
+      "El obsceno pájaro de la noche (Donoso) o Pedro Páramo (Rulfo).",
+      "De manera no lineal, saltando de capítulo según un orden propuesto.",
+      "Rayuela, con capítulos prescindibles y collages."
+    ],
+    "respuesta_correcta": "Rayuela, con capítulos prescindibles y collages.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 400,
+  "fields": {
+    "evaluacion": 80,
+    "ejercicio": null,
+    "enunciado": "Menciona otra novela de estructura circular.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Rayuela, con capítulos prescindibles y collages.",
+      "El detective guardó el revólver, miró el expediente y pensó que quizás nunca se sabría la verdad.",
+      "El obsceno pájaro de la noche (Donoso) o Pedro Páramo (Rulfo).",
+      "De manera no lineal, saltando de capítulo según un orden propuesto."
+    ],
+    "respuesta_correcta": "El obsceno pájaro de la noche (Donoso) o Pedro Páramo (Rulfo).",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 401,
+  "fields": {
+    "evaluacion": 81,
+    "ejercicio": null,
+    "enunciado": "¿Qué autor mapuche ha escrito poesía bilingüe?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Me despertó el café con leche / y la noticia de otro asalto en el subte.",
+      "Elicura Chihuailaf (mapudungun-español).",
+      "El indigenismo es escrito por autores no indígenas (o mestizos) y con mirada social; el indianismo es idealización romántica del indígena.",
+      "Son, rumba, motivos del lenguaje afrocubano."
+    ],
+    "respuesta_correcta": "Elicura Chihuailaf (mapudungun-español).",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 402,
+  "fields": {
+    "evaluacion": 81,
+    "ejercicio": null,
+    "enunciado": "¿Qué novela de Vargas Llosa trata sobre Trujillo?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El mármol suspiró y abrió los ojos.",
+      "La fiesta del chivo.",
+      "El omnisciente sabe todo; el equisciente sabe solo lo que sabe el personaje.",
+      "Personajes indefensos, animales o insectos amenazantes, ambientes rurales y aislamiento."
+    ],
+    "respuesta_correcta": "La fiesta del chivo.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 403,
+  "fields": {
+    "evaluacion": 81,
+    "ejercicio": null,
+    "enunciado": "¿Qué país centroamericano destacó en poesía revolucionaria?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Es un personaje colectivo que devora a los explotados y a los propios explotadores.",
+      "La fundación de Macondo por José Arcadio Buendía y la llegada de los gitanos.",
+      "Nicaragua (poesía sandinista).",
+      "Defensa del árbol caído de Gonzalo Rojas."
+    ],
+    "respuesta_correcta": "Nicaragua (poesía sandinista).",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 404,
+  "fields": {
+    "evaluacion": 81,
+    "ejercicio": null,
+    "enunciado": "Crea una jitanjáfora de tres sílabas.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El doble de Adán Buenosayres (Marechal) o los hermanos gemelos en 'La muerte de Artemio Cruz'.",
+      "El narrador dudó si incluir esta metáfora, pero al fin decidió que el lector la apreciaría.",
+      "Tralalí, tarará, chumbambá.",
+      "Aumenta la sensación de veracidad, introduce un narrador testigo y permite metalepsis."
+    ],
+    "respuesta_correcta": "Tralalí, tarará, chumbambá.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 405,
+  "fields": {
+    "evaluacion": 81,
+    "ejercicio": null,
+    "enunciado": "¿Qué mito fundacional aparece en 'Cien años de soledad'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Es un personaje colectivo que devora a los explotados y a los propios explotadores.",
+      "La separación del mundo conocido, las pruebas y el regreso con un conocimiento nuevo.",
+      "La fundación de Macondo por José Arcadio Buendía y la llegada de los gitanos.",
+      "Defensa del árbol caído de Gonzalo Rojas."
+    ],
+    "respuesta_correcta": "La fundación de Macondo por José Arcadio Buendía y la llegada de los gitanos.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 406,
+  "fields": {
+    "evaluacion": 82,
+    "ejercicio": null,
+    "enunciado": "¿Qué problema aborda 'Huasipungo'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "La poesía conversacional rechaza el esteticismo y la retórica elevada, usa el lenguaje de la calle.",
+      "Que idealiza la realidad latinoamericana y no representa la modernidad violenta, el consumismo y la globalización.",
+      "Mientras Juan cocinaba, los frijoles comenzaron a bailar en la olla; él solo sonrió y añadió más comino.",
+      "La explotación de los indígenas en los latifundios ecuatorianos."
+    ],
+    "respuesta_correcta": "La explotación de los indígenas en los latifundios ecuatorianos.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 407,
+  "fields": {
+    "evaluacion": 82,
+    "ejercicio": null,
+    "enunciado": "¿Qué valor simbólico tiene el gaucho en la literatura argentina?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Sobre la rama / el pájaro se calla / cae la lluvia.",
+      "La degradación social, la hipocresía moral y la víctima del sistema.",
+      "Representa la libertad, la valentía y la identidad nacional frente al progreso urbano.",
+      "De manera no lineal, saltando de capítulo según un orden propuesto."
+    ],
+    "respuesta_correcta": "Representa la libertad, la valentía y la identidad nacional frente al progreso urbano.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 408,
+  "fields": {
+    "evaluacion": 82,
+    "ejercicio": null,
+    "enunciado": "¿Qué obra de Arguedas es una novela de formación?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Los ríos profundos.",
+      "Lumpérica (1983).",
+      "El final abierto, la muerte, la reflexión.",
+      "Cuentan los viejos que en la quebrada del águila, cuando cae la noche, se oyen gemidos de una mujer que busca a sus hijos perdidos."
+    ],
+    "respuesta_correcta": "Los ríos profundos.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 409,
+  "fields": {
+    "evaluacion": 82,
+    "ejercicio": null,
+    "enunciado": "Escribe una frase en flujo de conciencia.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "La luz de la tarde qué ruido el tráfico y ella se fue y yo aquí sentado recordando...",
+      "Enriquece la visión de los hechos, muestra la complejidad y subjetividad de la realidad.",
+      "Sensación de destino inexorable, de repetición trágica.",
+      "La amada perdida, la musa y también la poesía misma."
+    ],
+    "respuesta_correcta": "La luz de la tarde qué ruido el tráfico y ella se fue y yo aquí sentado recordando...",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 410,
+  "fields": {
+    "evaluacion": 82,
+    "ejercicio": null,
+    "enunciado": "Da un ejemplo de suplantación en la literatura hispanoamericana.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El doble de Adán Buenosayres (Marechal) o los hermanos gemelos en 'La muerte de Artemio Cruz'.",
+      "Aumenta la sensación de veracidad, introduce un narrador testigo y permite metalepsis.",
+      "Bosque que arde en silencio.",
+      "Los cadáveres de los sicarios balanceándose o la descripción de una masacre como algo cotidiano."
+    ],
+    "respuesta_correcta": "El doble de Adán Buenosayres (Marechal) o los hermanos gemelos en 'La muerte de Artemio Cruz'.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 411,
+  "fields": {
+    "evaluacion": 83,
+    "ejercicio": null,
+    "enunciado": "Cita dos características del Modernismo.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Mientras Juan cocinaba, los frijoles comenzaron a bailar en la olla; él solo sonrió y añadió más comino.",
+      "Culto a la belleza, uso de mitología y temas exóticos, perfección formal.",
+      "La poesía conversacional rechaza el esteticismo y la retórica elevada, usa el lenguaje de la calle.",
+      "Poética que sostiene que el poeta debe crear una realidad nueva, no imitar la naturaleza. El poema es un objeto autónomo."
+    ],
+    "respuesta_correcta": "Culto a la belleza, uso de mitología y temas exóticos, perfección formal.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 412,
+  "fields": {
+    "evaluacion": 83,
+    "ejercicio": null,
+    "enunciado": "¿Qué recurso literario usa Vallejo en 'La virgen de los sicarios'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "La fundación de Macondo por José Arcadio Buendía y la llegada de los gitanos.",
+      "Lenguaje coloquial violento, narrador testigo e ironía.",
+      "Libro de Manuel (novela) o sus cuentos.",
+      "Defensa del árbol caído de Gonzalo Rojas."
+    ],
+    "respuesta_correcta": "Lenguaje coloquial violento, narrador testigo e ironía.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 413,
+  "fields": {
+    "evaluacion": 83,
+    "ejercicio": null,
+    "enunciado": "¿Qué crítica hace McOndo al realismo mágico?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "La explotación de los indígenas en los latifundios ecuatorianos.",
+      "La casa de los espíritus (1982).",
+      "Que idealiza la realidad latinoamericana y no representa la modernidad violenta, el consumismo y la globalización.",
+      "Poética que sostiene que el poeta debe crear una realidad nueva, no imitar la naturaleza. El poema es un objeto autónomo."
+    ],
+    "respuesta_correcta": "Que idealiza la realidad latinoamericana y no representa la modernidad violenta, el consumismo y la globalización.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 414,
+  "fields": {
+    "evaluacion": 83,
+    "ejercicio": null,
+    "enunciado": "¿Qué efecto produce el multiperspectivismo?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "La degradación social, la hipocresía moral y la víctima del sistema.",
+      "El violín soplaba una tarde amarilla.",
+      "Enriquece la visión de los hechos, muestra la complejidad y subjetividad de la realidad.",
+      "La isla gobernada por una máquina que proyecta recuerdos eternos, trampa que atrapa al protagonista."
+    ],
+    "respuesta_correcta": "Enriquece la visión de los hechos, muestra la complejidad y subjetividad de la realidad.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 415,
+  "fields": {
+    "evaluacion": 83,
+    "ejercicio": null,
+    "enunciado": "¿Qué función cumple el doble en la literatura?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Para ocultar su identidad, para acceder a otro grupo social o para revelar hipocresías.",
+      "Reflejar las contradicciones del yo, el conflicto interno y la culpa.",
+      "El violín soplaba una tarde amarilla.",
+      "Tu rostro, oh celular, me desvela / y tu pantalla enciende mi pasión."
+    ],
+    "respuesta_correcta": "Reflejar las contradicciones del yo, el conflicto interno y la culpa.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 416,
+  "fields": {
+    "evaluacion": 84,
+    "ejercicio": null,
+    "enunciado": "¿Qué es el creacionismo?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Poética que sostiene que el poeta debe crear una realidad nueva, no imitar la naturaleza. El poema es un objeto autónomo.",
+      "La casa de los espíritus (1982).",
+      "La poesía conversacional rechaza el esteticismo y la retórica elevada, usa el lenguaje de la calle.",
+      "La explotación de los indígenas en los latifundios ecuatorianos."
+    ],
+    "respuesta_correcta": "Poética que sostiene que el poeta debe crear una realidad nueva, no imitar la naturaleza. El poema es un objeto autónomo.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 417,
+  "fields": {
+    "evaluacion": 84,
+    "ejercicio": null,
+    "enunciado": "¿Qué recursos rítmicos emplea Guillén?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El indigenismo es escrito por autores no indígenas (o mestizos) y con mirada social; el indianismo es idealización romántica del indígena.",
+      "Son, rumba, motivos del lenguaje afrocubano.",
+      "Lumpérica (1983).",
+      "Elicura Chihuailaf (mapudungun-español)."
+    ],
+    "respuesta_correcta": "Son, rumba, motivos del lenguaje afrocubano.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 418,
+  "fields": {
+    "evaluacion": 84,
+    "ejercicio": null,
+    "enunciado": "¿Qué crítica social aparece en 'La vorágine'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "La nueva novela histórica cuestiona la verdad oficial, incluye anacronismos, parodia y personajes marginales.",
+      "La casa de los espíritus (1982).",
+      "El indigenismo es escrito por autores no indígenas (o mestizos) y con mirada social; el indianismo es idealización romántica del indígena.",
+      "La explotación cauchera y la destrucción del medio ambiente."
+    ],
+    "respuesta_correcta": "La explotación cauchera y la destrucción del medio ambiente.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 419,
+  "fields": {
+    "evaluacion": 84,
+    "ejercicio": null,
+    "enunciado": "Construye un breve ejemplo de metalepsis.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "No se pide completo, pero un ejemplo de verso: 'Juventud, divino tesoro, ¡ya te vas para no volver!' (Darío).",
+      "La poesía conversacional rechaza el esteticismo y la retórica elevada, usa el lenguaje de la calle.",
+      "El personaje cerró el libro y me dijo: '¿tú crees que existo?'.",
+      "Cuando despertó, el dinosaurio todavía estaba allí (Monterroso)."
+    ],
+    "respuesta_correcta": "El personaje cerró el libro y me dijo: '¿tú crees que existo?'.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 420,
+  "fields": {
+    "evaluacion": 84,
+    "ejercicio": null,
+    "enunciado": "Escribe un verso breve sobre una estatua que despierta.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Está ausente, pero evoca la identidad y el deseo de retorno.",
+      "El mármol suspiró y abrió los ojos.",
+      "Poética que sostiene que el poeta debe crear una realidad nueva, no imitar la naturaleza. El poema es un objeto autónomo.",
+      "Tu rostro, oh celular, me desvela / y tu pantalla enciende mi pasión."
+    ],
+    "respuesta_correcta": "El mármol suspiró y abrió los ojos.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 421,
+  "fields": {
+    "evaluacion": 85,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Más de uno lo saben'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "La niña está cansada.",
+      "Más de uno lo sabe.",
+      "Los precios de los productos han subido.",
+      "Ambas son posibles, pero la RAE prefiere singular: 'aprobó'."
+    ],
+    "respuesta_correcta": "Más de uno lo sabe.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 422,
+  "fields": {
+    "evaluacion": 85,
+    "ejercicio": null,
+    "enunciado": "Completa: '___ (El/Él) libro es mío'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "No, porque 'lenta' no tiene tilde.",
+      "No, porque es grave y termina en vocal.",
+      "Además",
+      "El"
+    ],
+    "respuesta_correcta": "El",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 423,
+  "fields": {
+    "evaluacion": 85,
+    "ejercicio": null,
+    "enunciado": "Completa: '___ me llamó para avisar' (énfasis negativo).",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "llueve",
+      "Ni siquiera",
+      "Detrás de él.",
+      "A mí no me gusta tampoco (o 'A mí tampoco')."
+    ],
+    "respuesta_correcta": "Ni siquiera",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 424,
+  "fields": {
+    "evaluacion": 85,
+    "ejercicio": null,
+    "enunciado": "Añade paréntesis: 'El presidente según fuentes oficiales dimitirá'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "A los niños, hay que cuidarlos.",
+      "El presidente (según fuentes oficiales) dimitirá.",
+      "Ya está correcto.",
+      "Juan, ven aquí."
+    ],
+    "respuesta_correcta": "El presidente (según fuentes oficiales) dimitirá.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 425,
+  "fields": {
+    "evaluacion": 85,
+    "ejercicio": null,
+    "enunciado": "Escribe una frase usando 'mismo' con énfasis en primera persona.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Les dieron sendos regalos (sin 'a cada uno').",
+      "No, porque es un adjetivo relacional.",
+      "Debe actuar acorde con las reglas (o 'acorde a las reglas').",
+      "Yo mismo resolveré el problema."
+    ],
+    "respuesta_correcta": "Yo mismo resolveré el problema.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 426,
+  "fields": {
+    "evaluacion": 86,
+    "ejercicio": null,
+    "enunciado": "Elige: 'La mitad de los estudiantes (aprobó / aprobaron)'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "La niña está cansada.",
+      "Más de uno lo sabe.",
+      "Vi la película y luego la comenté.",
+      "Ambas son posibles, pero la RAE prefiere singular: 'aprobó'."
+    ],
+    "respuesta_correcta": "Ambas son posibles, pero la RAE prefiere singular: 'aprobó'.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 427,
+  "fields": {
+    "evaluacion": 86,
+    "ejercicio": null,
+    "enunciado": "¿Lleva tilde 'lentamente'?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Sí: 'corazón' (aguda terminada en n).",
+      "Sí: 'fácil' (grave terminada en l).",
+      "No, porque es grave y termina en vocal.",
+      "No, porque 'lenta' no tiene tilde."
+    ],
+    "respuesta_correcta": "No, porque 'lenta' no tiene tilde.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 428,
+  "fields": {
+    "evaluacion": 86,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Son 1,5 metro de tela'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Salgo por el periódico.",
+      "Se come bien aquí.",
+      "Se destruyeron las casas.",
+      "Es 1,5 metro de tela (o '1,5 metros de tela son')."
+    ],
+    "respuesta_correcta": "Es 1,5 metro de tela (o '1,5 metros de tela son').",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 429,
+  "fields": {
+    "evaluacion": 86,
+    "ejercicio": null,
+    "enunciado": "Escribe un breve diálogo de dos líneas usando raya.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Mi hermano llegó tarde.",
+      "—Hola —dijo Juan. —Buenas —respondió Ana.",
+      "Llegó tarde, pero nadie se enfadó.",
+      "Ya está correcto."
+    ],
+    "respuesta_correcta": "—Hola —dijo Juan. —Buenas —respondió Ana.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 430,
+  "fields": {
+    "evaluacion": 86,
+    "ejercicio": null,
+    "enunciado": "Reemplaza 'otros' por 'demás': 'Otros vinieron tarde'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Los demás vinieron tarde.",
+      "No me me toques la computadora (redundante). Mejor 'No me la toques' (siendo 'la' la computadora).",
+      "No me lo digas.",
+      "Se me olvidaron las llaves."
+    ],
+    "respuesta_correcta": "Los demás vinieron tarde.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 431,
+  "fields": {
+    "evaluacion": 87,
+    "ejercicio": null,
+    "enunciado": "Convierte al voseo: 'Tú cantas muy bien'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "tenga",
+      "Ya está correcto.",
+      "Vos cantás muy bien.",
+      "Mi hermano llegó tarde."
+    ],
+    "respuesta_correcta": "Vos cantás muy bien.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 432,
+  "fields": {
+    "evaluacion": 87,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Juan y Ignacio'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Según la normativa actual, no.",
+      "Juan e Ignacio.",
+      "El",
+      "personas u organismos."
+    ],
+    "respuesta_correcta": "Juan e Ignacio.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 433,
+  "fields": {
+    "evaluacion": 87,
+    "ejercicio": null,
+    "enunciado": "¿Es correcto decir 'el Juan' en un texto formal?",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "personas u organismos.",
+      "No, en textos formales se omite el artículo.",
+      "Estoy leyendo ahora.",
+      "viajé (acción terminada en un período cerrado)."
+    ],
+    "respuesta_correcta": "No, en textos formales se omite el artículo.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 434,
+  "fields": {
+    "evaluacion": 87,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Juan ven aquí'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Ambas opciones: 'software' es aceptado como hispanizado, por lo que sin comillas está bien.",
+      "porqué",
+      "Querido amigo: Te cuento...",
+      "Juan, ven aquí."
+    ],
+    "respuesta_correcta": "Juan, ven aquí.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 435,
+  "fields": {
+    "evaluacion": 87,
+    "ejercicio": null,
+    "enunciado": "Completa: 'Debemos aplicar la normativa ___ todos los trabajadores'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Ni siquiera",
+      "cuya",
+      "Juan, ven aquí.",
+      "a"
+    ],
+    "respuesta_correcta": "a",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 436,
+  "fields": {
+    "evaluacion": 88,
+    "ejercicio": null,
+    "enunciado": "Convierte al español hispanoamericano: 'Vosotros vendréis mañana'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "llueva",
+      "Los precios de los productos han subido.",
+      "Ustedes vendrán mañana.",
+      "He dejado de fumar."
+    ],
+    "respuesta_correcta": "Ustedes vendrán mañana.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 437,
+  "fields": {
+    "evaluacion": 88,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'personas o organismos'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El",
+      "Además",
+      "No, porque es grave y termina en vocal.",
+      "personas u organismos."
+    ],
+    "respuesta_correcta": "personas u organismos.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 438,
+  "fields": {
+    "evaluacion": 88,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'La película fue mucho entretenida'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Llegó tarde, pero nadie se enfadó.",
+      "Hay que decidir pronto.",
+      "La película fue muy entretenida.",
+      "Más de uno lo sabe."
+    ],
+    "respuesta_correcta": "La película fue muy entretenida.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 439,
+  "fields": {
+    "evaluacion": 88,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Mi hermano, llegó tarde'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Mi hermano llegó tarde.",
+      "A los niños, hay que cuidarlos.",
+      "¿Cómo te llamas?",
+      "Querido amigo: Te cuento..."
+    ],
+    "respuesta_correcta": "Mi hermano llegó tarde.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 440,
+  "fields": {
+    "evaluacion": 88,
+    "ejercicio": null,
+    "enunciado": "Corrige: 'Debe actuar acorde las reglas'.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Debe actuar acorde con las reglas (o 'acorde a las reglas').",
+      "Cualquier",
+      "Les dieron sendos regalos (sin 'a cada uno').",
+      "No, porque es un adjetivo relacional."
+    ],
+    "respuesta_correcta": "Debe actuar acorde con las reglas (o 'acorde a las reglas').",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 441,
+  "fields": {
+    "evaluacion": 89,
+    "ejercicio": null,
+    "enunciado": "Escribe una frase que use anáfora.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Llevo tu risa en el alma, llevo tu llanto en el alma.",
+      "Silencioso como el humo, el humo silencioso.",
+      "Nunca olvidaré tu luz, nunca olvidaré tu calma.",
+      "Frío el amanecer, amanecer frío."
+    ],
+    "respuesta_correcta": "Nunca olvidaré tu luz, nunca olvidaré tu calma.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 442,
+  "fields": {
+    "evaluacion": 89,
+    "ejercicio": null,
+    "enunciado": "Crea una aliteración.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Trepando por tapias, topé con un títere tieso.",
+      "El zum zum de la abeja.",
+      "Mi casa es mi caza diaria.",
+      "Ruedan rugiendo ríos rojos."
+    ],
+    "respuesta_correcta": "Ruedan rugiendo ríos rojos.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 443,
+  "fields": {
+    "evaluacion": 89,
+    "ejercicio": null,
+    "enunciado": "Escribe un apóstrofe.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Silencio, amigo mío, acompáñame esta noche.",
+      "¿Quién no quiere un futuro mejor?",
+      "¡Qué puntualidad, no faltaba más!",
+      "Y entonces el crítico dirá: 'todo esto no sirve de nada'."
+    ],
+    "respuesta_correcta": "Silencio, amigo mío, acompáñame esta noche.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 444,
+  "fields": {
+    "evaluacion": 89,
+    "ejercicio": null,
+    "enunciado": "Crea una epífora.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Silencioso como el humo, el humo silencioso.",
+      "Llevo tu risa en el alma, llevo tu llanto en el alma.",
+      "Frío el amanecer, amanecer frío.",
+      "Nunca olvidaré tu luz, nunca olvidaré tu calma."
+    ],
+    "respuesta_correcta": "Llevo tu risa en el alma, llevo tu llanto en el alma.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 445,
+  "fields": {
+    "evaluacion": 89,
+    "ejercicio": null,
+    "enunciado": "Transforma 'larga espera' en hendíadis.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Aprobarás, si estudias.",
+      "El trabajo para vivir, no vivo para trabajar.",
+      "De tierra madre.",
+      "Espera y largura."
+    ],
+    "respuesta_correcta": "Espera y largura.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 446,
+  "fields": {
+    "evaluacion": 90,
+    "ejercicio": null,
+    "enunciado": "Crea una metáfora original.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Ven aquí, Hércules, levanta esta mesa.",
+      "Tomar una copa (por el vino que contiene).",
+      "El tiempo es un río que arrastra recuerdos.",
+      "El viaje sin retorno."
+    ],
+    "respuesta_correcta": "El tiempo es un río que arrastra recuerdos.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 447,
+  "fields": {
+    "evaluacion": 90,
+    "ejercicio": null,
+    "enunciado": "Escribe una metonimia.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Reestructurar el personal.",
+      "Tomar una copa (por el vino que contiene).",
+      "Un río que arrastra hojas y nunca se detiene.",
+      "Luz oscura."
+    ],
+    "respuesta_correcta": "Tomar una copa (por el vino que contiene).",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 448,
+  "fields": {
+    "evaluacion": 90,
+    "ejercicio": null,
+    "enunciado": "Personifica la soledad.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "No basta saber para poder, hay que poder para saber.",
+      "La soledad me susurra al oído canciones viejas.",
+      "Corre el río, río que canta, canta la noche.",
+      "No es nada despreciable."
+    ],
+    "respuesta_correcta": "La soledad me susurra al oído canciones viejas.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 449,
+  "fields": {
+    "evaluacion": 90,
+    "ejercicio": null,
+    "enunciado": "Crea una reduplicación.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "A este paso, ¿paso o no paso?",
+      "La luz alumbra al lucero luminoso.",
+      "El zum zum de la abeja.",
+      "Bajo, bajo, que el ruido no nos oiga."
+    ],
+    "respuesta_correcta": "Bajo, bajo, que el ruido no nos oiga.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 450,
+  "fields": {
+    "evaluacion": 90,
+    "ejercicio": null,
+    "enunciado": "Crea un retruécano.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "La soledad me susurra al oído canciones viejas.",
+      "Pequeño en estatura, gigante en coraje.",
+      "La foto mostraba un niño descalzo sobre el barro, el cielo gris.",
+      "No comemos para vivir, vivimos para comer."
+    ],
+    "respuesta_correcta": "No comemos para vivir, vivimos para comer.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 451,
+  "fields": {
+    "evaluacion": 91,
+    "ejercicio": null,
+    "enunciado": "Escribe una frase irónica.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El pájaro volando libre.",
+      "Necesitamos manos para terminar el proyecto.",
+      "¡Excelente noticia! perdí el último autobús.",
+      "Triste como un tren que se aleja sin pasajeros."
+    ],
+    "respuesta_correcta": "¡Excelente noticia! perdí el último autobús.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 452,
+  "fields": {
+    "evaluacion": 91,
+    "ejercicio": null,
+    "enunciado": "Crea una sinécdoque.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Triste como un tren que se aleja sin pasajeros.",
+      "El azul de la música.",
+      "Necesitamos manos para terminar el proyecto.",
+      "Ven aquí, Hércules, levanta esta mesa."
+    ],
+    "respuesta_correcta": "Necesitamos manos para terminar el proyecto.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 453,
+  "fields": {
+    "evaluacion": 91,
+    "ejercicio": null,
+    "enunciado": "Escribe un símil.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Triste como un tren que se aleja sin pasajeros.",
+      "El azul de la música.",
+      "Tomar una copa (por el vino que contiene).",
+      "Necesitamos manos para terminar el proyecto."
+    ],
+    "respuesta_correcta": "Triste como un tren que se aleja sin pasajeros.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 454,
+  "fields": {
+    "evaluacion": 91,
+    "ejercicio": null,
+    "enunciado": "Escribe una derivación.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Mi casa es mi caza diaria.",
+      "La luz alumbra al lucero luminoso.",
+      "Trepando por tapias, topé con un títere tieso.",
+      "Ruedan rugiendo ríos rojos."
+    ],
+    "respuesta_correcta": "La luz alumbra al lucero luminoso.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 455,
+  "fields": {
+    "evaluacion": 91,
+    "ejercicio": null,
+    "enunciado": "Escribe una concatenación.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Claro, no estudies; luego no te quejes de las notas.",
+      "Corre el río, río que canta, canta la noche.",
+      "Si llegas tarde otra vez...",
+      "Es alto, más bien es un gigante."
+    ],
+    "respuesta_correcta": "Corre el río, río que canta, canta la noche.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 456,
+  "fields": {
+    "evaluacion": 92,
+    "ejercicio": null,
+    "enunciado": "Crea una hipérbole.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El pájaro volando libre.",
+      "Me comería un elefante entero.",
+      "El tiempo es un río que arrastra recuerdos.",
+      "¡Excelente noticia! perdí el último autobús."
+    ],
+    "respuesta_correcta": "Me comería un elefante entero.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 457,
+  "fields": {
+    "evaluacion": 92,
+    "ejercicio": null,
+    "enunciado": "Crea una antítesis.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "No falló por ignorancia, ni por descuido, sino por terquedad.",
+      "La soledad me susurra al oído canciones viejas.",
+      "Pequeño en estatura, gigante en coraje.",
+      "Corre el río, río que canta, canta la noche."
+    ],
+    "respuesta_correcta": "Pequeño en estatura, gigante en coraje.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 458,
+  "fields": {
+    "evaluacion": 92,
+    "ejercicio": null,
+    "enunciado": "Reordena una frase con hipérbaton.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "En su cuna duerme plácidamente el niño.",
+      "Aprobarás, si estudias.",
+      "Unos lloraban la derrota; otros, la victoria.",
+      "Sube arriba y baja abajo."
+    ],
+    "respuesta_correcta": "En su cuna duerme plácidamente el niño.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 459,
+  "fields": {
+    "evaluacion": 92,
+    "ejercicio": null,
+    "enunciado": "Inventa un calambur.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Mi casa es mi caza diaria.",
+      "A este paso, ¿paso o no paso?",
+      "Trepando por tapias, topé con un títere tieso.",
+      "Bajo, bajo, que el ruido no nos oiga."
+    ],
+    "respuesta_correcta": "A este paso, ¿paso o no paso?",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 460,
+  "fields": {
+    "evaluacion": 92,
+    "ejercicio": null,
+    "enunciado": "Escribe una epanalepsis.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Frío el amanecer, amanecer frío.",
+      "Llevo tu risa en el alma, llevo tu llanto en el alma.",
+      "Nunca olvidaré tu luz, nunca olvidaré tu calma.",
+      "Silencioso como el humo, el humo silencioso."
+    ],
+    "respuesta_correcta": "Silencioso como el humo, el humo silencioso.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 461,
+  "fields": {
+    "evaluacion": 93,
+    "ejercicio": null,
+    "enunciado": "Escribe un oxímoron.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Ven aquí, Hércules, levanta esta mesa.",
+      "Luz oscura.",
+      "Reestructurar el personal.",
+      "Tomar una copa (por el vino que contiene)."
+    ],
+    "respuesta_correcta": "Luz oscura.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 462,
+  "fields": {
+    "evaluacion": 93,
+    "ejercicio": null,
+    "enunciado": "Escribe una paradoja.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Volver a repetir otra vez.",
+      "Es alto, más bien es un gigante.",
+      "Perezoso, indolente, parásito, eterno insatisfecho.",
+      "Para llegar a la luz hay que atravesar la propia sombra."
+    ],
+    "respuesta_correcta": "Para llegar a la luz hay que atravesar la propia sombra.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 463,
+  "fields": {
+    "evaluacion": 93,
+    "ejercicio": null,
+    "enunciado": "Escribe una elipsis.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Unos lloraban la derrota; otros, la victoria.",
+      "Corro, salto, grito.",
+      "Aprobarás, si estudias.",
+      "El trabajo para vivir, no vivo para trabajar."
+    ],
+    "respuesta_correcta": "Unos lloraban la derrota; otros, la victoria.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 464,
+  "fields": {
+    "evaluacion": 93,
+    "ejercicio": null,
+    "enunciado": "Escribe una paronomasia.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Ruedan rugiendo ríos rojos.",
+      "El zum zum de la abeja.",
+      "Mi casa es mi caza diaria.",
+      "A este paso, ¿paso o no paso?"
+    ],
+    "respuesta_correcta": "Mi casa es mi caza diaria.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 465,
+  "fields": {
+    "evaluacion": 93,
+    "ejercicio": null,
+    "enunciado": "Escribe un pleonasmo.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El trabajo para vivir, no vivo para trabajar.",
+      "Espera y largura.",
+      "Unos lloraban la derrota; otros, la victoria.",
+      "Sube arriba y baja abajo."
+    ],
+    "respuesta_correcta": "Sube arriba y baja abajo.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 466,
+  "fields": {
+    "evaluacion": 94,
+    "ejercicio": null,
+    "enunciado": "Escribe un asíndeton.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "De tierra madre.",
+      "Espera y largura.",
+      "A los jóvenes, hay que darles oportunidades.",
+      "Corro, salto, grito."
+    ],
+    "respuesta_correcta": "Corro, salto, grito.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 467,
+  "fields": {
+    "evaluacion": 94,
+    "ejercicio": null,
+    "enunciado": "Escribe una gradación.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Si llegas tarde otra vez...",
+      "Claro, no estudies; luego no te quejes de las notas.",
+      "El curso abarca ortografía, sintaxis y redacción.",
+      "Molestia, ira, furia, explosión."
+    ],
+    "respuesta_correcta": "Molestia, ira, furia, explosión.",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 468,
+  "fields": {
+    "evaluacion": 94,
+    "ejercicio": null,
+    "enunciado": "Escribe un anacoluto.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "A los jóvenes, hay que darles oportunidades.",
+      "Espera y largura.",
+      "Corro, salto, grito.",
+      "De tierra madre."
+    ],
+    "respuesta_correcta": "A los jóvenes, hay que darles oportunidades.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 469,
+  "fields": {
+    "evaluacion": 94,
+    "ejercicio": null,
+    "enunciado": "Crea una onomatopeya.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "La luz alumbra al lucero luminoso.",
+      "El zum zum de la abeja.",
+      "Trepando por tapias, topé con un títere tieso.",
+      "A este paso, ¿paso o no paso?"
+    ],
+    "respuesta_correcta": "El zum zum de la abeja.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 470,
+  "fields": {
+    "evaluacion": 94,
+    "ejercicio": null,
+    "enunciado": "Usa un sustantivo como adjetivo.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Aprobarás, si estudias.",
+      "Una mirada metal.",
+      "Sube arriba y baja abajo.",
+      "Espera y largura."
+    ],
+    "respuesta_correcta": "Una mirada metal.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 471,
+  "fields": {
+    "evaluacion": 95,
+    "ejercicio": null,
+    "enunciado": "Escribe un polisíndeton.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Él estudia medicina; ella, derecho.",
+      "Y el viento y la lluvia y el mar se unieron.",
+      "A los jóvenes, hay que darles oportunidades.",
+      "Sube arriba y baja abajo."
+    ],
+    "respuesta_correcta": "Y el viento y la lluvia y el mar se unieron.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 472,
+  "fields": {
+    "evaluacion": 95,
+    "ejercicio": null,
+    "enunciado": "Escribe una interrogación retórica.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "¿Quién no quiere un futuro mejor?",
+      "Silencio, amigo mío, acompáñame esta noche.",
+      "¡Qué puntualidad, no faltaba más!",
+      "¡Qué maravilla de horizontes!"
+    ],
+    "respuesta_correcta": "¿Quién no quiere un futuro mejor?",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 473,
+  "fields": {
+    "evaluacion": 95,
+    "ejercicio": null,
+    "enunciado": "Crea un paralelismo.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "A los jóvenes, hay que darles oportunidades.",
+      "En su cuna duerme plácidamente el niño.",
+      "Una mirada metal.",
+      "Bello como el alba, bello como el jazmín."
+    ],
+    "respuesta_correcta": "Bello como el alba, bello como el jazmín.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 474,
+  "fields": {
+    "evaluacion": 95,
+    "ejercicio": null,
+    "enunciado": "Escribe un zeugma.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Él estudia medicina; ella, derecho.",
+      "Una mirada metal.",
+      "Sube arriba y baja abajo.",
+      "Y el viento y la lluvia y el mar se unieron."
+    ],
+    "respuesta_correcta": "Él estudia medicina; ella, derecho.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 475,
+  "fields": {
+    "evaluacion": 95,
+    "ejercicio": null,
+    "enunciado": "Usa una antonomasia.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "¡Excelente noticia! perdí el último autobús.",
+      "El azul de la música.",
+      "Ven aquí, Hércules, levanta esta mesa.",
+      "El pájaro volando libre."
+    ],
+    "respuesta_correcta": "Ven aquí, Hércules, levanta esta mesa.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 476,
+  "fields": {
+    "evaluacion": 96,
+    "ejercicio": null,
+    "enunciado": "Crea un quiasmo.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "El trabajo para vivir, no vivo para trabajar.",
+      "Una mirada metal.",
+      "El grupo de personas se fueron contentas.",
+      "De tierra madre."
+    ],
+    "respuesta_correcta": "El trabajo para vivir, no vivo para trabajar.",
+    "puntaje": 20,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 477,
+  "fields": {
+    "evaluacion": 96,
+    "ejercicio": null,
+    "enunciado": "Crea una exclamación.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Y entonces el crítico dirá: 'todo esto no sirve de nada'.",
+      "¿Quién no quiere un futuro mejor?",
+      "¡Qué maravilla de horizontes!",
+      "Silencio, amigo mío, acompáñame esta noche."
+    ],
+    "respuesta_correcta": "¡Qué maravilla de horizontes!",
+    "puntaje": 20,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 478,
+  "fields": {
+    "evaluacion": 96,
+    "ejercicio": null,
+    "enunciado": "Escribe una epanadiplosis.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "Nunca olvidaré tu luz, nunca olvidaré tu calma.",
+      "Silencioso como el humo, el humo silencioso.",
+      "Llevo tu risa en el alma, llevo tu llanto en el alma.",
+      "Frío el amanecer, amanecer frío."
+    ],
+    "respuesta_correcta": "Frío el amanecer, amanecer frío.",
+    "puntaje": 20,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 479,
+  "fields": {
+    "evaluacion": 96,
+    "ejercicio": null,
+    "enunciado": "Crea una silepsis.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "De tierra madre.",
+      "El trabajo para vivir, no vivo para trabajar.",
+      "Unos lloraban la derrota; otros, la victoria.",
+      "El grupo de personas se fueron contentas."
+    ],
+    "respuesta_correcta": "El grupo de personas se fueron contentas.",
+    "puntaje": 20,
+    "orden": 4
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 480,
+  "fields": {
+    "evaluacion": 96,
+    "ejercicio": null,
+    "enunciado": "Usa lítote.",
+    "tipo": "multiple_choice",
+    "opciones": [
+      "No es nada despreciable.",
+      "Para llegar a la luz hay que atravesar la propia sombra.",
+      "No falló por ignorancia, ni por descuido, sino por terquedad.",
+      "Corre el río, río que canta, canta la noche."
+    ],
+    "respuesta_correcta": "No es nada despreciable.",
+    "puntaje": 20,
+    "orden": 5
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 481,
+  "fields": {
+    "evaluacion": 97,
+    "ejercicio": null,
+    "enunciado": "¿Cómo influiría en la percepción del espacio una lengua que no tiene palabras para 'izquierda' y 'derecha' sino puntos cardinales?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "El hablante desarrollaría una orientación geográfica constante y no egocéntrica.",
+    "puntaje": 33,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 482,
+  "fields": {
+    "evaluacion": 97,
+    "ejercicio": null,
+    "enunciado": "¿Qué interferencia produce el inglés en el español de EE.UU.?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Aspiración de /p/, /t/, /k/ y entonación ascendente en preguntas.",
+    "puntaje": 33,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 483,
+  "fields": {
+    "evaluacion": 97,
+    "ejercicio": null,
+    "enunciado": "¿Qué animal tiene significado espiritual para los mapuche?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "El cóndor y el puma (puma como 'mawida').",
+    "puntaje": 33,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 484,
+  "fields": {
+    "evaluacion": 98,
+    "ejercicio": null,
+    "enunciado": "Critica una posible falacia del determinismo fuerte.",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Los seres humanos pueden pensar conceptos para los que su lengua no tiene palabras (ej. bilingües).",
+    "puntaje": 33,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 485,
+  "fields": {
+    "evaluacion": 98,
+    "ejercicio": null,
+    "enunciado": "¿Qué función cumple el cambio de código en comunidades bilingües?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Marcar identidad, expresar solidaridad o distancia, citar a alguien.",
+    "puntaje": 33,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 486,
+  "fields": {
+    "evaluacion": 98,
+    "ejercicio": null,
+    "enunciado": "Inventa un trabalenguas con 'tres tristes tigres'.",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Tres tristes tigres tragaban trigo en un trigal.",
+    "puntaje": 33,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 487,
+  "fields": {
+    "evaluacion": 99,
+    "ejercicio": null,
+    "enunciado": "¿Qué información aportan los etnónimos (nombres de tribus) sobre la autopercepción cultural?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Suelen significar 'la gente' o 'los humanos', indicando endocentrismo.",
+    "puntaje": 33,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 488,
+  "fields": {
+    "evaluacion": 99,
+    "ejercicio": null,
+    "enunciado": "¿Qué etapas previas a la muerte de una lengua?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Pérdida de hablantes jóvenes, reducción de dominios de uso, pidginización.",
+    "puntaje": 33,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 489,
+  "fields": {
+    "evaluacion": 99,
+    "ejercicio": null,
+    "enunciado": "¿Qué función tenían las 'décimas' campesinas en Puerto Rico?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Contar historias, improvisar sobre sucesos locales y desafíos poéticos.",
+    "puntaje": 33,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 490,
+  "fields": {
+    "evaluacion": 100,
+    "ejercicio": null,
+    "enunciado": "¿Qué revela el quechua tenga varias palabras para 'papa' según su uso?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "La importancia de la agricultura y la clasificación según destino culinario o ceremonial.",
+    "puntaje": 33,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 491,
+  "fields": {
+    "evaluacion": 100,
+    "ejercicio": null,
+    "enunciado": "¿Qué estrategias son efectivas para revitalizar una lengua?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Escuelas de inmersión, alfabetización, producción de medios, certificación de hablantes.",
+    "puntaje": 33,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 492,
+  "fields": {
+    "evaluacion": 100,
+    "ejercicio": null,
+    "enunciado": "¿Qué significado tiene el gesto de tocarse la sien en Argentina?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Indicar que alguien está loco o que es una idea loca.",
+    "puntaje": 33,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 493,
+  "fields": {
+    "evaluacion": 101,
+    "ejercicio": null,
+    "enunciado": "¿Qué sistema de parentesco tiene el español?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Sistema descriptivo (distingue tío/a, primo/a, pero no diferencia paralelo/cruzado).",
+    "puntaje": 33,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 494,
+  "fields": {
+    "evaluacion": 101,
+    "ejercicio": null,
+    "enunciado": "¿Dónde se habla el chabacano?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "En Zamboanga (Filipinas) y otras áreas.",
+    "puntaje": 33,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 495,
+  "fields": {
+    "evaluacion": 101,
+    "ejercicio": null,
+    "enunciado": "¿Qué refrán enseña a no confiarse de lo fácil?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "No dejes para mañana lo que puedas hacer hoy.",
+    "puntaje": 33,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 496,
+  "fields": {
+    "evaluacion": 102,
+    "ejercicio": null,
+    "enunciado": "¿Qué palabra tabú se evita en el habla rural mexicana para no ofender a la 'llorona'?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Se evita nombrar a ciertos seres mitológicos directamente para no convocarlos.",
+    "puntaje": 33,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 497,
+  "fields": {
+    "evaluacion": 102,
+    "ejercicio": null,
+    "enunciado": "¿Qué revelan los apellidos patronímicos en español?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Linaje paterno (Fernández, López, García).",
+    "puntaje": 33,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 498,
+  "fields": {
+    "evaluacion": 102,
+    "ejercicio": null,
+    "enunciado": "¿Por qué en el habla costarricense abunda el uso del diminutivo?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Expresa cortesía, afecto y una actitud relajada hacia el tiempo.",
+    "puntaje": 33,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 499,
+  "fields": {
+    "evaluacion": 103,
+    "ejercicio": null,
+    "enunciado": "¿Por qué en el español rioplatense se usa 'prestar atención' en lugar de 'poner atención'? No es tabú. Mejor ejemplo: 'la que no puede ser nombrada'.",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Designación eufemística para la menstruación.",
+    "puntaje": 33,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 500,
+  "fields": {
+    "evaluacion": 103,
+    "ejercicio": null,
+    "enunciado": "¿Qué significa 'Popayán'? (colombia)",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Del quechua 'pampa-yan' (pampa llana).",
+    "puntaje": 33,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 501,
+  "fields": {
+    "evaluacion": 103,
+    "ejercicio": null,
+    "enunciado": "¿Qué significado tiene 'cabezón' en el español andino?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Terco o testarudo.",
+    "puntaje": 33,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 502,
+  "fields": {
+    "evaluacion": 104,
+    "ejercicio": null,
+    "enunciado": "¿Qué rasgos tiene el lenguaje de los curanderos andinos?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Uso de metáforas, términos en quechua, invocaciones a la Pachamama.",
+    "puntaje": 33,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 503,
+  "fields": {
+    "evaluacion": 104,
+    "ejercicio": null,
+    "enunciado": "¿Qué función tiene el 'dicho' en la cultura campesina?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Transmitir sabiduría popular y orientar la conducta.",
+    "puntaje": 33,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 504,
+  "fields": {
+    "evaluacion": 104,
+    "ejercicio": null,
+    "enunciado": "¿Qué eufemismo se usa para 'menstruación' en distintos países?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "La regla, el período, la luna, andar con los primos (México).",
+    "puntaje": 33,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 505,
+  "fields": {
+    "evaluacion": 105,
+    "ejercicio": null,
+    "enunciado": "¿Qué función tiene la repetición en los rituales chamánicos del Amazonas?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Inducir trance y establecer comunicación con los espíritus.",
+    "puntaje": 33,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 506,
+  "fields": {
+    "evaluacion": 105,
+    "ejercicio": null,
+    "enunciado": "¿Qué implica en el mundo rural andino el 'pacto de palabra'?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Un compromiso vinculante, a veces más fuerte que un contrato escrito.",
+    "puntaje": 33,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 507,
+  "fields": {
+    "evaluacion": 105,
+    "ejercicio": null,
+    "enunciado": "¿Qué palabra de origen africano se usa en el español caribeño para designar una deidad?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Orisha.",
+    "puntaje": 33,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 508,
+  "fields": {
+    "evaluacion": 106,
+    "ejercicio": null,
+    "enunciado": "¿Qué función social cumple el 'Popol Vuh' entre los mayas?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Preservar la historia, la religión y la genealogía de los gobernantes.",
+    "puntaje": 33,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 509,
+  "fields": {
+    "evaluacion": 106,
+    "ejercicio": null,
+    "enunciado": "¿Dónde se usa 'vos' en lugar de 'tú'?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Argentina, Uruguay, Costa Rica, Nicaragua, Paraguay, Bolivia, Chile (parcial).",
+    "puntaje": 33,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 510,
+  "fields": {
+    "evaluacion": 106,
+    "ejercicio": null,
+    "enunciado": "¿Qué términos mineros quedaron en el español chileno?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Caliche (nitrato), pampa, chuquicamata.",
+    "puntaje": 33,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 511,
+  "fields": {
+    "evaluacion": 107,
+    "ejercicio": null,
+    "enunciado": "¿Qué arquetipo suele ganar en los cuentos populares hispanoamericanos?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "El animal astuto o el débil que vence al poderoso.",
+    "puntaje": 33,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 512,
+  "fields": {
+    "evaluacion": 107,
+    "ejercicio": null,
+    "enunciado": "¿Cuál es un saludo típico andino que refleja interés por el trabajo?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "¿Cómo está tu trabajo? o '¿Has comido?'.",
+    "puntaje": 33,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 513,
+  "fields": {
+    "evaluacion": 107,
+    "ejercicio": null,
+    "enunciado": "¿Qué significa 'chido' en México?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Bonito, genial.",
+    "puntaje": 33,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 514,
+  "fields": {
+    "evaluacion": 108,
+    "ejercicio": null,
+    "enunciado": "¿Por qué en las comunidades hispanas los apodos pueden ser heredados?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Porque designan a una familia entera, no solo a un individuo.",
+    "puntaje": 33,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 515,
+  "fields": {
+    "evaluacion": 108,
+    "ejercicio": null,
+    "enunciado": "¿Qué significado tiene el número 7 en la cultura hispana popular?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Suerte o plenitud (los siete pecados capitales, siete virtudes).",
+    "puntaje": 33,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 516,
+  "fields": {
+    "evaluacion": 108,
+    "ejercicio": null,
+    "enunciado": "¿Qué expresión lunfarda significa 'robar'?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Afanar.",
+    "puntaje": 33,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 517,
+  "fields": {
+    "evaluacion": 109,
+    "ejercicio": null,
+    "enunciado": "¿Cómo afecta la falta de escritura a la vitalidad de una lengua indígena?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Disminuye su uso en ámbitos formales y la transmisión escrita, aunque la oralidad persista.",
+    "puntaje": 33,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 518,
+  "fields": {
+    "evaluacion": 109,
+    "ejercicio": null,
+    "enunciado": "¿Qué color simboliza la tierra en la cosmovisión andina?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "El pardo o marrón (Pachamama).",
+    "puntaje": 33,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 519,
+  "fields": {
+    "evaluacion": 109,
+    "ejercicio": null,
+    "enunciado": "¿Qué significa 'tacuche' en el caló mexicano?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Traje o vestimenta.",
+    "puntaje": 33,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 520,
+  "fields": {
+    "evaluacion": 110,
+    "ejercicio": null,
+    "enunciado": "¿Qué rasgos del español paraguayo provienen del guaraní?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Uso de partículas como 'pa', 'ngo', 'hína', y el voseo.",
+    "puntaje": 33,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 521,
+  "fields": {
+    "evaluacion": 110,
+    "ejercicio": null,
+    "enunciado": "¿En qué se diferencia el tiempo lineal occidental del tiempo cíclico andino?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "El tiempo cíclico permite la recurrencia de eventos y la posibilidad de restauración.",
+    "puntaje": 33,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 522,
+  "fields": {
+    "evaluacion": 110,
+    "ejercicio": null,
+    "enunciado": "¿Qué función social tiene el 'cantinflismo'?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Evitar responder directamente, desarmar la crítica, crear humor.",
+    "puntaje": 33,
+    "orden": 3
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 523,
+  "fields": {
+    "evaluacion": 111,
+    "ejercicio": null,
+    "enunciado": "¿Cuándo se usa el guaraní en Paraguay en lugar del español?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "En ámbitos familiares, afectivos, humorísticos; el español en la administración y educación.",
+    "puntaje": 33,
+    "orden": 1
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 524,
+  "fields": {
+    "evaluacion": 111,
+    "ejercicio": null,
+    "enunciado": "¿Cuál es el nombre de una planta sagrada en el chamanismo amazónico?",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Ayahuasca (del quechua 'aya' (muerto) + 'huasca' (liana)).",
+    "puntaje": 33,
+    "orden": 2
+  }
+},
+{
+  "model": "core.preguntaevaluacion",
+  "pk": 525,
+  "fields": {
+    "evaluacion": 111,
+    "ejercicio": null,
+    "enunciado": "Reformula de manera inclusiva 'Los derechos del hombre'.",
+    "tipo": "multiple",
+    "opciones": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "respuesta_correcta": "Los derechos humanos.",
+    "puntaje": 33,
+    "orden": 3
+  }
+}
+]
