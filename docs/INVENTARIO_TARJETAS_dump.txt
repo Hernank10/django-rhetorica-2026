@@ -1,150 +1,1396 @@
+﻿Guía completa cargar todos los recursos en Render (100 pasos)
+Nota previa: no puedo confirmar si está Live sin ver el estado actual. Primero verifica los pasos 1–3, luego sigue la guía.
 
-======================================================================
-core/certificaciones_lista.html  ::  tarjeta-guia-certificaciones
-======================================================================
-¿Cómo funcionan las certificaciones? Las certificaciones reconocen tu progreso al completar módulos de aprendizaje. Cada certificado incluye un código único que cualquiera puede verificar. Completa el modulo: lee los textos y aprueba los ejercicios. Obten el certificado: aparece automaticamente en tu panel. Descarga el PDF: con tu nombre, fecha y código de verificacion. Compartelo: cualquiera puede verificar su autenticidad en la URL del código. Mis certificados Leer guia completa Verificar un código
+BLOQUE 1 — Verificación previa (pasos 1–10)
 
-======================================================================
-core/corpus/indice.html  ::  tarjeta-corpus-info
-======================================================================
-Lingüística de corpus Qué es un corpus lingüístico ~3900 items Un corpus es un conjunto estructurado de textos reales (teorias, ejemplos, enunciados, flashcards) que sirve como base empirica para estudiar como funciona la lengua. En lugar de preguntar "como deberia decirse", el corpus responde "como se dice realmente" en miles de casos. Composicion actual 3.915 items totales 8 fuentes 50 top palabras 2.254 "de" (la + frecuente) Fuentes: teoria, ejemplo, enunciado, respuesta esperada, flashcard frente, flashcard reverso, etimologia regla, etimologia ejemplo. Herramientas disponibles: Concordancia (KWIC) K ey W ord I n C ontext: busca una palabra y muestra cada aparicion con las palabras vecinas. Util para ver como se usa realmente una palabra: colocaciones, preposiciones que la acompanan, contextos tipicos. Frecuencias Tabla de las palabras mas usadas y su distribucion por fuente. Las palabras funcionales ( de, la, el, en, y, que ) dominan el top. Detras aparecen palabras de contenido: palabras, frente, reverso, español, lengua . Proximamente: Estadísticas del corpus (longitud media, riqueza lexica, hapax) y n-gramas (secuencias frecuentes de 2-3 palabras) estan en desarrollo. De momento puedes explorar el corpus con KWIC y frecuencias . El corpus es la base empirica de todo lo que ves en la plataforma: las técnicas, los ejercicios y las flashcards se nutren de estos ~3900 items. Si quieres saber como se usa una palabra en contexto real , empieza por KWIC. Concordancia (KWIC) Frecuencias POS del corpus
 
-======================================================================
-core/cursos/lista.html  ::  tarjeta-programa-cursos
-======================================================================
-Programa académico Estructura de los cursos 27 cursos Cada curso se organiza en 4 modulos de 3 lecciones cada uno, con una duracion estimada de 120 a 180 horas segun el nivel. Los niveles siguen una progresion académica: Básico Fundamentos Principiante Introduccion Intermedio Consolidacion Avanzado / Experto Especializacion El progreso se guarda automaticamente al completar cada lección. Los cursos completados otorgan certificaciones verificables. Mis cursos Técnicas
 
-======================================================================
-core/dashboard_estudiante.html  ::  tarjeta-como-ganar-xp
-======================================================================
-¿Cómo ganar más XP? Tu progreso se mide en puntos de experiencia. Estas son las acciones que más XP te dan: Leer un texto completo → +50 XP Repasar 10 flashcards → +30 XP Aprobar una evaluación → +100 XP Completar un curso → +500 XP Practicar flashcards Explorar cursos Ver logros
+Abre Render → Web service → django-rhetorica-2026-1 → pestaña Deploys.
 
-======================================================================
-core/dashboard_gamificacion.html  ::  tarjeta-como-ganar-puntos
-======================================================================
-Progresion Cómo ganar puntos y subir de nivel Nivel 1 Cada acción en la plataforma suma puntos. Estas son las recompensas principales: Acción Puntos Completar un ejercicio +10 Repasar una sesión de flashcards +5 Aprobar una evaluación +50 Completar un curso +500 Obtener una certificación +200 Con 100 puntos subes al Nivel 2. Desbloqueas logros cada 5 acciones completadas. Con 26 logros disponibles, hay mucho por descubrir. Explorar cursos
+2. Verifica el estado del último deploy. Si dice Failed, ve al paso 6. Si dice Live, ve al paso 3.
 
-======================================================================
-core/ejercicios_biblioteca.html  ::  tarjeta-como-usar-biblioteca
-======================================================================
-¿Cómo aprovechar la biblioteca? Aquí tienes todos los ejercicios disponibles. Cada uno vale 10 puntos . Así puedes sacarles partido: Filtra por categoria (antropolinguistica, gramatica, sintaxis...) para centrarte en un area. Filtra por nivel para elegir la dificultad adecuada. Busca por tema si ya sabes que quieres practicar. Revisa tus errores después: cada fallo te dice que repasar. Mis estadísticas
+3. Entra en https://django-rhetorica-2026-1.onrender.com/ y confirma que carga (HTTP 200).
 
-======================================================================
-core/estudiante/dashboard.html  ::  tarjeta-guia-certificados
-======================================================================
-Guía de certificados Como obtener, verificar y descargar tus certificados. Para estudiantes, docentes, administradores y programadores. Leer la guía
+4. Entra en https://django-rhetorica-2026-1.onrender.com/login/ y prueba testprofe01 / Test1234!.
 
-======================================================================
-core/estudiante/dashboard.html  ::  tarjeta-dashboard-bienvenida
-======================================================================
-Panel de inicio Bienvenido/a a tu panel Recorrido MCER: A1 C2 Esta es tu central de progreso . Aquí ves tu avance global, tus cursos activos, los logros desbloqueados, los certificados obtenidos y las tareas pendientes. Abajo tienes el detalle de cada sección. El camino del aprendizaje Lección Modulo Curso Evaluación Certificado Logro Como leer tus métricas: Cursos activos Cursos en los que estas inscrito. Cada uno tiene modulos, lecciones y evaluación final. Lecciones completadas Lecciones que has terminado. Suma a tu progreso MCER y al ranking. Logros Hitos desbloqueados (primera técnica, aprendiz, B1, B2, C1, C2). Cada uno suma puntos. Certificados Certificados obtenidos al aprobar evaluaciones finales. Descargables en PDF. Tasa de aciertos Porcentaje de ejercicios correctos. Sube con práctica; no es una nota, es una guia. Recorrido MCER Técnicas dominadas por nivel (A1 a C2). Es la métrica global de tu avance. Si estas empezando, este es el orden recomendado: Inscribete en un curso básico. Empieza por Comprension Lectora , Morfología , Ortografía o Sintaxis . Son la base de todo lo demas. Haz la primera lección. Son cortas (10-15 min). Al completarla, tu contador de lecciones completadas sube. Cuando termines un modulo, haz la evaluación. Veras las evaluaciones disponibles aparecer aquí. Aprobarlas desbloquea el certificado. Repasa con flashcards SRS. Las técnicas que aprendas se refuerzan con repaso espaciado (SM-2). 10 min/día basta. Revisa tus logros. Cada hito (primera técnica, 50 técnicas, B1, B2...) desbloquea puntos y te sube en el ranking. Cursos: 0 Lecciones: 0 Logros: 0 Certificados: 1 Técnicas MCER: 0/610 Ya tienes 1 certificado (Lectura + Flashcards, 05/11/2026). Revisalo en Certificados . Para conseguir mas, completa cursos y aprueba sus evaluaciones. Mis cursos Evaluaciones Logros Estadísticas
+5. Si el login funciona → usuarios ya cargados → salta al BLOQUE 4. Si no → sigue al paso 6.
 
-======================================================================
-core/estudiante/mi_ranking.html  ::  tarjeta-ranking-info
-======================================================================
-Estrategia de mejora Cómo subir en el ranking Hoja de ruta Tu posicion depende de cuatro dimensiones . No hace falta ser el mejor en todas: con subir una o dos de forma sostenida, escalas decenas de puestos. Aquí tienes el mapa completo y el orden recomendado para empezar. Que 4 dimensiones determinan tu posicion: Lecciones completadas La métrica de mas peso en el ranking actual. Cada lección de curso que terminas suma 1. Si estas en 0, esta es tu prioridad #1. Tasa de acierto Precision en ejercicios. Sube respondiendo bien los ejercicios (textos, evaluaciones, biblioteca). No sirve de nada hacer muchos si fallas la mayoria. Respuestas correctas Volumen de aciertos (no porcentaje, número absoluto). A mas respuestas correctas, mas arriba en el ranking. Combina con la tasa: quieres ambas altas. Técnicas MCER dominadas Técnicas con estado "dominada" en tu SRS. Sube repasando con flashcards hasta que la técnica supere los 21 días de intervalo. Hoja de ruta para subir (orden recomendado) Inscribete en 1 curso básico. Comprension Lectora, Morfología, Ortografía o Sintaxis. Objetivo: pasar de 0 a 1 curso activo. Completa las primeras 3 lecciones. Son cortas (10-15 min c/u). Objetivo: subir de 0 a 3 lecciones completadas. Haz la evaluación del primer modulo. Aprobarla suma a "respuestas correctas" y mejora tu tasa de acierto. Objetivo: tasa 0%. Repasa 10 flashcards al día. Dominar técnicas MCER sube la 4a dimension. Objetivo: 5-10 técnicas dominadas. Sube de cuartil. Con lo anterior pasas del último 25% al siguiente cuartil. Objetivo: percentil 25%. Tu prioridad ahora mismo: Estas en el último cuartil y tu tasa de acierto es 0% (aun no has respondido ejercicios). No te preocupes: es el punto de partida normal. Empieza por un curso y tres lecciones . En 2-3 días veras como tu posicion sube decenas de puestos (la mayoria de companeros también esta empezando). Errores que te mantendrian en el fondo: Saltar a cursos avanzados. Los niveles superiores asumen fundamentos; si fallas, tu tasa de acierto se hunde. Hacer maratones un día y desaparecer. El ranking premia constancia: 20 min/día 3h los sabados. Ignorar los errores. Si un ejercicio te falla, vuelve a la técnica antes de seguir. No usar flashcards. La 4a dimension (técnicas MCER dominadas) solo sube con repaso espaciado. Competir con el Top 10 desde el día 1. Comparate con el promedio de la clase, no con los primeros. El ranking no es una nota : es una foto de tu progreso frente al grupo. Su valor esta en motivar , no en juzgar. Si subes de cuartil, vas bien. Si llegas al Top 10, excelente. Si no, sigues aprendiendo igual. Mis cursos Repasar flashcards Mis logros
+6. Ve a Settings → Deploy → Start Command y pega el mínimo:
 
-======================================================================
-core/estudiante/mis_certificados.html  ::  tarjeta-guia-certificados
-======================================================================
-Guía de certificados Como obtener, verificar y descargar tus certificados. Requisitos, verificación por código único y solucion de problemas. Leer la guía
+text
+python manage.py migrate --noinput && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT
+7. Pulsa Save Changes. Render lanzará un redeploy automático.
 
-======================================================================
-core/estudiante/mis_cursos.html  ::  tarjeta-guia-certificados
-======================================================================
-Guía de certificados Como obtener, verificar y descargar tus certificados. Para estudiantes, docentes, administradores y programadores. Leer la guía
+8. Ve a Logs y espera a ver ==> Your service is live 🎉.
 
-======================================================================
-core/estudiante/mis_cursos.html  ::  tarjeta-mis-cursos-info
-======================================================================
-Ruta de aprendizaje Cómo avanzar en tus cursos Cursos activos Cada curso esta formado por 3 o 4 modulos , y cada modulo contiene 12 lecciones . Al completar todas las lecciones, desbloqueas la evaluación final del curso y, si la apruebas, obtienes su certificación . Estructura Curso Modulos Lecciones Evaluación final. Progreso El contador X/12 completadas te dice cuantas lecciones has terminado. Duracion 120h (3 modulos) o 180h (4 modulos). Estimacion, no obligacion. Niveles disponibles: Básico Fundamentos Principiante Introduccion Intermedio Consolidacion Avanzado / Experto Especializacion Por donde empezar: Todos tus cursos estan al 0/12 . Empieza por los cursos de Básico (Comprension Lectora, Morfología, Ortografía, Sintaxis) antes de saltar a Avanzado o Experto. La curva de dificultad es real: los niveles superiores asumen que dominas los fundamentos. Cada lección completada suma a tu progreso MCER y al ranking global. Las evaluaciones finales otorgan los certificados que aparecen en tu perfil. Catálogo de cursos Evaluaciones Logros
+9. Verifica que https://django-rhetorica-2026-1.onrender.com/ vuelve a cargar.
 
-======================================================================
-core/estudiante/mis_estadisticas.html  ::  tarjeta-acciones-estadisticas
-======================================================================
-¿Y ahora qué hago con estos datos? Tus estadísticas te dicen dónde estás. Aquí tienes ideas para mejorar: Retención baja: repasa con flashcards (5 min al día). Muchos errores: vuelve a leer los textos con menor acierto. Progreso estancado: prueba una técnica del siguiente nivel MCER. Tiempo alto: práctica lectura rápida con textos cortos. Repasar ahora Ver catálogo de técnicas Mi progreso de lectura
+10. Abre localmente PowerShell en E:\02_proyectos\django-rhetorica (todos los comandos siguientes se ejecutan ahí).
 
-======================================================================
-core/estudiante/mis_evaluaciones.html  ::  tarjeta-guia-certificados
-======================================================================
-Guía de certificados Como obtener, verificar y descargar tus certificados. Para estudiantes, docentes, administradores y programadores. Leer la guía
+BLOQUE 2 — Catálogo (pasos 11–25) — ya cargado, referencia
+11. Verifica en Render que /lectura/ muestra 64 textos (no 36).
 
-======================================================================
-core/estudiante/mis_evaluaciones.html  ::  tarjeta-evaluaciones-info
-======================================================================
-Sistema de evaluaciones Cómo funcionan las evaluaciones Auto-evaluación Las evaluaciones son pruebas autocorregidas que cierran cada modulo de un curso. Puedes intentarlas varias veces: el sistema guarda tu mejor puntaje y el último intento . Aprobarlas refuerza las técnicas y suma puntos para tus logros. Pendientes Evaluaciones de cursos en los que estas inscrito y aun no has hecho. Completadas Evaluaciones que ya has intentado al menos una vez. Mejor puntaje Se guarda el mejor resultado de todos tus intentos. Mejorable. Como aprovechar las evaluaciones: Estudia el modulo primero: lee las lecciones y práctica con los ejercicios. Haz la evaluación: responde sin miedo. Puedes repetirla si no te convence el resultado. Revisa los errores: cada fallo te dice que concepto repasar. Vuelve a intentarla: si mejoras, el "mejor puntaje" se actualiza. Aprobarla suma: al superar el umbral, la evaluación cuenta para los logros del curso. ¿No tienes evaluaciones pendientes? Eso significa que no estas inscrito en ningun curso con evaluaciones disponibles, o ya las has completado todas. Puedes explorar el catálogo de cursos para inscribirte, o practicar con la biblioteca de ejercicios. Explorar cursos Ver ranking Mis estadísticas
 
-======================================================================
-core/estudiante/mis_logros.html  ::  tarjeta-guia-certificados
-======================================================================
-Guía de certificados Como obtener, verificar y descargar tus certificados. Para estudiantes, docentes, administradores y programadores. Leer la guía
 
-======================================================================
-core/estudiante/mis_logros.html  ::  tarjeta-logros-ranking
-======================================================================
-Sistema de recompensas Logros y ranking 6 logros · hasta 900 pts Los logros reconocen hitos de tu progreso con el MCER. Cada logro suma puntos , y los puntos determinan tu posicion en el ranking global. Cuantos mas logros desbloquees, mas arriba estaras. Logros Hitos por nivel MCER (A1 → C2) Se desbloquean al dominar técnicas Cada uno otorga puntos (10 → 900) Se guardan permanentemente Ranking Posicion global entre estudiantes Ordenado por puntos totales Se actualiza al ganar puntos Compara tu progreso con otros Tabla de logros por nivel: Logro Requisito Puntos 🌱 Primera técnica Domina 1 técnica MCER 10 📖 Aprendiz MCER Domina 50 técnicas 20 🎯 B1 alcanzado 310 técnicas hasta B1 30 🚀 B2 alcanzado 410 técnicas hasta B2 40 🏅 C1 alcanzado 510 técnicas hasta C1 500 👑 C2 alcanzado 600 técnicas hasta C2 900 Como ganar puntos mas rápido: Domina técnicas repasandolas con flashcards (SM-2). Cada técnica dominada cuenta para los logros. Completa textos de lectura: cada texto suma a tu progreso MCER. Aprueba evaluaciones de los cursos: refuerzan las técnicas aprendidas. Constancia diaria sesiones maratonianas. 10-15 min al día bastan. El ranking se actualiza en tiempo real. No necesitas hacer nada especial: cada acción que suma puntos te sube automaticamente en la clasificacion. Ver ranking Mis estadísticas Repasar flashcards
+12. Si muestra 64 → catálogo ya cargado → salta al BLOQUE 3.
 
-======================================================================
-core/lectura/flashcards_lectura.html  ::  tarjeta-flashcards-detallada
-======================================================================
-Guia de repaso Cómo funcionan las flashcards SM-2 · Repeticion espaciada Esta pantalla tiene dos modos que conviene no confundir: Catálogo (esta pantalla) Lista completa de las 600 técnicas, con filtros por nivel y proceso. Util para: ver que hay, elegir una técnica concreta, consultar el progreso por nivel. Sesión (la que hace magia) Cola dinamica de las cartas que te toca repasar hoy . Util para: repasar de verdad. Solo aparecen las vencidas, no todas. Diferencia en una frase: el catálogo te dice que puedes repasar . La sesión te dice que debes repasar ahora . Estudiar desde el catálogo (una carta suelta) no aprovecha el SM-2: el algoritmo necesita saber cuando la calificas. Como leer tu estado actual (arriba): Completadas 18 de 100 técnicas que ya has repasado al menos una vez (no necesariamente dominadas). Sube al calificar en una sesión. Pendientes 82 técnicas sin tocar. Para verlas todas: "Proceso: Todos". Ojo: pendientes no es lo mismo que vencidas . Nivel + Proceso A1 filtra por nivel MCER. Todos filtra por proceso PIRLS (P1-P4). Cambia ambos para elegir el alcance de la sesión. Que es la carta que ves debajo: Identificador P1 A1#15 = Proceso 1 (Localizacion), nivel A1, número 15. Cada carta tiene su código único. "Práctica esta técnica con un texto" No es un flashcard. Es un atajo al texto relacionado con esta técnica. Util para contextualizar antes de repasar, no para sustituir la sesión. El mensaje SM-2 ("si no la sabias...") decodificado: "Si no la sabias, volveras a verla hoy. Si si la sabias, la veras mañana." Esto no es un mensaje real de tu SRS — es un ejemplo de lo que hara el sistema cuando califiques en una sesión. Para activarlo, pulsa "Iniciar sesión" y califica con No / Casi / Si . Los 3 botones de la sesión (No / Casi / Si): No la sabia Reinicia la carta: intervalo = 1 día. Facilidad baja. Volvera mañana y pasado. Casi Intervalo corto : 2-3 días. Facilidad sin cambio. Apropiado cuando "la tienes en la punta de la lengua". La sabia Intervalo largo : se multiplica por la facilidad. Facilidad sube. La carta desaparece días o semanas. Como evoluciona una carta en SM-2 (4 intervalos): 1d Nueva 6d En repaso 15d Madurando 21d+ Dominada Meta: Que cada técnica llegue al intervalo 21d+ y aparezca con estado "dominada" . Entonces cuenta para los logros MCER (primera técnica, 50 técnicas, B1, B2, C1, C2) y suma al ranking . Por que el catálogo no es suficiente: No actualiza el SRS. Ver una carta en el catálogo no registra tu calificacion, no mueve intervalos. No prioriza. En el catálogo ves todas por igual; en la sesión ves solo las vencidas , en orden de urgencia. No hay feedback. El algoritmo solo aprende cuando le dices "sabia / casi / no". No cuenta para logros. Las técnicas dominadas cuentan; las vistas en catálogo, no. Errores comunes al empezar: Pulsar "Práctica esta técnica" pensando que es un flashcard. Es un enlace al texto, no una carta de repaso. Calificar siempre "La sabia" para quitartelas de encima. Los intervalos se alargan de mas y las olvidas. Hacer sesiones maratonicas. 50 cartas de golpe 20-30 min/día. Constancia cantidad. Ignorar el SRS durante días. El backlog crece; al volver, veras 100+ vencidas y te agobiara. Cambiar el filtro a cada rato. Elige un nivel y un proceso y mantenlos durante la sesión. Regla de oro: 10-15 minutos al día en sesión. Al principio veras cartas nuevas; en unas semanas empezaras a ver las mismas técnicas reaparecer a intervalos cada vez mayores. Eso significa que estas aprendiendo: el SRS te muestra cada vez menos lo que ya dominas. Iniciar sesión de repaso Mi progreso de lectura Mis estadísticas
 
-======================================================================
-core/lectura/flashcards_lectura.html  ::  tarjeta-como-repasar
-======================================================================
-¿Cómo repasar con flashcards? Este catálogo te muestra todas las técnicas disponibles . Pero para repasar de verdad, necesitas una sesión : Solo aparecen las cartas que te toca repasar hoy . Ves la teoría en el frente de la carta. Volteas para ver la regla + ejemplos . Calificas con No / Casi / Sí . El sistema calcula cuándo te la volverá a mostrar (SM-2). Iniciar sesión de repaso Ver mi progreso
 
-======================================================================
-core/lectura/indice.html  ::  tarjeta-como-elegir-texto
-======================================================================
-Guia de lectura Cómo elegir un texto 36 textos Los textos siguen la progresion del Marco Comun Europeo de Referencia (MCER) . Cada nivel tiene 100 textos disponibles ; empieza por el que corresponda a tu nivel: A1 - A2 Textos cortos, vocabulario básico B1 - B2 Textos medios, argumentacion C1 - C2 Textos avanzados, análisis Cada texto incluye: Nivel MCER y tipo (Literario / Informativo / Argumentativo / Académico). Ejercicios de comprension (entre 3 y 24 por texto). Marca de "Completado" cuando terminas todos los ejercicios. El progreso se suma a tu recorrido MCER (visible arriba). Cuando termines un texto, repasa los conceptos clave con flashcards para fijarlos en memoria a largo plazo. Repasar flashcards Mi progreso lectura
 
-======================================================================
-core/lectura/mi_progreso.html  ::  tarjeta-lectura-progreso-info
-======================================================================
-Panel de progreso lector Cómo leer tu progreso de lectura MCER + PIRLS Este panel mide tu competencia lectora desde dos angulos: el MCER (niveles A1 a C2) y el marco PIRLS (4 procesos de comprension). No es lo mismo "haber leido mucho" que "haber comprendido mucho": esto mide lo segundo. Las 4 métricas globales: Respuestas Total de ejercicios respondidos. Mide volumen . A mas respuestas, mejor estimacion de tu nivel real. Correctas Respuestas acertadas. Mide precision . Junto con "Respuestas" da la tasa de acierto. Tasa de acierto Correctas / Respuestas. 80% : buena comprension. 60% : revisa textos mas faciles. Textos completados Textos leidos de principio a fin. 3/36 significa que has completado 3 de los 36 disponibles. Progreso MCER (A1 a C2) Cada nivel tiene 100 textos . El progreso es X/100 por nivel. La barra se llena al completar textos, no al leerlos a medias. A1 3/100 A2 4/100 B1 0/100 B2 0/100 C1 0/100 C2 0/100 Los 4 procesos PIRLS (comprension lectora): P1 - Localizacion Encontrar información explicita. Datos que estan literalmente en el texto. Ej: "Cuando sucedio X?" P2 - Inferencia Deducir lo no dicho. Relacionar pistas del texto para sacar conclusiones. Ej: "Por que el personaje actuo así?" P3 - Interpretacion Integrar y comprender el sentido global. Idea principal, proposito del autor, genero textual. Ej: "Cual es el mensaje central?" P4 - Análisis Evaluar forma y contenido. Recursos retóricos, calidad de argumentos, sesgos. Ej: "Es convincente el argumento?" Como interpretar tus números actuales: A1 3/100, A2 4/100 : dominas el nivel básico. El siguiente paso natural es B1. P1 (Localizacion) 3% : vas bien encontrando datos explicitos. P2, P3, P4 al 1% : los procesos de inferencia, interpretacion y análisis son los que mas cuestan. Esto es normal en A1-A2: son procesos de nivel superior. Tasa de acierto 0% : no has respondido ejercicios aun. Al empezar, la tasa subira. Como mejorar cada proceso: P1 Localizacion: lee buscando datos concretos. Subraya nombres, fechas, lugares. P2 Inferencia: preguntate "por que" y "que paso después" tras cada parrafo. P3 Interpretacion: al terminar, resume el texto en una frase. Identifica el proposito. P4 Análisis: preguntate "es convincente?" y "que recursos usa el autor?" Consistencia: lee 1 texto por día. La comprension mejora con la práctica regular, no con maratones. El MCER mide que nivel tienes. El PIRLS mide como comprendes . Los dos juntos te dan una foto completa: puedes estar en A2 (MCER) pero con buen P3 (interpretacion), o al reves. Trabaja el proceso mas debil para subir de nivel mas rápido. Textos de lectura Repasar flashcards Estadísticas globales
+13. Si muestra 36 → hay que recargar el catálogo:
 
-======================================================================
-core/parafrasis/demo.html  ::  tarjeta-tipos-parafrasis
-======================================================================
-Herramienta de análisis Qué es una paráfrasis Similitud · Transformacion Una paráfrasis reformula un texto manteniendo su significado. No es copiar ni resumir: es transformar la estructura sin alterar el contenido. Esta herramienta compara el original con tu versión y mide la similitud. Tipos de transformacion: Activa → Pasiva Juan lee el libro → El libro es leido por Juan Pasiva → Activa El libro fue escrito por Cortazar → Cortazar escribio el libro Directa → Indirecta Ella dijo: "Voy a venir" → Ella dijo que vendria Sinonimia estructural El coche es rápido → El automovil corre mucho Como interpretar la similitud: 80-100% : paráfrasis superficial (solo cambiaste palabras). 50-80% : paráfrasis correcta (estructura transformada, contenido intacto). 0-50% : paráfrasis agresiva o posible cambio de significado. Una buena paráfrasis mantiene el significado pero cambia la estructura sintactica . Si la similitud es muy alta, no estas parafraseando: estas sustituyendo palabras. Sintaxis Técnicas
+text
+git log --oneline -3
+Confirma que el commit 49a96f6 (fixtures) está en origin/main.
 
-======================================================================
-core/parafrasis/registro.html  ::  tarjeta-registro-linguistico
-======================================================================
-Herramienta de análisis Qué es el registro lingüístico Balance formal / coloquial El registro es el nivel de formalidad del lenguaje segun el contexto y la relacion entre hablantes. Una misma idea puede expresarse en distintos registros sin cambiar su significado. Esta herramienta detecta el registro de un texto y evalua tu paráfrasis. Espectro de registro: Muy formal Formal Neutro Coloquial Muy coloquial Usted Tú Vos Ché Marcadores que cambian el registro: Lexico Vehiculo / coche / carro / auto Pronombres Usted / tú / vos / sumerce Verbos Posee / tiene / tiene / hay Conectores Sin embargo / pero / aunque Como interpretar el balance: Balance equilibrado : paráfrasis correcta (mismo nivel de formalidad). Desplazamiento leve : cambio de registro controlado (util para practicar). Desplazamiento fuerte : cambio radical de registro (cuidado con el significado). El registro no es "mejor" o "peor": es adecuado o inadecuado al contexto. Un texto formal en una conversacion informal suena rigido; un texto coloquial en un informe académico suena poco profesional. Sintaxis Técnicas
+14. Verifica que existe fixtures/core_catalog.json:
 
-======================================================================
-core/pos/demo.html  ::  tarjeta-que-es-pos
-======================================================================
-Herramienta de análisis Qué es el etiquetado POS spaCy · es_core_news POS ( Part of Speech ) es la clasificacion gramatical de cada palabra segun su función en la oracion. Esta herramienta usa spaCy para etiquetar cada token en tiempo real, mostrando su categoria y distribucion estadística. Categorias principales que detecta: NOUN Sustantivos VERB Verbos ADJ Adjetivos ADV Adverbios DET Determinantes PRON Pronombres ADP Preposiciones CCONJ Conjunciones Prueba frases como Juan estudia matematicas en su casa para ver como spaCy segmenta y etiqueta cada palabra. Sintaxis Gramatica Técnicas
+powershell
+dir fixtures\core_catalog.json
+15. Verifica que existe scripts\clear_core.py:
 
-======================================================================
-core/recursos/lista.html  ::  tarjeta-como-usar-recursos
-======================================================================
-¿Cómo aprovechar los recursos? Cada recurso está vinculado a una técnica o curso. Desde aquí puedes: Buscar por nombre o tema (usa el buscador de arriba). Filtrar por categoría (Técnicas, Cuaderno, etc.). Ver el contenido completo en formato raw (Markdown). Vincular el recurso a un curso para acceso rápido. Ver mis cursos Explorar técnicas
+powershell
+dir scripts\clear_core.py
+16. En Render, cambia el Start Command temporal:
 
-======================================================================
-core/redaccion/indice.html  ::  tarjeta-taller-redaccion
-======================================================================
-Taller de escritura Cómo funciona este taller Evaluación automatica Este taller pone a prueba tu redacción con ejercicios que se evaluan morfosintacticamente : el sistema analiza la estructura de tus oraciones (sujeto, verbo, objeto, concordancia) y te da retroalimentacion objetiva, no solo "bien" o "mal". Que se evalua en cada ejercicio: Estructura Sujeto + verbo + objeto coherentes Concordancia Genero, número y persona Sintaxis Orden y dependencias de la oracion Registro Formalidad adecuada al contexto Como aprovechar el taller: Estudia la técnica primero en el catálogo de técnicas de redacción (120 técnicas). Vuelve al taller y elige un ejercicio del tipo que practicaste. Escribe tu respuesta y revisa el feedback morfosintactico. Si fallas, vuelve a la técnica: cada error apunta a un concepto. No hay ejercicios disponibles ahora mismo. Mientras tanto puedes explorar el catálogo de técnicas o practicar con la biblioteca de ejercicios . Técnicas redacción Sintaxis
+text
+python manage.py migrate --noinput && python scripts/clear_core.py && python manage.py loaddata fixtures/core_catalog.json && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT
+17. Guarda → redeploy → espera Your service is live 🎉.
 
-======================================================================
-core/redaccion/tecnicas.html  ::  tarjeta-redaccion-tecnicas-info
-======================================================================
-Catálogo de técnicas Técnicas de redacción: como se organizan 120 técnicas Cada técnica trabaja una estructura sintactica concreta: una oracion, un parrafo, un argumento. El catálogo esta organizado en dos dimensiones: por tipo (que construyes) y por nivel (dificultad progresiva). 1) Por tipo de construccion: Oraciones (técnicas 1-12) Simple (1-2): sujeto + verbo + objeto Coordinada (3-5): copulativa, adversativa, disyuntiva Subordinada (6-10): causal, temporal, condicional, concesiva, final Yuxtapuesta (11-12): con punto y coma, con comas Parrafos (técnicas 13-120) Narrativo (13-14, 21-45): contar historias Descriptivo (15-16, 46-70): pintar con palabras Expositivo (19-20, 71-95): explicar ideas Argumentativo (17-18, 96-120): persuadir 2) Por nivel de dificultad: Nivel 2 (básico) 20 técnicas. Estructuras básicas: oraciones simples, parrafos cortos, ejemplos claros. Punto de partida para quien quiere escribir con claridad. Nivel 3 (intermedio) 100 técnicas (T001-T100). Estructuras complejas: subordinacion avanzada, figuras retóricas, tipos de argumento, exposicion especializada. Como usar el catálogo Filtra por tipo si quieres practicar algo concreto (ej. "solo parrafos argumentativos"). Filtra por nivel si estas empezando (Nivel 2) o ya tienes base (Nivel 3). Empieza por las primeras de cada tipo: van de menos a mas complejas dentro de su categoria. Alterna teoria y práctica: lee la técnica, luego práctica en el taller o en la biblioteca de ejercicios. La diferencia clave: Una oracion es una unidad gramatical (sujeto + predicado). Un parrafo es una unidad de pensamiento (una idea + su desarrollo). Las primeras 12 técnicas trabajan la microestructura ; las 108 restantes, la macroestructura del texto. Estas técnicas son la base del taller de redacción (donde se evaluan morfosintacticamente) y de la sintaxis (donde se analiza la estructura). Dominar el catálogo es dominar los ladrillos de cualquier texto. Sintaxis Flashcards
+18. En logs, verifica Installed 2778 object(s) from 1 fixture(s).
 
-======================================================================
-core/tecnicas.html  ::  tarjeta-tecnicas-retoricas
-======================================================================
-Catálogo de técnicas Técnicas retóricas y lingüísticas 10 técnicas Cada técnica trabaja un aspecto del lenguaje, organizadas por area: Morfología Estructura de palabras Sintaxis Orden de la oracion Lexico Vocabulario y sentido Redacción Composicion escrita Filologia Origen y evolucion Cada técnica incluye ejemplos correctos e incorrectos, reglas de uso y ejercicios practicos. Puedes repasarlas con flashcards o ponerlas a prueba en la biblioteca de ejercicios. Flashcards lectura Técnicas redacción
+19. Verifica /lectura/ → 64 textos.
 
-======================================================================
-estudiante/srs/estadisticas.html  ::  tarjeta-srs-estadisticas-info
-======================================================================
-Panel de análisis SRS Cómo leer tus estadísticas SRS SM-2 Este panel te muestra el estado de tu memoria a largo plazo . No mide cuanto estudias: mide cuanto retienes . Un SRS sano tiene pocas tarjetas vencidas , facilidad creciente e intervalos que se alargan con el tiempo. Las 4 métricas clave: Total flashcards Cuantas tarjetas tienes creadas. Crece cuando anades vocabulario o conceptos nuevos. Objetivo: 10-20 por cada tema que estudies. Reviews Cuantas veces has repasado (en total). Es la métrica mas importante: sin reviews no hay memoria . Lo ideal es 20-50 por día. Pendientes hoy Tarjetas vencidas (a repasar hoy). Objetivo: 0 al final del día. Si sube constantemente, tu backlog esta creciendo. Facilidad promedio Media del factor EF (1.3 a 2.5). Rango sano: 2.0-2.4. Si baja de 2.0, hay tarjetas que te cuestan demasiado. Como interpretar los gráficos: Madurez SM-2 Distribucion por estado: nueva (nunca vista), en repaso (aprendiendo), dominada (intervalo 21 días). Facilidad e intervalos Histograma del factor EF y de los días hasta la proxima revisión. Intervalos largos = buena senal . Retencion (4 semanas) Porcentaje de aciertos en las ultimas 4 semanas. 85% : vas bien. 70% : hay que repasar mas. Si todas las métricas estan a 0: Significa que aun no has empezado a usar el SRS. Anade tu primera flashcard (desde Flashcards lectura o desde el panel de estudiante) y empieza a repasar. Con 5-10 minutos al día, en una semana veras los primeros números. Habitos de un SRS sano: Constancia cantidad. 10 min/día es mejor que 2h los sabados. Pocas tarjetas nuevas por día. 5-10 nuevas/día es el ritmo saludable. Calificate honestamente. Si dices "la sabia" sin saberla, el intervalo se alarga de mas. No dejes acumular pendientes. Si un día no puedes, al día siguiente haz 5 min extra. Revisa cada domingo. Esta página te dice si vas bien o necesitas ajustar el ritmo. La facilidad promedio es tu mejor indicador global. Si baja, tus tarjetas son demasiado dificiles (dividelas en dos). Si sube, estas madurando: el algoritmo te muestra cada vez menos. Repasar ahora Mis logros Ver ranking
+20. Verifica /lectura/13/ → 39 ejercicios, cuerpo 4 párrafos.
 
-======================================================================
-estudiante/srs/repaso.html  ::  tarjeta-sm2-repaso
-======================================================================
-Algoritmo de repeticion espaciada Cómo funciona SM-2 SuperMemo 2 SM-2 es un algoritmo de repeticion espaciada : decide cuando volver a mostrarte cada flashcard segun lo bien que la recuerdes. No es magia: es una formula que ajusta dos variables. Facilidad (EF) Cuanto te cuesta esta carta (1.3 a 2.5). Sube si aciertas, baja si fallas. Intervalo (I) Días hasta la proxima revisión. Se multiplica por la facilidad cada vez que aciertas. El flujo de cada repaso: Frente: ves el concepto y tratas de recordarlo. Verificar: pulsas "verificar" para ver la respuesta detras. Calificar: evaluas tu desempeno honestamente (No / Casi / Si). Sistema calcula: nueva facilidad + nuevo intervalo + proxima fecha. Proxima revisión: la carta reaparece cuando toca. Regla de oro: calificate con honestidad. Si dices "la sabia" sin saberla, el intervalo se alarga demasiado y la olvidas. Si dices "no la sabia" sabiendola, la carta aparece demasiado pronto y pierdes tiempo. SM-2 se optimiza con calificaciones honestas , no optimistas. Una sesión de SRS ideal dura 10-20 minutos . Si tienes 50+ pendientes, haz tandas de 20 y vuelve mas tarde. La constancia diaria importa mas que las sesiones maratonianas. Estadísticas SRS Mis estadísticas Ranking
+21. Verifica /lectura/47/ → 29 ejercicios.
+
+22. Verifica /lectura/52/ → 20 ejercicios.
+
+23. Revertir Start Command al mínimo:
+
+text
+python manage.py migrate --noinput && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT
+24. Guarda → redeploy → Live.
+
+25. Catálogo confirmado. Pasa al BLOQUE 3.
+
+
+
+
+
+
+BLOQUE 3 — Usuarios (pasos 26–40)
+
+
+26. En local, verifica que existe el comando:
+
+powershell
+dir core\management\commands\seed_test_users.py
+27. Si no existe, búscalo:
+
+powershell
+dir /s /b seed_test_users.py
+28. En Render, Start Command temporal:
+
+text
+python manage.py migrate --noinput && python manage.py seed_test_users && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT
+29. Guarda → redeploy → espera Live o Failed.
+
+30. Ve a Logs → deploy nuevo → busca [OK] o [SKIP] de usuarios.
+
+31. Salida esperada:
+
+text
+[OK] 9 superusuarios
+[OK] 18 profesores
+[OK] 192 estudiantes
+32. Si falla con IntegrityError (usuarios ya existen) → significa que ya se cargaron antes → salta al paso 38.
+
+33. Si falla con CommandError: Unknown command 'seed_test_users' → el comando no existe en el repo → crea el archivo o quítalo del Start Command.
+
+34. Una vez confirmado, prueba login en https://django-rhetorica-2026-1.onrender.com/login/ con testprofe01 / Test1234!.
+
+35. Si el login funciona → usuarios cargados correctamente ✅.
+
+36. Revertir Start Command al mínimo:
+
+text
+python manage.py migrate --noinput && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT
+37. Guarda → redeploy → Live.
+
+38. Verifica en /estudiante/ que los profesores y estudiantes aparecen en el panel de admin.
+
+39. Verifica en /profesor/ (si aplica) que el dashboard del profesor carga.
+
+40. Usuarios cargados. Pasa al BLOQUE 4.
+
+
+
+
+
+
+
+BLOQUE 4 — Certificados de demo (pasos 41–50)
+
+41. En local, verifica el comando:
+
+powershell
+dir core\management\commands\seed_demo_certs.py
+42. Si no existe, búscalo:
+
+powershell
+dir /s /b seed_demo_certs.py
+43. En Render, Start Command temporal:
+
+text
+python manage.py migrate --noinput && python manage.py seed_demo_certs && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT
+44. Guarda → redeploy → espera Live o Failed.
+
+45. En logs, busca [OK] o [SKIP] de certs:
+
+text
+[OK] testest001 recibió 'Recorrido MCER A1-C2 - avanzado'
+[SKIP] testest019 ya tiene 'Recorrido MCER A1-C2 - avanzado'
+46. Los [SKIP] son normales si el deploy anterior ya los cargó parcialmente.
+
+47. Si falla con IntegrityError → certs ya existen → salta al paso 49.
+
+48. Si falla con CommandError → el comando no existe → revisa el nombre.
+
+49. Revertir Start Command al mínimo:
+
+text
+python manage.py migrate --noinput && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT
+50. Verifica en /estudiante/certificados/ que aparecen los certs de demo. Pasa al BLOQUE 5.
+
+
+
+BLOQUE 5 — Progreso MCER (pasos 51–65)
+51. En local, verifica el comando:
+
+powershell
+dir core\management\commands\seed_mcer_demo.py
+52. Si no existe, búscalo:
+
+powershell
+dir /s /b seed_mcer_demo.py
+53. En Render, Start Command temporal:
+
+text
+python manage.py migrate --noinput && python manage.py seed_mcer_demo && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT
+54. Guarda → redeploy → este es el candidato #1 a fallar.
+
+55. En logs, busca el error exacto (Traceback, IntegrityError, Exception).
+
+56. Si falla con IntegrityError → progreso duplicado → ver paso 57.
+
+57. Solución: borrar el progreso antes de re-ejecutar. Start Command temporal con shell -c:
+
+text
+python manage.py migrate --noinput && python manage.py shell -c "from django.apps import apps; [m.objects.all().delete() for m in [apps.get_model('core', n) for n in ['ProgresoTexto','ProgresoTecnica','ProgresoCategoria']]]" && python manage.py seed_mcer_demo && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT
+58. Guarda → redeploy → verifica Live.
+
+59. En logs, busca [OK] de progreso:
+
+text
+[OK] ProgresoTexto creado para testest001
+[OK] ProgresoTecnica creado para testest001
+60. Si falla con CommandError → el comando no existe → revisa el nombre exacto.
+
+61. Si falla con RelatedObjectDoesNotExist → los usuarios no existen → ejecuta el BLOQUE 3 primero.
+
+62. Una vez Live, verifica en /estudiante/estadisticas/ que aparecen los progresos.
+
+63. Revertir Start Command al mínimo:
+
+text
+python manage.py migrate --noinput && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT
+64. Guarda → redeploy → Live.
+
+65. Progreso cargado. Pasa al BLOQUE 6.
+
+
+
+
+BLOQUE 6 — Notificaciones (pasos 66–75)
+66. En local, verifica el script:
+
+powershell
+dir scripts\seed_notificaciones.py
+67. Si no existe, búscalo:
+
+powershell
+dir /s /b seed_notificaciones.py
+68. En Render, Start Command temporal:
+
+text
+python manage.py migrate --noinput && python scripts/seed_notificaciones.py && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT
+69. Guarda → redeploy → este es el candidato #2 a fallar.
+
+70. En logs, busca el error exacto.
+
+71. Si falla con IntegrityError (notifs duplicadas) → Start Command temporal que borra primero:
+
+text
+python manage.py migrate --noinput && python manage.py shell -c "from django.apps import apps; apps.get_model('core','Notificacion').objects.all().delete()" && python scripts/seed_notificaciones.py && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT
+72. Si falla con TypeError o AttributeError → el script usa un modelo/campo que no existe en Render → revisa el script.
+
+73. Una vez Live, verifica la campana de notificaciones en la web (logueado como testprofe01).
+
+74. Revertir Start Command al mínimo:
+
+text
+python manage.py migrate --noinput && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT
+75. Guarda → redeploy → Live. Pasa al BLOQUE 7.
+
+
+
+
+
+
+BLOQUE 7 — Logros y respuestas de demo (pasos 76–85)
+76. Los logros y respuestas no se cargan con seeds. Se generan al usar la app.
+
+77. Para tener demo, loguéate como testest001 / Test1234! en https://django-rhetorica-2026-1.onrender.com/login/.
+
+78. Entra en /lectura/13/ y responde los 39 ejercicios (o algunos).
+
+79. Al terminar, ve a /estudiante/logros/ → deberías ver logros desbloqueados.
+
+80. Ve a /estudiante/estadisticas/ → deberías ver el progreso actualizado.
+
+81. Repite con testest002 y algún otro estudiante para tener datos variados.
+
+82. Opcional: si tienes un comando seed_logros_demo, ejecútalo igual que los anteriores.
+
+83. Si no hay comando, los logros se generan solos al hacer ejercicios.
+
+84. Repite en varios textos para tener una demo variada.
+
+85. Pasa al BLOQUE 8.
+
+BLOQUE 8 — Verificación final (pasos 86–95)
+86. Abre https://django-rhetorica-2026-1.onrender.com/lectura/ → debe mostrar 64 textos.
+
+87. Verifica A1: 10 textos (13, 14, 15, 16, 47, 48, 49, 50, 51, 52).
+
+88. Verifica /lectura/13/ → 39 ejercicios, cuerpo 4 párrafos.
+
+89. Verifica /lectura/47/ → 29 ejercicios.
+
+90. Verifica /lectura/52/ → 20 ejercicios.
+
+91. Verifica /sintaxis/ → 100 técnicas de sintaxis.
+
+92. Verifica /gramatica/ → 810 técnicas de gramática.
+
+93. Verifica /estudiante/certificados/ → certs de demo.
+
+94. Verifica campana de notificaciones → notifs de demo.
+
+95. Verifica /estudiante/estadisticas/ → progreso de demo.
+
+BLOQUE 9 — Limpieza y estado final (pasos 96–100)
+96. Confirma que el Start Command está en el mínimo (no en uno temporal):
+
+text
+python manage.py migrate --noinput && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT
+97. Limpia untracked locales:
+
+powershell
+git restore docs/README.md
+Remove-Item auditoria_resultado.txt, docs\_body_7.txt, docs\audit_7_final.json, scripts\325345345.txt -ErrorAction SilentlyContinue
+Remove-Item docs\.gitignore, docs\build.sh, fixtures\current_state.json -ErrorAction SilentlyContinue
+98. Verifica que no hay cambios pendientes:
+
+powershell
+git status
+Debe decir nothing to commit, working tree clean.
+
+99. Actualiza docs/GUIA_RENDER_DEPLOY.md con la fecha de expiración de la BD (2026-12-31) y el estado actual.
+
+100. Decide: ¿migrar al plan de $6/mes antes del 31/12/2026 o recrear la BD cada 30 días? Ver Sección 7 de docs/GUIA_RENDER_DEPLOY.md.
+
+Resumen visual de bloques
+Bloque Pasos Contenido Estado actual
+1 1–10 Verificación previa ⏳
+2 11–25 Catálogo (64 textos, 1207 ej) ✅ ya cargado
+3 26–40 Usuarios (219) ⚠️ parcialmente
+4 41–50 Certs de demo ⚠️ parcialmente (SKIPs)
+5 51–65 Progreso MCER ❌ candidato #1 a fallar
+6 66–75 Notificaciones ❌ candidato #2
+7 76–85 Logros/respuestas (dinámicos) ⏳
+8 86–95 Verificación final ⏳
+9 96–100 Limpieza + decisión BD ⏳
+
+
+Orden recomendado si vas con prisa
+
+
+Si quieres cargar solo lo esencial para "igual que local":
+
+BLOQUE 1 (verificar Live)
+
+BLOQUE 3 (usuarios, paso 28)
+
+BLOQUE 4 (certs, paso 43)
+
+BLOQUE 5 (progreso, paso 53) ← el más frágil
+
+BLOQUE 6 (notifs, paso 68)
+
+BLOQUE 9 (revertir Start Command, paso 96)
+
+Los bloques 2, 7 y 8 son de verificación (puedes hacerlos en paralelo).
+
+
+
+
+
+Siguiente acción: empieza por el paso 1 (verificar si está Live). Pégame el estado del deploy actual y seguimos desde ahí. Si está Live, salta al
+
+
+BLOQUE 3 (usuarios) y prueba el paso 28. Si está Failed, haz el paso 6 (revertir a mínimo) y luego BLOQUE 3.
+
+bien tamien cargar todos los curso leccions y evaluaciones y los mili y tantantos ejerccios de lengua castellanos en base datoes bloes
+The user wants to know how to load ALL the courses, lessons, evaluations, and the "thousands" of language exercises into the database. They mention "bloques" (blocks) - referring to the different content types.
+
+Let me think about what exists in the project:
+
+Textos (64) - already loaded
+
+EjerciciosLectura (1207) - already loaded
+
+TecnicasLectura (600) - already loaded
+
+TecnicasSintacticas (100) - already loaded
+
+TecnicasGramaticales (810) - already loaded
+
+What's NOT loaded:
+
+Cursos
+
+Modulos
+
+Lecciones
+
+Evaluaciones (Evaluaciones de redacción)
+
+Ejercicios Lingüísticos (for gramática/sintaxis practice)
+
+Respuestas
+
+Progreso
+
+Certificaciones
+
+Notificaciones
+
+Logros
+
+Flashcards
+
+Contenidos JSON
+
+Reviews
+
+The user says "los mili y tantantos ejercicios de lengua castellanos" - referring to thousands of Spanish language exercises. These are likely the "Ejercicios Lingüísticos" models.
+
+I need to give a comprehensive guide similar to the 100-step guide but for all these remaining models.
+
+Let me structure this properly:
+
+Cursos/Modulos/Lecciones - These are the course content structure
+
+Ejercicios Lingüísticos - The thousands of language exercises (sintaxis, gramática)
+
+Evaluaciones - The evaluations
+
+Flashcards - Cards for review
+
+Progreso - User progress
+
+Certificaciones - Certificates
+
+Notificaciones - Notifications
+
+Logros - Achievements
+
+Reviews - Reviews
+
+Contenidos JSON - JSON contents
+
+The user wants a guide on how to load ALL of this. Given that we're on a free plan without Shell, we need to:
+
+Export each model type from local
+
+Create the fixture (or multiple fixtures)
+
+Upload to GitHub
+
+Use Start Command with clear_* scripts + loaddata
+
+Revert
+
+But wait - there's a big issue: many of these models have FK to User, so they can't be loaded before users. And some may have user_id=null issues like Respuesta did.
+
+Let me think about the best approach:
+
+Option A: Export per-model and load in order
+
+Each model gets its own fixture
+
+Load in dependency order (users first, then content, then derived)
+
+Option B: Export everything except user-dependent models
+
+Content models that don't depend on users
+
+Load those first
+
+Option C: Export everything (including user-dependent) after ensuring users exist and IDs match
+
+This is the "full replica" approach but fragile
+
+Given the user's goal ("igual que local"), I think we need:
+
+Users (already done with seed_test_users)
+
+Content models without user dependency: Cursos, Modulos, Lecciones, Evaluaciones, EjerciciosLinguisticos, Flashcards, ContenidosJSON, Tecnicas...
+
+User-dependent models: Progreso, Certificaciones, Notificaciones, Logros, Respuestas, Reviews
+
+The tricky part is step 3 - user-dependent models need user_id to match. Since we're using seed_test_users in Render and the same usernames exist in local, we could potentially:
+
+Export users from local with their IDs
+
+In Render, delete seed_test_users and load our own users
+
+Then load the user-dependent models
+
+OR:
+
+Load seed_test_users in Render (creates test users)
+
+Export user-dependent models from local FILTERED to only include test users
+
+Match by username (not ID) - but loaddata uses PK, so this won't work directly
+
+The cleanest solution: use natural keys for users, so the fixture uses usernames instead of IDs. Django supports natural keys for User.
+
+Let me think about this more carefully.
+
+Actually, a simpler approach:
+
+Export ALL models from local with natural keys
+
+In Render, use clear_* to wipe everything
+
+loaddata with natural keys handles FK automatically
+
+Django's natural keys for User: (username,). For Group: (name,).
+
+So if we export with --natural-foreign --natural-primary, FKs to User and Group will use usernames/names instead of IDs.
+
+But earlier we saw Respuesta had user_id=null which broke the load. That's because some Respuesta records in local have user=null. If we filter those out (or they don't exist), the export would work.
+
+Let me plan the guide:
+
+Phase 1: Identify all models
+List all models in core app and classify:
+
+Content (no user FK): Texto, EjercicioLectura, TecnicaLectura, TecnicaSintactica, TecnicaGramatical, Curso, Modulo, Leccion, EvaluacionRedaccion, EjercicioLinguistico, Flashcard, ContenidoJSON
+
+User-dependent: Respuesta, RespuestaLeccion, ProgresoTexto, ProgresoTecnica, ProgresoCategoria, Certificacion, Notificacion, Logro, Review
+
+Phase 2: Export content models (already done for some)
+
+Phase 3: Export user-dependent models with natural keys
+
+Phase 4: Load in Render in the right order
+
+But this is a lot. Let me structure the guide differently - more practical:
+
+The user's request: "cargar todos los cursos, lecciones y evaluaciones y los mil y tantos ejercicios de lengua castellanos en base de datos"
+
+So the priority is:
+
+Cursos, Módulos, Lecciones (course structure)
+
+Evaluaciones
+
+Ejercicios Lingüísticos (the "thousands")
+
+These are all content models (not user-dependent). They should be exportable as a single fixture.
+
+Then separately:
+
+User data (progreso, certs, etc.) - already started
+
+Let me write a clean guide:
+
+Guide structure:
+
+
+
+
+
+
+
+
+
+PARTE 0: Diagnóstico
+
+What's loaded vs what's missing
+
+PARTE 1: Exportar todo el contenido de local (una sola vez)
+
+Use dumpdata with all content models
+
+Verify
+
+PARTE 2: Crear script clear_all_content.py
+
+Clears all content models in the right order
+
+PARTE 3: Cargar en Render
+
+Start Command temporal
+
+PARTE 4: Verificar
+
+Check each content type
+
+PARTE 5: Cargar datos de usuario (opcional)
+
+Let me write this in a clear, step-by-step way. The user asked for "100 pasos" so they want detailed steps.
+
+Actually, given the complexity and the fact that we've already done parts of this, let me focus on what's actually missing:
+
+From the previous conversation:
+
+✅ Catálogo (Texto, EjercicioLectura, TecnicaLectura, TecnicaSintactica, TecnicaGramatical) - 2778 objects loaded
+
+⚠️ Usuarios - partial
+
+⚠️ Certs - partial
+
+❌ Progreso MCER - pending
+
+❌ Notificaciones - pending
+
+Missing:
+
+❌ Cursos, Módulos, Lecciones
+
+❌ Evaluaciones
+
+❌ Ejercicios Lingüísticos (the "thousands")
+
+❌ Flashcards
+
+❌ Contenidos JSON
+
+❌ Respuestas
+
+❌ Logros
+
+❌ Reviews
+
+Let me focus the guide on loading all the CONTENT models (not user-dependent) first, then user-dependent.
+
+Actually the cleanest approach:
+
+Export ALL content models from local (not user-dependent) as one fixture
+
+Clear ALL content models in Render
+
+Load the fixture
+
+Content models to export:
+
+core.Curso
+
+core.Modulo
+
+core.Leccion
+
+core.EvaluacionRedaccion
+
+core.EjercicioLinguistico
+
+core.Flashcard
+
+core.ContenidoJSON
+
+(and re-export Texto, EjercicioLectura, TecnicaLectura, etc. to be safe)
+
+Actually, if we already have the catalog loaded, we don't need to re-load it. But for a clean full load, including everything is safer.
+
+Let me write the guide. I'll structure it as:
+
+Diagnóstico rápido (qué hay y qué falta)
+
+Exportar todo el contenido de local
+
+Crear clear_all_content.py
+
+Cargar en Render
+
+Verificar
+
+Plus user-dependent models as a separate section.
+
+Let me be practical. The user wants to load:
+
+Cursos, lecciones, evaluaciones
+
+Miles de ejercicios de lengua
+
+These are all content (not user-dependent). So one fixture can contain all of them.
+
+Let me write the guide now. I'll aim for clear steps but not artificially inflate to 100 if 50 is enough. But the user asked for "100 pasos o guía" so I can do detailed steps.
+
+Actually re-reading: "procura darme todo en 100 pasos o guía" - they want it all in 100 steps OR a guide. So a well-structured guide is fine, doesn't have to be exactly 100 steps.
+
+Let me write a comprehensive guide that covers everything.
+
+Key models in core (from the admin panel screenshot):
+
+Certificacion obtenidas
+
+Contenidos JSON
+
+Ejercicios Lingüísticos
+
+Ejercicios de lectura
+
+Evaluaciones de redaccion
+
+Flashcards
+
+Progreso categorias
+
+Progresos de tecnicas lectoras
+
+Progresos de textos
+
+Respuestas
+
+Respuestas de lectura
+
+Reviews
+
+Tecnicas de lectura
+
+Textos de lectura
+
+Técnicas Lingüísticas
+
+Plus likely:
+
+Curso, Modulo, Leccion (mentioned in the code)
+
+Logro, Notificacion (seen in logs)
+
+TecnicaSintactica, TecnicaGramatical
+
+OK let me write this properly.
+
+The key insight: use dumpdata with --natural-foreign --natural-primary to avoid FK issues, and export content models that don't depend on users in one fixture.
+
+For user-dependent models (Respuesta, Logro, etc.), the safest approach is:
+
+Skip them entirely (they're generated dynamically)
+
+Or export only those with valid user_id (filter out null ones)
+
+Given the user wants "igual que local", maybe they want:
+
+All content (courses, lessons, evaluations, exercises)
+
+Users
+
+Demo progress/certs/notifs
+
+But full replica of user-dependent data is fragile. Let me focus on:
+
+Full content load (Cursos, Lecciones, Evaluaciones, EjerciciosLingüísticos, Flashcards, etc.)
+
+Users (seed_test_users - done)
+
+Demo data (certs, notifs, progreso - parcial)
+
+Let me write the guide with sections:
+
+SECCIÓN A — Diagnóstico
+SECCIÓN B — Exportar contenido completo de local
+SECCIÓN C — Cargar contenido en Render
+SECCIÓN D — Cargar usuarios y demo
+SECCIÓN E — Verificación final
+
+Each section with numbered steps.
+
+Let me estimate the number of steps:
+
+Diagnóstico: 10
+
+Exportar: 15
+
+Clear script: 10
+
+Load: 15
+
+Verify: 15
+
+Users/demo: 20
+
+Final: 15
+
+Total ~100 steps. Good.
+
+Let me write this now, being practical and clear.
+
+Actually, I realize I should be more strategic. The user is asking in a slightly frustrated tone ("cargar todos los..."), probably because they keep finding things missing. The best answer is:
+
+One comprehensive command to export everything from local
+
+One comprehensive script to clear everything in Render
+
+One Start Command to load everything
+
+Let me structure it that way, with a single comprehensive fixture per category.
+
+Let me write it now.
+
+The key challenge: some models may have user_id=null (like Respuesta did). Solution: filter those out or use natural keys.
+
+For the export:
+
+bash
+python manage.py dumpdata core.Curso core.Modulo core.Leccion core.EvaluacionRedaccion core.EjercicioLinguistico core.Flashcard core.ContenidoJSON --natural-foreign --natural-primary --indent 2 --output fixtures/content_full.json
+This should work for content models that don't depend on users.
+
+Then for user-dependent:
+
+Filter out null user_id before export
+
+Or skip entirely
+
+For the clear script, delete in dependency order (Leccion before Modulo before Curso, etc.)
+
+Let me write the full guide now.
+
+Actually, another important consideration: the models may have circular or complex dependencies. For example, Curso might have FKs to TecnicaLectura, Modulo to Curso, Leccion to Modulo, EvaluacionRedaccion to Curso, EjercicioLinguistico to Leccion and TecnicaGramatical/TecnicaSintactica, etc.
+
+So the export order matters for FK resolution. But dumpdata handles this automatically - it exports in the right order.
+
+For loading, loaddata also handles FK resolution if the fixture is well-formed (which it is, since dumpdata produced it).
+
+So the plan is:
+
+dumpdata with all content models
+
+clear_core (already exists) or clear_content (more targeted)
+
+loaddata
+
+The clear needs to be in reverse dependency order:
+
+EjercicioLinguistico (depends on Leccion, TecnicaGramatical, TecnicaSintactica)
+
+Leccion (depends on Modulo)
+
+Modulo (depends on Curso)
+
+EvaluacionRedaccion (depends on Curso)
+
+Flashcard (depends on Tecnica?)
+
+Curso
+
+ContenidoJSON
+
+(and keep existing clear_core for Texto, EjercicioLectura, etc.)
+
+Actually, the existing clear_core.py iterates over all core models and deletes them. That should work for everything, just in Django's default order.
+
+Wait, the existing clear_core.py was:
+
+python
+for model in apps.get_app_config("core").get_models():
+count = model.objects.count()
+if count:
+model.objects.all().delete()
+This iterates in Django's app registry order, which may or may not respect FK dependencies. But Django's .delete() on a queryset handles cascade deletes automatically, so it should work.
+
+The issue is that if a model has a PROTECTED FK, it might fail. But we haven't seen that.
+
+So the simplest solution: use the existing clear_core.py and load the new fixture.
+
+Plan:
+
+Export ALL core content models (not just catalog) from local
+
+The existing clear_core.py clears everything
+
+loaddata loads the fixture
+
+Verify
+
+But this doesn't include user-dependent models with their data. For those, we'd need:
+
+Either filter out null user_ids
+
+Or use natural keys
+
+Let me structure the guide:
+
+FASE 1: Exportar contenido completo de local
+
+Export all core content models (not user-dependent)
+
+Files: fixtures/content_full.json (~50-100 MB?)
+
+FASE 2: Crear script clear_all.py (mejorado)
+
+Handles all core models including new ones
+
+FASE 3: Cargar en Render (Start Command temporal)
+
+FASE 4: Exportar y cargar datos de usuario (opcional)
+
+Filter Respuesta, Logro, etc. to only include test users
+
+Or skip and let them regenerate
+
+FASE 5: Verificación
+
+Let me count the size concern: the current core_catalog.json is ~5-10 MB with 2778 objects. Adding Cursos, Lecciones, EjerciciosLingüísticos, etc. could be 50-200 MB. That's a concern for GitHub (100 MB limit per file).
+
+If the fixture is >100 MB, we need to split it:
+
+content_catalog.json (Textos + EjerciciosLectura + Tecnicas)
+
+content_courses.json (Cursos + Modulos + Lecciones)
+
+content_evaluations.json (Evaluaciones)
+
+content_linguistic.json (EjerciciosLingüísticos)
+
+content_misc.json (Flashcards + ContenidoJSON)
+
+Or use Git LFS.
+
+Let me mention this in the guide.
+
+Also, there's a simpler approach: use multiple smaller fixtures per model group. Load them sequentially in the Start Command.
+
+For the Start Command, load order matters:
+
+Content models first (they don't depend on users)
+
+Then user-dependent models
+
+Let me write the comprehensive guide now. Aiming for ~100 detailed steps organized in sections.
+
+I should also mention: the user probably has many EjerciciosLinguisticos (the "thousands" they mention). These are likely in the DB but weren't exported because we only exported Texto, EjercicioLectura, TecnicaLectura, TecnicaSintactica, TecnicaGramatical.
+
+Let me check what "Ejercicios Lingüísticos" might be:
+
+Could be EjercicioGramatical + EjercicioSintactico
+
+Or a unified model
+
+Actually looking at the admin panel from earlier:
+
+"Ejercicios Lingüísticos"
+
+"Ejercicios de lectura"
+
+So "Ejercicios Lingüísticos" is a model (probably EjercicioLinguistico), separate from EjercicioLectura.
+
+And "Técnicas Lingüísticas" - probably TecnicaLinguistica unified, or TecnicaSintactica + TecnicaGramatical.
+
+OK let me just write the guide and mention that the user should check exact model names with a dumpdata query.
+
+Best approach: use a shell command to list all models, then export everything.
+
+python
+from django.apps import apps
+for m in apps.get_app_config("core").get_models():
+print(f"core.{m.__name__}")
+This lists all models. Then the user can pick which to export.
+
+Let me structure the guide so the user:
+
+Lists all models (10 steps)
+
+Decides what to export (5 steps)
+
+Exports (20 steps)
+
+Loads (20 steps)
+
+Verifies (15 steps)
+
+Optional user-dependent (30 steps)
+
+Total ~100. Good.
+
+Let me write it now.
+
+One important point: the models might have huge FKs to each other. dumpdata with --natural-foreign will use natural keys where defined, otherwise PKs. If PKs are used and they don't match between local and Render (they will match if we load fresh since loaddata preserves PKs from fixture), it should work.
+
+Wait: if we clear_core (delete all), then loaddata with PKs from local, the PKs will be inserted as-is. So if local has PK 1 for Texto "El perro perdido", Render will also have PK 1. That's fine as long as there are no conflicts (but we cleared everything, so no conflicts).
+
+The issue with Respuesta was user_id=null - not because IDs didn't match, but because the column is NOT NULL and the value was null. So filtering out null user_ids during export should fix it.
+
+So the plan:
+
+Export content models (no user FK) → no issues
+
+Export user-dependent models filtered to exclude null user FKs
+
+In Render, load content first, then users, then user-dependent models
+
+For step 2, we need to filter. Options:
+
+dumpdata core.Respuesta --exclude=null_user - not supported
+
+Use a custom script to dump only valid records
+
+Skip Respuesta entirely (regenerated dynamically)
+
+The simplest: skip models that have user_id=null records, or export them excluding problematic records via a custom script.
+
+OK let me write the guide. I'll focus on practical steps.
+
+Let me finalize the structure:
+
+text
+GUÍA: Cargar todos los recursos en Render
+==========================================
+
+FASE 0: Diagnóstico (qué hay, qué falta)
+1-10
+
+FASE 1: Exportar contenido completo de local
+11-30
+
+FASE 2: Crear clear_core.py definitivo
+31-40
+
+FASE 3: Cargar contenido en Render
+41-55
+
+FASE 4: Cargar usuarios
+56-65
+
+FASE 5: Cargar datos de demo (user-dependent)
+66-85
+
+FASE 6: Verificación final
+86-100
+Let me write it now. I'll be practical and detailed.
+
+Guía completa: cargar TODOS los recursos en Render (~100 pasos)
+Aviso importante: antes de empezar, ten claro qué modelos existen en tu core. Ejecuta primero el Paso 1 para listarlos, porque los nombres pueden variar (ej. EjercicioLinguistico vs EjercicioGramatical+EjercicioSintactico).
+
+
+
+
+FASE 0 — Diagnóstico (pasos 1–10)
+
+Abre PowerShell en E:\02_proyectos\django-rhetorica.
+
+2. Lista todos los modelos de core:
+
+powershell
+E:\PythonPortable_Django5\python.exe manage.py shell -c "from django.apps import apps; [print(f'core.{m.__name__}') for m in apps.get_app_config('core').get_models()]"
+
+
+3. Copia la lista en un notepad. Necesitarás saber:
+
+Modelos de contenido (sin user FK): Texto, EjercicioLectura, TecnicaLectura, TecnicaSintactica, TecnicaGramatical, Curso, Modulo, Leccion, EvaluacionRedaccion, EjercicioLinguistico, Flashcard, ContenidoJSON, etc.
+
+Modelos user-dependent: Respuesta, Logro, Certificacion, Notificacion, ProgresoTexto, ProgresoTecnica, ProgresoCategoria, Review, etc.
+
+Copia la lista en un notepad. Necesitarás saber:
+PS E:\02_proyectos\django-rhetorica> E:\PythonPortable_Django5\python.exe manage.py shell -c "from django.apps import ap
+ps; [print(f'core.{m.__name__}') for m in apps.get_app_config('core').get_models()]"
+44 objects imported automatically (use -v 2 for details).
+
+core.Respuesta
+core.ProgresoCategoria
+core.Evaluacion
+core.ResultadoEvaluacion
+core.Logro
+core.LogroObtenido
+core.Certificacion
+core.CertificacionObtenida
+core.EjercicioLinguistico
+core.TecnicaLinguistica
+core.ContenidoJSON
+core.Recurso
+core.Curso
+core.Modulo
+core.Leccion
+core.ProgresoUsuario
+core.EvaluacionCurso
+core.PreguntaEvaluacion
+core.ResultadoEvaluacionCurso
+core.PreguntaGenerada
+core.RespuestaPregunta
+core.HistorialErrorSintactico
+core.EvaluacionRedaccion
+core.Flashcard
+core.Review
+core.Notificacion
+core.TecnicaSintactica
+core.EjercicioTecnica
+core.ProgresoTecnica
+core.TecnicaGramatical
+core.EjercicioGramatical
+core.ProgresoGramatical
+core.TecnicaLectura
+core.Texto
+core.EjercicioLectura
+core.RespuestaLectura
+core.ProgresoTecnicaLectura
+core.ProgresoTexto
+
+
+
+4. Cuenta los objetos de cada modelo:
+
+powershell
+
+E:\PythonPortable_Django5\python.exe manage.py shell -c "from django.apps import apps; [print(f'{m.__name__}: {m.objects.count()}') for m in apps.get_app_config('core').get_models()]"
+
+PS E:\02_proyectos\django-rhetorica> E:\PythonPortable_Django5\python.exe manage.py shell -c "from django.apps import ap
+ps; [print(f'{m.__name__}: {m.objects.count()}') for m in apps.get_app_config('core').get_models()]"
+44 objects imported automatically (use -v 2 for details).
+
+Respuesta: 7580
+ProgresoCategoria: 2520
+Evaluacion: 0
+ResultadoEvaluacion: 0
+Logro: 26
+LogroObtenido: 566
+Certificacion: 6
+CertificacionObtenida: 182
+EjercicioLinguistico: 1628
+TecnicaLinguistica: 10
+ContenidoJSON: 19
+Recurso: 564
+Curso: 27
+Modulo: 93
+Leccion: 324
+ProgresoUsuario: 690
+EvaluacionCurso: 63
+PreguntaEvaluacion: 285
+ResultadoEvaluacionCurso: 1
+PreguntaGenerada: 0
+RespuestaPregunta: 0
+HistorialErrorSintactico: 131
+EvaluacionRedaccion: 0
+Flashcard: 192
+Review: 194
+Notificacion: 3594
+TecnicaSintactica: 100
+EjercicioTecnica: 100
+ProgresoTecnica: 3701
+TecnicaGramatical: 810
+EjercicioGramatical: 810
+ProgresoGramatical: 38944
+TecnicaLectura: 600
+Texto: 64
+EjercicioLectura: 1204
+RespuestaLectura: 0
+ProgresoTecnicaLectura: 115
+ProgresoTexto: 196
+PS E:\02_proyectos\django-rhetorica>
+
+
+5. Apunta cuántos hay de cada uno. Eso será el "estado objetivo" que debe aparecer en Render.
+
+6. Verifica qué hay ahora en Render. Entra en https://django
+
+
+
+Tu inventario local muestra 1,628 registros de EjercicioLinguistico, 810 de EjercicioGramatical, 100 de EjercicioTecnica y 1,204 de EjercicioLectura (más de 3,700 ejercicios en total), junto con 27 Curso, 93 Modulo, 324 Leccion, 63 EvaluacionCurso, 285 PreguntaEvaluacion, 564 Recurso, 192 Flashcard y 19 ContenidoJSON. Para cargarlos en Render en bloques ordenados, exporta por grupos de modelos con --natural-foreign, asegúrate de que los usuarios/claves naturales existan y carga primero el contenido base antes que los datos ligados a usuarios.
+
+Inventario local y orden por bloques
+
+Bloque	Modelos principales en tu base local	Conteo local	Regla de carga
+Catálogo y lectura	Texto (64), EjercicioLectura (1204), TecnicaLectura (600)	1,868	Base sin dependencia de usuario
+Cursos y lecciones	Curso (27), Modulo (93), Leccion (324), Recurso (564)	1,008	Requiere que exista el usuario referenciado (p. ej. admin01)
+Evaluaciones	EvaluacionCurso (63), PreguntaEvaluacion (285)	348	Cargar después de Curso / Modulo / Leccion
+Ejercicios de lengua	EjercicioLinguistico (1628), EjercicioGramatical (810), EjercicioTecnica (100), TecnicaSintactica (100), TecnicaGramatical (810), TecnicaLinguistica (10)	3,458	Cargar técnicas antes que ejercicios; evitar duplicar si ya cargaste catálogo
+Material extra	Flashcard (192), ContenidoJSON (19)	211	Cargar tras entidades base del currículo
+Datos de usuario	Respuesta (7580), Notificacion (3594), ProgresoGramatical (38944), ProgresoTecnica (3701), ProgresoCategoria (2520), LogroObtenido (566), CertificacionObtenida (182), ProgresoUsuario (690)	58,721	Cargar al final tras usuarios y contenido; revisar nulos o duplicados
+Plan paso a paso por bloques (en E:\02_proyectos\django-rhetorica)
+1
+Generar fixtures de estructura curricular y evaluaciones
+Exportar cursos, lecciones y evaluaciones
+Exporta desde tu entorno local usando --natural-foreign para que las referencias a User usen natural keys y no choquen por ID:
+
+PowerShell
+E:\PythonPortable_Django5\python.exe manage.py dumpdata core.Curso core.Modulo core.Leccion core.Recurso --natural-foreign --indent 2 --output fixtures/bloque_cursos_lecciones.json
+E:\PythonPortable_Django5\python.exe manage.py dumpdata core.EvaluacionCurso core.PreguntaEvaluacion --natural-foreign --indent 2 --output fixtures/bloque_evaluaciones.json
+Verificación: confirma con dir fixtures\bloque_*.json que ambos archivos existen y no están vacíos.
+
+2
+Generar fixture de ejercicios de lengua castellana
+Exportar ejercicios lingüísticos, gramaticales y técnicas
+Agrupa los modelos de ejercicios y técnicas lingüísticas que necesites cargar (revisa si TecnicaSintactica, TecnicaGramatical o EjercicioTecnica ya están en tu catálogo previo para no duplicar):
+
+PowerShell
+E:\PythonPortable_Django5\python.exe manage.py dumpdata core.Curso core.Modulo core.Leccion core.Recurso --natural-foreign --indent 2 --output fixtures/bloque_cursos_lecciones.json
+E:\PythonPortable_Django5\python.exe manage.py dumpdata core.EvaluacionCurso core.PreguntaEvaluacion --natural-foreign --indent 2 --output fixtures/bloque_evaluaciones.json
+Verificación: confirma con dir fixtures\bloque_*.json que ambos archivos existen y no están vacíos.
+
+3
+Garantizar admin01 y usuarios de prueba antes de cargar cursos
+Asegurar usuarios antes de loaddata
+Como vimos en los logs de Render (core.curso:pk=13 buscando ['admin01']), asegúrate de que seed_test_users (o un comando/script previo) cree admin01 y los usuarios base antes de ejecutar loaddata sobre bloque_cursos_lecciones.json.
+Verificación: seed_test_users se ejecuta sin errores y admin01 existe en auth_user.
+
+4
+Confirmar fixtures, ejecutar loaddata y revertir Start Command
+Subir a main y cargar en Render
+Sube los nuevos fixtures a main (git add ., git commit -m "...", git push origin main), usa un Start Command temporal en Render que corra migrate, usuarios, loaddata de cada bloque y gunicorn, y al verificar que el servicio está Live, vuelve al Start Command mínimo (python manage.py migrate --noinput && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT).
+Verificación: los logs muestran los objetos instalados de cada fixture sin DeserializationError ni IntegrityError, y el servicio queda Live.
+
+Precauciones con los miles de registros de usuario
+Volumen y nulos: Modelos como ProgresoGramatical (38,944), Respuesta (7,580) y Notificacion (3,594) son grandes y pueden fallar si tienen claves foráneas nulas o duplicados al reintentar; cárgalos al final y valida primero con python -m pytest -q --tb=line --no-header -p no:cacheprovider.
+
+¿Cómo divido bloque_ejercicios_lengua.json en dos archivos si queda muy pesado para GitHub?
+La forma más limpia de dividir bloque_ejercicios_lengua.json es separar las técnicas y el material base en un archivo y los ejercicios en otro, manteniendo siempre el orden de dependencias para que loaddata no falle por claves foráneas. Así evitas archivos pesados en GitHub y puedes cargarlos en secuencia.
+
+División recomendada en dos fixtures
+Parte 1 (fixtures/bloque_tecnicas_lengua.json): técnicas y apoyos (TecnicaLinguistica, TecnicaSintactica, TecnicaGramatical, Flashcard, ContenidoJSON). Debe cargarse primero porque los ejercicios suelen referenciar técnicas.
+
+Parte 2 (fixtures/bloque_ejercicios_lengua.json): ejercicios (EjercicioLinguistico, EjercicioGramatical, EjercicioTecnica). Debe cargarse después de la parte 1.
+
+Comandos en PowerShell (E:\02_proyectos\django-rhetorica)
+1
+Generar bloque_tecnicas_lengua.json
+Exportar primero técnicas y apoyos
+Ejecuta dumpdata para los modelos base de lengua con --natural-foreign:
+
+PowerShell
+E:\PythonPortable_Django5\python.exe manage.py dumpdata core.TecnicaLinguistica core.TecnicaSintactica core.TecnicaGramatical core.Flashcard core.ContenidoJSON --natural-foreign --indent 2 --output fixtures/bloque_tecnicas_lengua.json
+Verificación: revisa el peso del archivo con (Get-Item fixtures\bloque_tecnicas_lengua.json).Length / 1MB.
+
+2
+Generar bloque_ejercicios_lengua.json
+Exportar después los ejercicios
+Exporta los modelos de ejercicios en un segundo archivo:
+
+PowerShell
+E:\PythonPortable_Django5\python.exe manage.py dumpdata core.EjercicioLinguistico core.EjercicioGramatical core.EjercicioTecnica --natural-foreign --indent 2 --output fixtures/bloque_ejercicios_lengua.json
+Verificación: confirma con (Get-Item fixtures\bloque_ejercicios_lengua.json).Length / 1MB que el tamaño sea cómodo para GitHub y que ambos JSON sean válidos.
+
+3
+Ejecutar loaddata respetando el orden
+Cargar ambos en orden
+En el Start Command temporal de Render (o en pruebas locales), carga primero las técnicas y luego los ejercicios:
+
+Plaintext
+python manage.py loaddata fixtures/bloque_tecnicas_lengua.json && python manage.py loaddata fixtures/bloque_ejercicios_lengua.json
+Verificación: loaddata instala ambos fixtures sin DeserializationError ni IntegrityError.
+
+Si aun así algún archivo supera el límite de GitHub
+Partir por modelo o por rango de pk: Si EjercicioLinguistico (1,628 registros) por sí solo pesa demasiado, puedes exportar EjercicioLinguistico en un fixture aparte o filtrar rangos de pk con un pequeño script en Python que divida la lista JSON en dos mitades válidas.
+
+Limpiar archivos temporales: Si creaste un bloque_ejercicios_lengua.json gigante antes de dividirlo, bórralo o sobrescríbelo antes de hacer git add ., git commit -m "..." y git push origin main.
+
+Muéstrame cómo dividir un archivo JSON de fixture de Django en dos partes válidas con Python.
+Un fixture JSON de Django es una lista de objetos ([{"model": "...", "pk": ..., "fields": {...}}, ...]). Para dividirlo en dos partes válidas sin romper relaciones entre modelos, conviene partirlo por modelo o por índice solo cuando todos los objetos del archivo sean del mismo modelo o no dependan entre sí; si divides un mismo modelo a la mitad, ambos archivos conservan su pk y sus campos intactos.
+
+Script en Python para dividir un fixture en dos mitades
+Guarda este script (por ejemplo en scripts/split_fixture.py) y ejecútalo en E:\02_proyectos\django-rhetorica:
+
+Python
+import json
+import sys
+from pathlib import Path
+
+
+def split_fixture(input_path: Path, part1_path: Path, part2_path: Path) -> None:
+    data = json.loads(input_path.read_text(encoding="utf-8"))
+    if not isinstance(data, list):
+        raise ValueError("El fixture de Django debe contener una lista JSON en la raíz.")
+
+    mid = len(data) // 2
+    part1_path.write_text(
+        json.dumps(data[:mid], ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+    part2_path.write_text(
+        json.dumps(data[mid:], ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+    print(f"Total: {len(data)} -> parte 1: {mid} registros, parte 2: {len(data) - mid} registros")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 4:
+        print("Uso: python scripts/split_fixture.py <entrada.json> <parte1.json> <parte2.json>")
+        sys.exit(1)
+
+    split_fixture(Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3]))
+Cómo usarlo y verificarlo
+1
+Ejecutar el script sobre un fixture de un solo modelo
+En E:\02_proyectos\django-rhetorica
+Aplícalo primero a un archivo que contenga un solo modelo (por ejemplo, EjercicioLinguistico), para que no quede un padre en la parte 2 y su hijo en la parte 1:
+
+PowerShell
+E:\PythonPortable_Django5\python.exe scripts\split_fixture.py fixtures\bloque_ejercicios_lengua.json fixtures\ejercicios_part1.json fixtures\ejercicios_part2.json
+Verificación: revisa la salida por consola y comprueba que len(parte1) + len(parte2) sea igual al total original.
+
+2
+Comprobar que ambos JSON abran y pesen menos que el límite de GitHub
+Validar sintaxis y tamaños
+Verifica que ambos archivos sean JSON válidos y compara su tamaño en MB:
+
+PowerShell
+E:\PythonPortable_Django5\python.exe -c "import json; [json.load(open(p, encoding='utf-8')) for p in ('fixtures/ejercicios_part1.json', 'fixtures/ejercicios_part2.json')]; print('JSON OK')"
+(Get-Item fixtures\ejercicios_part1.json).Length / 1MB
+(Get-Item fixtures\ejercicios_part2.json).Length / 1MB
+Verificación: imprime JSON OK y muestra el tamaño en megabytes de cada archivo.
+
+3
+Probar loaddata con las dos partes
+Cargar ambos en secuencia
+Carga primero ejercicios_part1.json y luego ejercicios_part2.json (en pruebas locales o en el Start Command temporal de Render):
+
+PowerShell
+E:\PythonPortable_Django5\python.exe manage.py loaddata fixtures\ejercicios_part1.json fixtures\ejercicios_part2.json
+Verificación: loaddata instala los objetos de ambas partes sin errores de deserialización ni claves foráneas.
+
+Precauciones al partir fixtures
+No partas a ciegas un archivo con varios modelos relacionados: Si parte1.json contiene hijos y parte2.json contiene sus padres, loaddata fallará al cargar parte1.json si no existen aún los padres; en esos casos, separa por modelo y respeta el orden de carga.
+
+Pruebas locales antes de subir: Corre python -m pytest -q --tb=line --no-header -p no:cacheprovider y luego sube los archivos necesarios a main con git add ., git commit -m "..." y git push origin main.
+
+Muéstrame cómo exportar solo EjercicioLinguistico y dividirlo en dos partes válidas.
+Para exportar solo EjercicioLinguistico y dividirlo en dos archivos JSON válidos (ejercicio_linguistico_1.json y ejercicio_linguistico_2.json), exporta primero el modelo completo con dumpdata usando --natural-foreign y luego divídelo por índice en dos mitades que conserven su pk y sus fields intactos. Como todos los elementos pertenecen al mismo modelo, partir la lista por la mitad no rompe referencias internas entre registros.
+
+Pasos en PowerShell (E:\02_proyectos\django-rhetorica)
+Exportar solo core.EjercicioLinguistico:
+
+PowerShell
+E:\PythonPortable_Django5\python.exe manage.py dumpdata core.EjercicioLinguistico --natural-foreign --indent 2 --output fixtures\ejercicio_linguistico_full.json
+Verificación: confirma con Test-Path fixtures\ejercicio_linguistico_full.json que el archivo exista y tenga tamaño mayor que cero.
+
+Dividir en dos mitades válidas con Python:
+Usa el script scripts\split_fixture.py (o un comando en línea) para generar las dos partes:
+
+PowerShell
+E:\PythonPortable_Django5\python.exe scripts\split_fixture.py fixtures\ejercicio_linguistico_full.json fixtures\ejercicio_linguistico_1.json fixtures\ejercicio_linguistico_2.json
+Verificación: revisa la salida en consola y comprueba que la suma de registros de ambas partes coincida con el total de EjercicioLinguistico (1,628 en tu inventario local).
+
+Eliminar el archivo intermedio y validar los JSON:
+Borra fixtures\ejercicio_linguistico_full.json si no lo vas a subir a GitHub y verifica que ambos archivos sean JSON válidos:
+
+PowerShell
+Remove-Item fixtures\ejercicio_linguistico_full.json -ErrorAction SilentlyContinue
+E:\PythonPortable_Django5\python.exe -c "import json; a=json.load(open('fixtures/ejercicio_linguistico_1.json', encoding='utf-8')); b=json.load(open('fixtures/ejercicio_linguistico_2.json', encoding='utf-8')); print(len(a), len(b), len(a)+len(b))"
+Verificación: el comando imprime los conteos de cada parte y su suma total sin errores de decodificación.
+
+Cargar en orden tras las técnicas y pruebas:
+Asegúrate de que las técnicas referenciadas ya existan en la base de datos antes de cargar los ejercicios, valida con python -m pytest -q --tb=line --no-header -p no:cacheprovider, sube los archivos a main (git add ., git commit -m "...", git push origin main) y ejecuta loaddata en el Start Command temporal de Render:
+
+Plaintext
+python manage.py loaddata fixtures/ejercicio_linguistico_1.json fixtures/ejercicio_linguistico_2.json
+Verificación: loaddata instala los objetos de ambas partes sin DeserializationError ni IntegrityError.
+
+Muéstrame cómo armar el Start Command temporal de Render para cargar usuarios, cursos, evaluaciones y los ejercicios lingüísticos en orden.
+Para cargar usuarios, cursos, evaluaciones y ejercicios lingüísticos en Render sin romper claves foráneas, el Start Command temporal debe ejecutarse en este orden exacto: migraciones → usuarios → limpieza de contenido → carga de fixtures (técnicas/cursos → evaluaciones → ejercicios lingüísticos) → gunicorn.
+
+Estructura del Start Command temporal
+Adapta las rutas de tus archivos en fixtures/ si usaste otros nombres:
+
+Plaintext
+python manage.py migrate --noinput && python manage.py seed_test_users && python scripts/clear_content.py && python manage.py loaddata fixtures/bloque_cursos_lecciones.json fixtures/bloque_evaluaciones.json fixtures/ejercicio_linguistico_1.json fixtures/ejercicio_linguistico_2.json && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT
+Por qué este orden y qué cuidar
+Usuarios antes que cursos: seed_test_users (asegurando que incluya admin01) debe correr antes que loaddata sobre cursos, para evitar el error User matching query does not exist.: (core.curso:pk=13) field_value was '['admin01']'.
+
+Evita || true silenciosos mientras depuras: Si un comando previo falla o no crea un usuario clave, || true oculta el error y hace que loaddata falle más adelante con código de salida 1.
+
+Limpieza antes de loaddata: scripts/clear_content.py debe borrar únicamente modelos de contenido (nunca Logro ni Certificacion de usuarios) y en orden de dependencias para evitar conflictos de clave única o foránea.
+
+Pasos para aplicarlo y revertirlo
+1
+Confirmar archivos y correr pruebas locales
+En E:\02_proyectos\django-rhetorica
+Verifica que los fixtures y scripts/clear_content.py estén confirmados en main, y corre las pruebas con python -m pytest -q --tb=line --no-header -p no:cacheprovider.
+Verificación: pytest pasa sin errores y git status no tiene archivos faltantes de tu bloque.
+
+2
+Pegar el Start Command temporal y observar los logs
+En Render → Settings → Deploy
+Guarda el comando temporal en Render, espera el redeploy y revisa los logs hasta confirmar que loaddata instale todos los fixtures y gunicorn arranque en 0.0.0.0:$PORT.
+Verificación: los logs muestran los objetos cargados de cada fixture y el servicio queda Live.
+
+3
+Volver al Start Command mínimo
+Tras confirmar que está Live
+Una vez cargados los datos, reemplaza el Start Command por el comando mínimo para no repetir borrados ni cargas pesadas en cada reinicio del plan Free:
+
+Plaintext
+python manage.py migrate --noinput && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT
+Verificación: el servicio hace redeploy y sigue respondiendo Live sin ejecutar clear_content.py ni loaddata en cada arranque.
+
+Revisa o adapta este Start Command con los nombres exactos de mis archivos JSON en fixtures/.
+En tu git status inicial en E:\02_proyectos\django-rhetorica aparecían estos archivos bajo fixtures/: content_catalog.json, content_evaluations.json, content_flashcards.json, content_json.json, content_linguistic_1.json, content_recurso_1.json, user_certificaciones.json, user_notificaciones.json y user_progreso.json (mientras que los logs de Render mencionaban content_linguistic.json, content_courses.json y content_misc.json, y el bloque de ejercicios lingüísticos se planteó como ejercicio_linguistico_1.json y ejercicio_linguistico_2.json).
+
+Start Command adaptado a los archivos de tu fixtures/
+Ordena la carga para que primero existan los usuarios (incluido admin01), luego el catálogo y contenido base, después evaluaciones y ejercicios lingüísticos, y al final los datos de usuario:
+
+Plaintext
+python manage.py migrate --noinput && python manage.py seed_test_users && python scripts/clear_content.py && python manage.py loaddata fixtures/content_catalog.json fixtures/content_recurso_1.json fixtures/content_flashcards.json fixtures/content_json.json fixtures/content_evaluations.json fixtures/content_linguistic_1.json fixtures/user_certificaciones.json fixtures/user_notificaciones.json fixtures/user_progreso.json && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT
+Ajustes según lo que realmente exista en fixtures/
+Si añadiste ejercicio_linguistico_1.json y ejercicio_linguistico_2.json: Inclúyelos justo después de content_linguistic_1.json y antes de los fixtures de user_*.json.
+
+Si tus archivos se llaman distinto en fixtures/: Lista los archivos reales en PowerShell con dir fixtures\*.json y deja en loaddata solo los nombres exactos que estén confirmados en la rama main de GitHub (si loaddata recibe un archivo que no está en el repositorio en Render, fallará indicando que no encuentra el fixture).
+
+Si cargas solo contenido sin datos de usuario: Quita fixtures/user_certificaciones.json fixtures/user_notificaciones.json fixtures/user_progreso.json de la lista hasta que los usuarios y el contenido base estén confirmados como Live.
+
+Verificación antes y después de guardar en Render
+1
+Confirmar archivos en main y correr pytest
+En E:\02_proyectos\django-rhetorica
+Verifica los archivos con dir fixtures\*.json, asegúrate de que estén en main (git status, git add ., git commit -m "...", git push origin main) y ejecuta python -m pytest -q --tb=line --no-header -p no:cacheprovider.
+Verificación: pytest pasa sin errores y todos los JSON listados en el Start Command existen en el repositorio.
+
+2
+Aplicar el Start Command y revisar los logs
+En Render → Settings → Deploy
+Guarda el comando en Render, espera el redeploy y revisa los logs hasta confirmar que loaddata instale cada fixture y que gunicorn arranque en 0.0.0.0:$PORT.
+Verificación: el servicio queda en estado Live sin DeserializationError ni CommandError.
+
+3
+Volver al Start Command mínimo
+Al terminar la carga
+Cambia el Start Command a python manage.py migrate --noinput && gunicorn django_retorica.wsgi:application --bind 0.0.0.0:$PORT y guarda para no repetir cargas ni borrados en futuros reinicios.
+Verificación: el redeploy finaliza con el servicio Live.
+
+Te indico los nombres exactos que tengo en fixtures/ para dejar el Start Command listo.
+Aún no has pegado los nombres exactos de los archivos que tienes en fixtures/. Pégalos aquí (por ejemplo, la salida de dir fixtures\*.json en PowerShell) y armo el Start Command exacto con el orden correcto.
+
+Qué pegar para dejarlo listo
+Lista de archivos en fixtures/: Pega los nombres exactos de tus archivos .json (y avisa si añadiste ejercicio_linguistico_1.json y ejercicio_linguistico_2.json o si usas otros nombres).
+
+Alcance deseado: Confirma si quieres incluir los archivos user_*.json en el mismo comando o cargar primero solo usuarios y contenido.
+
+Cómo lo armaremos una vez que los pegues
+Orden de dependencias: Migraciones → creación/aseguramiento de usuarios (incluido admin01) → limpieza segura de contenido → loaddata de los fixtures en orden → gunicorn.
+
+Validación previa: Verifica con python -m pytest -q --tb=line --no-header -p no:cacheprovider

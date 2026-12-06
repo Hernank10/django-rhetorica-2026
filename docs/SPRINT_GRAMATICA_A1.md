@@ -1,0 +1,136 @@
+﻿# Sprint Gramática A1 — Extensión de Curso 25
+
+**Fecha:** 2026-12-06
+**Proyecto:** django-rhetorica-2026
+**Producción:** https://django-rhetorica-2026-1.onrender.com
+**Commit final:** f093bb0
+
+## 1. Resumen
+
+Se extendió **Curso 01 - Principiante (id=25)** con un bloque de 5 módulos de Gramática Castellana A1 para principiantes.
+
+## 2. Lo añadido
+
+| Recurso | Cantidad | Detalle |
+|---|---|---|
+| Módulos | 5 | Orden 4-8 en Curso 25 |
+| Lecciones | 17 | distribuidas 4/3/4/3/3 |
+| Técnicas gramaticales | 17 | nº 901-917, módulo=a1, nivel=basico |
+| Ejercicios gramaticales | 27 | tipo=1, payload con 3 opciones cada uno |
+| Evaluación final | 1 | tipo=final, 100 puntos |
+| Preguntas evaluación | 10 | multiple_choice, 10 pts c/u |
+
+# Sprint Gramática A1 — Extensión de Curso 25
+
+**Fecha:** 2026-12-06
+**Proyecto:** django-rhetorica-2026
+**Producción:** https://django-rhetorica-2026-1.onrender.com
+**Commit final:** f093bb0
+**Estado:** ✅ Completado
+
+---
+
+## 1. Resumen
+
+Se extendió **Curso 01 - Principiante (id=25)** con un bloque de **5 módulos
+de Gramática Castellana A1** para principiantes. El curso pasó de 3 módulos
+(estructura genérica de prueba) a **8 módulos** (3 originales + 5 de contenido
+gramatical real).
+
+**Decisión de diseño:** extender el curso 25 (no crear uno nuevo) porque ya
+estaba publicado y asignado a la ruta `/cursos/curso-01/`. Se respetaron los
+3 módulos existentes y se añadieron los nuevos con `orden=4..8`.
+
+---
+
+## 2. Lo añadido
+
+| Recurso | Cantidad | Detalle |
+|---|---|---|
+| Módulos | 5 | Orden 4-8 en Curso 25 |
+| Lecciones | 17 | distribuidas 4/3/4/3/3 |
+| Técnicas gramaticales | 17 | nº 901-917, módulo=a1, nivel=basico |
+| Ejercicios gramaticales | 27 | tipo=1, payload con 3 opciones cada uno |
+| Evaluación final | 1 | tipo=final, 100 puntos, 30 min, 1 intento |
+| Preguntas de evaluación | 10 | multiple_choice, 10 pts c/u |
+| **Total objetos** | **77** | repartidos entre 6 modelos |
+
+### Distribución por módulo
+
+| Módulo | Orden | Bloque | Lecciones | Ejercicios |
+|---|---|---|---|---|
+| Gramática A1 · El sustantivo y el artículo | 4 | C | 4 | 8 |
+| Gramática A1 · El adjetivo y la concordancia | 5 | D | 3 | 5 |
+| Gramática A1 · El verbo: presente de indicativo | 6 | E | 4 | 7 |
+| Gramática A1 · La oración simple | 7 | B | 3 | 4 |
+| Gramática A1 · Preposiciones y adverbios básicos | 8 | B | 3 | 3 |
+| **Total** | | | **17** | **27** |
+
+### Técnicas gramaticales nuevas (901-917)
+
+| nº | Título | Bloque | Lección asociada |
+|---|---|---|---|
+| 901 | El género del sustantivo | C | El género del sustantivo |
+| 902 | El número del sustantivo | C | El número del sustantivo |
+| 903 | El artículo definido | C | El artículo definido |
+| 904 | El artículo indefinido | C | El artículo indefinido |
+| 905 | El adjetivo calificativo | D | El adjetivo calificativo |
+| 906 | Concordancia de género y número | D | Concordancia de género y número |
+| 907 | Posición del adjetivo | D | Posición del adjetivo |
+| 908 | Los verbos ser, estar y tener | E | Los verbos ser, estar y tener |
+| 909 | Verbos regulares -ar | E | Verbos regulares -ar |
+| 910 | Verbos regulares -er | E | Verbos regulares -er |
+| 911 | Verbos regulares -ir | E | Verbos regulares -ir |
+| 912 | Sujeto y predicado | B | Sujeto y predicado |
+| 913 | Tipos de oración según la modalidad | B | Oración afirmativa/negativa/interrogativa |
+| 914 | El orden de la oración | B | El orden de la oración |
+| 915 | Preposiciones de lugar | B | Preposiciones de lugar |
+| 916 | Adverbios de tiempo | B | Adverbios de tiempo |
+| 917 | Adverbios de cantidad | B | Adverbios de cantidad |
+
+---
+
+## 3. Commits
+
+| Commit | Descripción |
+|---|---|
+| `e0e14cb` | `feat(core): extender Curso 25 con Gramatica Castellana A1 + registrar modelos en admin` |
+| `f093bb0` | `fix(fixtures): curso25 solo nuevos objetos (77 en vez de 2463) para evitar conflictos PK en Render` |
+
+---
+
+## 4. Scripts creados
+
+| Script | Función |
+|---|---|
+| `scripts/_gen_gramatica_a1.py` | Genera los 77 objetos (idempotente, dry-run por defecto, `--apply` para escribir) |
+| `scripts/_dump_solo_nuevos_a1.py` | Exporta SOLO los 77 objetos nuevos a `fixtures/curso25_gramatica_a1.json` |
+| `scripts/_diag_gramatica_a1.py` | Diagnóstico del schema (v1 falló por `nivel_mcer`, v2 corregido) |
+| `scripts/_inspect_curso25_tipo1.py` | Inspección de Curso 25 + payload real de `EjercicioGramatical` tipo=1 |
+
+---
+
+## 5. Fixture
+
+**Archivo:** `fixtures/curso25_gramatica_a1.json`
+**Tamaño:** 49.1 KB
+**Objetos:** 77
+**Encoding:** UTF-8 sin BOM (`5B 0D 0A`)
+**PKs:** todos los nuevos, ninguno choca con fixtures base
+
+**Orden dentro del fixture** (respeta dependencias FK):
+1. `TecnicaGramatical` (17) — sin FK
+2. `EjercicioGramatical` (27) — FK a técnicas
+3. `Modulo` (5) — FK a Curso
+4. `Leccion` (17) — FK a Módulo
+5. `EvaluacionCurso` (1) — FK a Curso
+6. `PreguntaEvaluacion` (10) — FK a Evaluación
+
+---
+
+## 6. Verificación
+
+### 6.1. Local (SQLite)
+
+```powershell
+E:\PythonPortable_Django5\python.exe manage.py shell -c "from django.apps import apps; M=apps.get_model('core','Modulo'); L=apps.get_model('core','Leccion'); T=apps.get_model('core','TecnicaGramatical'); E=apps.get_model('core','EjercicioGramatical'); C=apps.get_model('core','Curso'); Ev=apps.get_model('core','EvaluacionCurso'); P=apps.get_model('core','PreguntaEvaluacion'); c=C.objects.get(id=25); print('Módulos:', M.objects.filter(curso=c).count()); print('Lecciones nuevas:', L.objects.filter(modulo__curso=c, modulo__orden__gte=4).count()); print('Técnicas 901-917:', T.objects.filter(numero__gte=901, numero__lte=917).count()); print('Ejercicios de técnicas 901+:', E.objects.filter(tecnica__numero__gte=901).count()); print('Evaluación final:', Ev.objects.filter(curso=c, tipo='final').count()); print('Preguntas evaluación final:', P.objects.filter(evaluacion__curso=c, evaluacion__tipo='final').count())"
