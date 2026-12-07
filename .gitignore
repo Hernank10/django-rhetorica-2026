@@ -223,3 +223,7 @@ docs/plan_*.csv
 !scripts/_export_c2_textos.py
 !scripts/_fix_c2_legacy.py
 !scripts/_fix_c2_cierre.py
+
+db.sqlite3.backup_*
+backups_*.zip
+fixtures/backup_full_*.json
