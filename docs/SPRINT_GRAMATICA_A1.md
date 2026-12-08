@@ -134,3 +134,28 @@ estaba publicado y asignado a la ruta `/cursos/curso-01/`. Se respetaron los
 
 ```powershell
 E:\PythonPortable_Django5\python.exe manage.py shell -c "from django.apps import apps; M=apps.get_model('core','Modulo'); L=apps.get_model('core','Leccion'); T=apps.get_model('core','TecnicaGramatical'); E=apps.get_model('core','EjercicioGramatical'); C=apps.get_model('core','Curso'); Ev=apps.get_model('core','EvaluacionCurso'); P=apps.get_model('core','PreguntaEvaluacion'); c=C.objects.get(id=25); print('Módulos:', M.objects.filter(curso=c).count()); print('Lecciones nuevas:', L.objects.filter(modulo__curso=c, modulo__orden__gte=4).count()); print('Técnicas 901-917:', T.objects.filter(numero__gte=901, numero__lte=917).count()); print('Ejercicios de técnicas 901+:', E.objects.filter(tecnica__numero__gte=901).count()); print('Evaluación final:', Ev.objects.filter(curso=c, tipo='final').count()); print('Preguntas evaluación final:', P.objects.filter(evaluacion__curso=c, evaluacion__tipo='final').count())"
+
+
+---
+
+## 15. Limpieza de catálogo: archivar genéricos (2026-12-07)
+
+**Problema:** de 27 cursos, 14 eran genéricos ("Curso NN - Nivel") sin
+contenido propio, contaminando `/cursos/`.
+
+**Solución:** `scripts/_archive_generic_courses.py`:
+- Cambia `estado='archivado'` a los IDs 26-39 (14 cursos)
+- Preserva los 12 temáticos (13-24) + el Curso 25 real
+- Reversible: `estado='publicado'` los reactiva
+
+**Resultado:** `/cursos/` pasa de 27 a 13 cursos activos.
+
+| Tipo | Cantidad | IDs |
+|---|---|---|
+| Real completo | 1 | 25 |
+| Temáticos placeholder | 12 | 13-24 |
+| Archivados | 14 | 26-39 |
+
+**Próximo:** Curso 15 Ortografía (2 h), aprovechando la sinergia con los
+módulos 2-3 del Curso 25 (ortografía, acentuación, puntuación).
+
