@@ -199,4 +199,35 @@ Course 15 con "Coma antes de 'pero'").
 - 10 temáticos placeholder: 14, 16-24
 - 14 archivados: 26-39
 
-**Próximo:** Course 14 Sintaxis (2h).
+**Próximo:** Course 14 Redacción (2h)
+
+---
+
+## 18. Course 16 Redacción reescrito (2026-12-08)
+
+**Problema:** mismo patrón que 13, 15, 25:
+- 4 módulos genéricos + 12 lecciones con `tipo='lectura'`
+- Contenido mezclado (enclíticos, leísmo, dequeísmo, paréntesis...)
+- 60 M2M basura
+- 4 evaluaciones con `tipo='modulo'` (inválido)
+
+**Solución:** `scripts/_gen_redaccion_intermedio.py`:
+- Limpia 60 M2M basura
+- Renombra 4 módulos:
+  1. El párrafo
+  2. Tipos de texto
+  3. Coherencia y cohesión
+  4. Estilo y revisión
+- 12 lecciones con contenido de escritura (no gramática)
+- 36 ejercicios A1 (`multiple_choice`) sin solapar con 25/15/13
+- Eval final con 10 preguntas
+- Recalcula: 180h → 4h, 500 pts → 1200 pts
+
+**Verificación:** 36/36/36 vía dry-run, sin SKIPs.
+
+**Estado del catálogo:**
+- 4 cursos reales completos: 13, 15, 16, 25
+- 8 temáticos placeholder: 14, 17-24
+- 14 archivados: 26-39
+
+**Próximo:** Course 14 Sintaxis.
