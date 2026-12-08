@@ -159,3 +159,44 @@ contenido propio, contaminando `/cursos/`.
 **Próximo:** Curso 15 Ortografía (2 h), aprovechando la sinergia con los
 módulos 2-3 del Curso 25 (ortografía, acentuación, puntuación).
 
+
+---
+
+## 17. Course 13 Morfología reescrito (2026-12-08)
+
+**Problema:** mismo patrón que Courses 15 y 25:
+- 4 módulos genéricos ("Fundamentos de Morfología", etc.)
+- 12 lecciones con `tipo='lectura'` (inválido)
+- Contenido HTML mezclado (concordancia, perífrasis, pretérito...)
+- 36 ejercicios + 24 técnicas M2M basura
+- 4 evaluaciones con `tipo='modulo'` (inválido)
+
+**Solución:** `scripts/_gen_morfologia_basico.py`:
+- Limpia 60 M2M basura
+- Renombra 4 módulos:
+  1. La estructura de la palabra
+  2. Clases de palabras
+  3. Formación de palabras
+  4. Pronombres y determinantes
+- Reescribe 12 lecciones con `tipo` válido
+- Crea 36 ejercicios A1 (sin solapar con Course 25)
+- Elimina 4 evaluaciones inválidas
+- Crea evaluación final con 10 preguntas A1
+- Recalcula: 180h → 4h, 500 pts → 1200 pts
+
+**Decisión de contenido:** el módulo 4 de Morfología original era
+"Evaluación de Morfología", que se solapaba con los temas de Course 25
+(sustantivo, adjetivo, verbo). Lo reemplacé por "Pronombres y
+determinantes", que es un hueco real del catálogo A1.
+
+**Verificación:** 36/36/36 vía dry-run, sin SKIPs. `get_or_create` con
+`categoria="lengua_a1"` evita la colisión de títulos (bug aprendido en
+Course 15 con "Coma antes de 'pero'").
+
+**Estado del catálogo:**
+- 1 curso real completo: 25 (Lengua A1)
+- 3 cursos reales: 13 (Morfología), 15 (Ortografía), 25 (Lengua A1)
+- 10 temáticos placeholder: 14, 16-24
+- 14 archivados: 26-39
+
+**Próximo:** Course 14 Sintaxis (2h).
