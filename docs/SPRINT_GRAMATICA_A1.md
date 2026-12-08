@@ -231,3 +231,31 @@ Course 15 con "Coma antes de 'pero'").
 - 14 archivados: 26-39
 
 **Próximo:** Course 14 Sintaxis.
+
+
+---
+
+## 20. Course 23 Oratoria reescrito (2026-12-08)
+
+**Problema:** el contenido original era de **figuras retóricas** (Anáfora, Metáfora, Hipérbole, Ironía...) — eso pertenece a Course 17 Retórica, no a Oratoria. Mismo patrón de bugs: 4 módulos genéricos, 12 lecciones `tipo='lectura'`, 60 M2M basura, 4 evals `tipo='modulo'`.
+
+**Solución:** `scripts/_gen_oratoria_avanzado.py`:
+- Limpia 60 M2M basura
+- Renombra 4 módulos:
+  1. La voz (proyección, entonación, ritmo)
+  2. El cuerpo (postura, contacto visual, lenguaje corporal)
+  3. Estructura del discurso (intro, desarrollo, conclusión)
+  4. Tipos de discurso (informativo, persuasivo, emotivo)
+- 12 lecciones de **performance oral** (no figuras retóricas)
+- 36 ejercicios A1 sin solapar con Course 17 Retórica ni 24 Argumentación
+- Eval final con 10 preguntas
+- Recalcula: 180h → 4h, 500 pts → 1200 pts
+
+**Verificación:** 36/36/36 vía dry-run, sin SKIPs.
+
+**Estado del catálogo:**
+- 6 cursos reales completos: **13, 14, 15, 16, 23, 25**
+- 6 temáticos placeholder: 17-22, 24
+- 14 archivados: 26-39
+
+**Próximo:** Course 17 Retórica.
