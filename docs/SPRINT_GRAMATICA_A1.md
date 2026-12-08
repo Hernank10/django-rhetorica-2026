@@ -259,3 +259,71 @@ Course 15 con "Coma antes de 'pero'").
 - 14 archivados: 26-39
 
 **Próximo:** Course 17 Retórica.
+
+
+
+---
+
+## 21. Course 24 Argumentación reescrito (2026-12-08)
+
+**Problema:** el contenido original era de **figuras retóricas** (Oxímoron,
+Paradoja, Elipsis, Asíndeton, Quiasmo...) — igual que Course 23, el seed
+asignó material de Retórica a otros cursos. Mismo patrón: 4 módulos genéricos,
+12 lecciones `tipo='lectura'`, 60 M2M basura, 4 evals `tipo='modulo'`.
+
+**Solución:** `scripts/_gen_argumentacion_avanzado.py`:
+- Limpia 60 M2M basura
+- Renombra 4 módulos:
+  1. El argumento (premisas, conclusión, validez)
+  2. Tipos de argumentos (lógicos, analogía, autoridad)
+  3. Falacias (ad hominem, falso dilema, apelación a emoción)
+  4. Estructura argumentativa (tesis, contraargumentación, conclusión)
+- 12 lecciones de **lógica argumental** (no figuras retóricas)
+- 36 ejercicios A1 (`categoria='lengua_a1'`)
+- Eval final con 10 preguntas
+- Recalcula: 180h → 4h, 500 pts → 1200 pts
+
+**Nota técnica:** el dry-run mostró `35/36` por un SKIP en
+"Argumentación: conclusión". El diagnóstico confirmó que el ejercicio
+existía con título similar (probablemente NFD vs NFC por codificación
+Unicode), pero el **M2M sí llegó a 36**, así que las 12 lecciones tienen
+sus 3 ejercicios. Verificado visualmente en `/cursos/argumentacion/`.
+
+**Estado del catálogo:**
+- 7 cursos reales completos: **13, 14, 15, 16, 23, 24, 25**
+- 5 temáticos placeholder: 17, 18, 19, 20, 21, 22
+- 14 archivados: 26-39
+
+**Próximo:** Course 17 Retórica (que ahora tiene contenido huérfano de
+Oratoria/Argumentación: Anáfora, Metáfora, Oxímoron...).
+
+
+---
+
+## 22. Courses 22 Ensayo y 20 Literatura reescritos (2026-12-08)
+
+**Course 22 Ensayo** (avanzado): el contenido original era gramatical
+avanzado (concordancia, coma hiperbática, "se" impersonal, voseo...). Reemplazado
+por contenido de escritura ensayística:
+1. El ensayo: qué es (definición, vs otros géneros, tipos)
+2. Estructura del ensayo (intro con tesis, desarrollo, conclusión)
+3. Estilo ensayístico (voz personal, citas, ritmo)
+4. Ensayo y pensamiento (literario, académico, filosófico)
+
+**Course 20 Literatura** (intermedio): tenía contenido de movimientos
+literarios (Realismo mágico, Boom, Postboom) pero sin estructura didáctica.
+Reemplazado por:
+1. Géneros literarios (narrativa, lírica, dramática)
+2. La narrativa (cuento/novela, narrador, personajes)
+3. La lírica (poesía/verso, figuras, métrica)
+4. Historia literaria (Edad Media/Renacimiento, Siglo de Oro, contemporánea)
+
+**Verificación:** Ensayo 32 nuevos + 4 ya existentes (SKIPs por Unicode/previo)
+= 36 M2M. Literatura 36 creados = 36 M2M. Ambos 4h / 1200 pts.
+
+**Estado del catálogo:**
+- 9 cursos reales completos: **13, 14, 15, 16, 20, 22, 23, 24, 25**
+- 3 temáticos placeholder: 17 (Retórica), 18 (Etimología), 19 (Comprensión Lectora), 21 (Poesía) — 4 pendientes
+- 14 archivados: 26-39
+
+**Próximo:** Course 17 Retórica (tiene contenido huérfano de 23/24).
