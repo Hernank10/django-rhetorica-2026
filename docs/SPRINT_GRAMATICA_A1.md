@@ -327,3 +327,38 @@ Reemplazado por:
 - 14 archivados: 26-39
 
 **Próximo:** Course 17 Retórica (tiene contenido huérfano de 23/24).
+---
+
+## 24. Courses 18 Etimología y 17 Retórica reescritos (2026-12-08)
+
+**Course 18 Etimología** (intermedio): el contenido original era gramática
+avanzada (concordancia, pretérito, leísmo, dequeísmo...). Reemplazado por:
+1. El origen de las palabras (qué es, latinismos, patrimoniales)
+2. Del latín al castellano (evolución fonética, semántica, dobletes)
+3. Préstamos y calcos (arabismos, galicismos/anglicismos, indigenismos)
+4. Familias y raíces (raíces griegas, latinas, formación)
+
+**Course 17 Retórica** (intermedio): el contenido original era puntuación
+(coma vocativa, raya, perífrasis...). Reemplazado por las figuras retóricas
+que "sobraban" en otros cursos:
+1. ¿Qué es la retórica? (definición, ethos/pathos/logos, clásica vs moderna)
+2. Figuras de dicción (repetición, omisión, posición)
+3. Tropos (metáfora, metonimia, ironía, hipérbole)
+4. Figuras de pensamiento (antítesis, paradoja, personificación, apóstrofe)
+
+**Cierre del catálogo:** con estos 2 cursos, **los 12 temáticos del catálogo
+original (13-24) + el Course 25 (Lengua A1) están completos con contenido
+real**. Los 14 cursos genéricos (26-39) siguen archivados.
+
+**Estado final:**
+- **12 cursos reales completos:** 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25
+  (12 temáticos + 1 A1)
+- **14 archivados:** 26-39
+- **Total visibles en /cursos/:** 13
+
+**Verificación:**
+- Etimología: 12/60/4/12/36/36/4/1/10 ✅
+- Retórica: 12/60/4/12/36/36/4/1/10 ✅
+
+**Próximo (opcional):** revisar coherencia visual de los 13 cursos en `/cursos/`
+y decidir si añadir más cursos temáticos nuevos o mejorar los existentes.
